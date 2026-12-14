@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "auditthis",
+  "version": "2.25.0",
+  "description": "The auditthis.ai method: plan, run, or scope an evidence-based assessment of anything a person wants to audit, against openly published security, governance, privacy, and quality references. Use when asked to audit, assess, or review anything: a project, a change between 2 revisions, or something the user does not own, such as a browser extension, app, service, AI assistant, or open-source project, reviewed passively from outside; or to say which references apply to it.",
+  "author": {
+    "name": "Jeff Posluns"
+  },
+  "homepage": "https://auditthis.ai/",
+  "icon": "./skills/auditthis/assets/auditthis-icon-512.png",
+  "license": "Apache-2.0",
+  "skills": [
+    "./skills/auditthis"
+  ]
+}

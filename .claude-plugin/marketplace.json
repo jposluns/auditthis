@@ -1,0 +1,14 @@
+{
+  "name": "auditthis",
+  "owner": {
+    "name": "Jeff Posluns"
+  },
+  "plugins": [
+    {
+      "name": "auditthis",
+      "description": "The auditthis.ai method: plan, run, or scope an evidence-based assessment of anything a person wants to audit, against openly published security, governance, privacy, and quality references. Use when asked to audit, assess, or review anything: a project, a change between 2 revisions, or something the user does not own, such as a browser extension, app, service, AI assistant, or open-source project, reviewed passively from outside; or to say which references apply to it.",
+      "version": "2.25.0",
+      "source": "./plugin/auditthis"
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+# references.yml: the auditthis.ai reference register, the single source of truth for the
+# register. Licence of this file: the Apache License 2.0.
+#
+# FORMAT. This file is written in a strict, simple subset of YAML so that a program can read it
+# with the Python standard library alone, without a YAML library:
+#   - Comment lines (starting with #) appear only in this header block, before the first entry.
+#   - The document is a top-level list of mappings. Each entry starts with "- id: <value>" in
+#     column 1; every further field of that entry is on its own line, indented 2 spaces, as
+#     "key: value".
+#   - A value is a plain scalar or a double-quoted string closed on the same line. A double-quoted
+#     string may contain the escapes \" and \\ and no others. A plain scalar may not start with a
+#     quote, bracket, brace, &, *, !, |, >, %, @ or backtick, and may not contain ": " or " #".
+#   - entry_points, when present, is a flow list closed on the same line, "[a, b]", whose items are
+#     plain scalars without commas.
+#   - No anchors, aliases, tags, block scalars, multi-line scalars, nested mappings, blank lines
+#     inside an entry, or comments after the header.
+#   - Every value is read as a string. true and false are the only values of
+#     maintained_with_participation_of_owner.
+#
+# SCHEMA. Required on every entry: id, name, source, kind, tier, role,
+# licence, licence_source, verified, maintained_with_participation_of_owner. Required on tier 2 and
+# tool entries: trigger. Optional: entry_points, commit_or_version, notes. kind is repository or
+# archive, or licensed (supplied by the owner under the publisher's terms; the CSA matrices); no entry is an archive. tier is 0, 1, 2, 3 or tool. verified is YYYY-MM-DD, or
+# 2 such dates joined by " and " where verification ran across 2 days. maintained_with_participation_of_owner
+# is true only where the owner of this site participates in or maintains the source.
+# kind may also be publication: a document fetched from its publisher at source and pinned by the
+# sha256 of the fetched file, which a module cites by id. A publication entry also carries publisher,
+# commit_or_version (its version or date), sha256 (64 lowercase hexadecimal characters) and fetched
+# (the fetch time in UTC, YYYY-MM-DDTHH:MM:SSZ); no other entry carries publisher, sha256 or fetched.
+# A publication entry's licence_source is the https address of the page that states its licence.
+- id: aiqt
+  name: AIQT Guardrails
+  source: https://github.com/jposluns/guardrails
+  kind: repository
+  tier: 0
+  role: Conduct standard for the assistant.
+  entry_points: [README.md, aiqt-barebones.md, VERSION]
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-18
+  commit_or_version: 98e352bff26607ac29eda3cdef514328d3c2e232
+  maintained_with_participation_of_owner: true
+  notes: "Re-verified 2026-11-18 at commit 98e352bff26607ac29eda3cdef514328d3c2e232 (committed 2026-11-18T05:33:15Z), the commit pinned for the modules' citations of this pack's rules, licence Apache-2.0 (the repository licence the AuditThis maintainers read); the privacy module cites 4 of its rules by corpus-id (secpur, secmin, secsyn and secdrr), each read at that commit. The Cryptography and post-quantum readiness module cites 8 by corpus-id (seccry, secsec, seckey, secrot, secsup, secvln, secpub and sectok), each read by the AuditThis maintainers at that same commit on 2026-12-03; that reading covered those 8 rules only, so the verified date stays 2026-11-18, the date the pin, licence and entry were last re-verified. The project owner decided on 2026-11-08 that the privacy module cites this pack's rules through this register entry; the Cryptography and post-quantum readiness module cites them through it in the same way. Entry points observed on 2026-10-30: README.md, aiqt-barebones.md, VERSION (read 1.0.5 on main). Site aiqt.ai described itself as a preview whose repository does not yet fully match it; enforcement controls were stated as scheduled for release 1.1.0. Also a Tier 2 baseline when the project contains AI assistants or agents. Maintained with the participation of Jeff Posluns."
+- id: secureconfig
+  name: SecureConfig
+  source: https://github.com/jposluns/secureconfig
+  kind: repository
+  tier: 1
+  role: "Deployment exposure per service: TLS, human and machine authentication, MFA, access restriction, secrets, inbound and outbound network access, lifecycle."
+  entry_points: [README.md, controls-reference.md]
+  licence: "Apache 2.0; exceptions recorded in NOTICE.md: the AIQT Guardrails material, under the same Apache License 2.0 with its own attribution notices; the shared site template's fonts, SIL OFL 1.1; the GitHub, LinkedIn and ORCID marks, their owners' terms; the project names the template's logos carry and the projects' domain names, no permission beyond Apache 2.0 section 6"
+  licence_source: LICENSE and NOTICE.md
+  verified: 2026-12-01
+  maintained_with_participation_of_owner: true
+  commit_or_version: 35bd2bf4ca439104b8451134dc43f4db1f6744a4
+  notes: "Entry points observed: README.md (assistant instructions, decision guide, guide index, 11-item verification checklist, all items marked REASONED), controls-reference.md for services without a guide. Site publishes llms.txt and llms-full.txt. Maintained with the participation of Jeff Posluns. Re-verified 2026-12-01 at commit 35bd2bf4ca439104b8451134dc43f4db1f6744a4 (HEAD of main), from the repository licence, LICENSE, README and NOTICE.md the AuditThis maintainers read on GitHub: LICENSE Apache 2.0; NOTICE.md states the Apache License 2.0 with the exceptions the licence value lists."
+- id: grc-library
+  name: GRC Library
+  source: https://github.com/jposluns/grc_library
+  kind: repository
+  tier: 1
+  role: "Governance, risk, compliance, privacy, AI governance, supply chain, secure development, resilience."
+  entry_points: [README.md, taxonomy.yml, docs/decision-tree.md, docs/adopter-guide.md, docs/template-maturity-self-assessment.md, compliance/matrix-grc-compliance-alignment.md, governance/matrix-cross-framework-alignment.md, ai/README.md, dev-security/guideline-ai-coding-assistant-security.md, privacy]
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE
+  verified: 2026-11-09
+  commit_or_version: 257a372f3ba351a192e75bd14a74d91bdb043f8a
+  maintained_with_participation_of_owner: true
+  notes: "Site reported version 2026.10.1754, 360 documents, 12 domains. Entry points observed: README.md, taxonomy.yml, docs/decision-tree.md, docs/adopter-guide.md, docs/template-maturity-self-assessment.md, compliance/matrix-grc-compliance-alignment.md, governance/matrix-cross-framework-alignment.md, ai/README.md, dev-security/guideline-ai-coding-assistant-security.md. Re-verified 2026-11-09 at commit 257a372f3ba351a192e75bd14a74d91bdb043f8a (HEAD of main, committed 2026-11-07; README.md states Library version 2026.11.64): LICENSE is CC BY-SA 4.0, which NOTICE.md applies to the Library's original content, quoted and vendored third-party material keeping its own licence; the 9 entry points above are present; privacy is added, the folder whose 59 documents the generated index records at that commit. Maintained with the participation of Jeff Posluns."
+- id: wgo
+  name: Whats.Going.On. (WGO)
+  source: https://github.com/wgo-audit/code
+  kind: repository
+  tier: 1
+  role: "Prompt-first audit method starting from a business concern; selects product, technical, operational, security, continuity, and business perspectives."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 8972732e908dfbd491fd0d896fafab075d43d49c
+  notes: "Used as the scoping method in planning. Third-party. Verified 2026-11-08 at commit 8972732e908dfbd491fd0d896fafab075d43d49c (HEAD of main, committed 2026-08-23): LICENSE MIT."
+- id: asvs
+  name: OWASP ASVS
+  source: https://github.com/OWASP/ASVS
+  kind: repository
+  tier: 1
+  role: "Application-layer security requirements, levelled."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.md
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 62981c68fd06206e8afa161653943935de9a5047
+  notes: "Applies where application code exists; otherwise recorded NOT APPLICABLE. Web and API oriented. Paired with WSTG for test procedures. Verified 2026-11-08 at commit 62981c68fd06206e8afa161653943935de9a5047 (HEAD of master, committed 2026-11-04): LICENSE.md CC BY-SA 4.0."
+- id: llm-top-10
+  name: "OWASP Top 10 for LLM Applications, including the Agentic Top 10"
+  source: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications
+  kind: repository
+  tier: 2
+  trigger: "AI components present; agentic path when agents with tool use are present"
+  role: "Vulnerability taxonomy for LLM and agent components."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.md
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 99f4395589bdbd120ae961f9cd179e79d7f9b27f
+  notes: "The Agentic Top 10 lives in the same repository at initiatives/agent_security_initiative/agentic-top-10. A 2026 edition of the LLM Top 10 was announced by the OWASP GenAI Security Project on 1 Sept 2026; the edition on main was not confirmed. Prompts require the assistant to state the edition assessed. Verified 2026-11-08 at commit 99f4395589bdbd120ae961f9cd179e79d7f9b27f (HEAD of main, committed 2026-08-05): LICENSE.md CC BY-SA 4.0."
+- id: mitre-atlas
+  name: MITRE ATLAS data
+  source: https://github.com/mitre-atlas/atlas-data
+  kind: repository
+  tier: 2
+  trigger: AI components present
+  role: "Adversary tactics, techniques, and case studies for AI systems, as structured data."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: f56c1468731d6428e5bf875263b4643b46d67437
+  notes: "Adversary view; pairs with the LLM Top 10. Verified 2026-11-08 at commit f56c1468731d6428e5bf875263b4643b46d67437 (HEAD of main, committed 2026-10-28): LICENSE Apache 2.0."
+- id: slsa
+  name: SLSA
+  source: https://github.com/slsa-framework/slsa
+  kind: repository
+  tier: 2
+  trigger: "Artefacts consumed by others, or build integrity bears on the decision"
+  role: "Build integrity and provenance levels."
+  licence: Community Specification License 1.0
+  licence_source: LICENSE.md
+  verified: 2026-10-30
+  maintained_with_participation_of_owner: false
+  notes: "Licence differs from the rest of the register; it is a specification licence, not an open-source or Creative Commons licence."
+- id: cyclonedx
+  name: CycloneDX specification
+  source: https://github.com/CycloneDX/specification
+  kind: repository
+  tier: 2
+  trigger: Third-party dependencies with supply chain bearing on the decision
+  role: "SBOM format."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-10-31
+  maintained_with_participation_of_owner: false
+  notes: "Treated as 1 item with SCVS."
+- id: scvs
+  name: OWASP SCVS
+  source: https://github.com/OWASP/Software-Component-Verification-Standard
+  kind: repository
+  tier: 2
+  trigger: Third-party dependencies with supply chain bearing on the decision
+  role: "Verification levels for components and SBOM practice."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.txt
+  verified: 2026-10-31
+  maintained_with_participation_of_owner: false
+- id: samm
+  name: OWASP SAMM
+  source: https://github.com/owaspsamm/core
+  kind: repository
+  tier: 2
+  trigger: Decision concerns the organization
+  role: "Software assurance process maturity."
+  licence: CC BY-SA 4.0
+  licence_source: license.txt
+  verified: 2026-10-30
+  maintained_with_participation_of_owner: false
+  notes: "Requires people and process evidence. Use for software practices; use the GRC Library template for governance maturity."
+- id: chaoss-metrics
+  name: CHAOSS metrics
+  source: https://github.com/chaoss/metrics
+  kind: repository
+  tier: 2
+  trigger: "Due diligence, handover, or sustainability in the decision"
+  role: "Project health metrics: contributor concentration, responsiveness, release cadence."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-10-30
+  maintained_with_participation_of_owner: false
+  notes: "Descriptive, not normative."
+- id: mvsp
+  name: Minimum Viable Secure Product
+  source: https://github.com/vendorsec/mvsp
+  kind: repository
+  tier: 2
+  trigger: Project is or will be a supplier to other organizations, or an outside-in review of a service
+  role: "Short vendor-facing minimum baseline."
+  licence: CC0 1.0
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 2428bd529bdedec72d47cb3068a174cbfa4ced1a
+  notes: "A floor, not a target. Verified 2026-11-08 at commit 2428bd529bdedec72d47cb3068a174cbfa4ced1a (HEAD of master, committed 2024-12-17): LICENSE CC0 1.0."
+- id: csa-ccm
+  name: CSA Cloud Controls Matrix (CCM)
+  source: https://cloudsecurityalliance.org/research/cloud-controls-matrix
+  kind: licensed
+  tier: 2
+  trigger: Owner opts into framework alignment at planning Step 0 and supplies the copy
+  role: "Cloud security control framework used, at the owner's option, to organize the plan and the report by control domain and identifier."
+  licence: "CSA terms; no licence needed for internal use, customization or commercial use needs one (CCM page, read 2026-10-31)"
+  licence_source: https://cloudsecurityalliance.org/artifacts/ccm-aicm-licensing-faq
+  verified: 2026-10-31
+  maintained_with_participation_of_owner: false
+  notes: "Supplied by the owner, never fetched by the assistant; the site neither hosts nor mirrors it. Only control identifiers and titles are reproduced, attributed to the Cloud Security Alliance. The GRC Library cites CCM v4.1; the version used is the one the owner supplies. Verification on 2026-10-31 read the CSA page and the licensing FAQ page; the matrix file was not downloaded."
+- id: csa-aicm
+  name: CSA AI Controls Matrix (AICM)
+  source: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix
+  kind: licensed
+  tier: 2
+  trigger: Owner opts into framework alignment and AI components are present
+  role: "AI-specific extension of the CCM used, at the owner's option, to organize AI findings by control domain and identifier."
+  licence: "CSA terms; see the licensing FAQ (read 2026-10-31)"
+  licence_source: https://cloudsecurityalliance.org/artifacts/ccm-aicm-licensing-faq
+  verified: 2026-10-31
+  maintained_with_participation_of_owner: false
+  notes: "Supplied by the owner, never fetched by the assistant. The CSA page read on 2026-10-31 described the AICM as freely available to download with 243 control objectives across 18 domains and mappings to ISO/IEC 42001:2023 and the EU AI Act. Only AI-specific controls sit under the AICM; CCM-base controls stay under the CCM. The GRC Library cites AICM v1.1; the version used is the one the owner supplies. The matrix file was not downloaded."
+- id: threat-modeling-playbook
+  name: OWASP Threat Modeling Playbook
+  source: https://github.com/OWASP/threat-modeling-playbook
+  kind: repository
+  tier: 2
+  trigger: "New system, significant change, or no existing threat model"
+  role: "Threat modelling as a process; supplies the adversary and asset view that WGO's business view lacks."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: a9ca8d1aaaea232da66d1d40b76034b76998b681
+  notes: "A companion repository OWASP/www-project-threat-modeling-playbook also exists (project page). Verified 2026-11-08 at commit a9ca8d1aaaea232da66d1d40b76034b76998b681 (HEAD of master, committed 2022-03-08): LICENSE CC BY-SA 4.0."
+- id: clean-language
+  name: Clean Language
+  source: https://github.com/jposluns/cleanlanguage
+  kind: repository
+  tier: 2
+  trigger: Written artefacts are deliverables or will be relied on
+  role: "Prose quality of the project's written artefacts only."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-12-01
+  maintained_with_participation_of_owner: true
+  commit_or_version: 438e0083d13895bc62444705600590ab07d7a4b9
+  notes: "Not a conduct rule for the assistant. Maintained by Jeff Posluns. Re-verified 2026-12-01 at commit 438e0083d13895bc62444705600590ab07d7a4b9 (HEAD of main), from the repository licence, LICENSE and README the AuditThis maintainers read on GitHub: LICENSE Apache 2.0; README states that all material is under the Apache License 2.0 except where noted."
+- id: diataxis
+  name: Diátaxis
+  source: https://github.com/evildmp/diataxis-documentation-framework
+  kind: repository
+  tier: 2
+  trigger: Written artefacts are deliverables or will be relied on
+  role: "Whether the right kinds of documentation exist."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.rst
+  verified: 2026-11-04
+  maintained_with_participation_of_owner: false
+  notes: "Structure only. Entry file README.rst; the repository has no README.md. Re-verified 2026-11-04 at commit 957c09ca40b4a1edc23874f713e01937d50d54d5 (main): README.rst present, LICENSE.rst CC BY-SA 4.0."
+- id: masvs
+  name: OWASP Mobile Application Security Verification Standard (MASVS)
+  source: https://github.com/OWASP/masvs
+  kind: repository
+  tier: 2
+  trigger: Mobile app in scope
+  role: "Baseline security and privacy requirements for mobile apps."
+  licence: CC BY-SA 4.0
+  licence_source: License.md
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  entry_points: [README.md, OWASP_MASVS.yaml, Document]
+  commit_or_version: bbe226fd17e6dab51927f392936deef31c816423
+  notes: "Applies to a mobile app the person owns or, in an outside-in review, one they use or evaluate. Verified 2026-11-06 at commit bbe226fd17e6dab51927f392936deef31c816423 (HEAD of master, committed 2026-09-21): License.md CC BY-SA 4.0."
+- id: osps-baseline
+  name: OpenSSF Open Source Project Security Baseline (OSPS Baseline)
+  source: https://github.com/ossf/security-baseline
+  kind: repository
+  tier: 2
+  trigger: Open-source project assessed from outside, or depended on with bearing on the decision
+  role: "Minimum security requirements for an open-source project, by maturity level."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  entry_points: [README.md, baseline]
+  commit_or_version: c62696c17f4086bb1aed51cfa594dee00e9d8a91
+  notes: "Excluded on 2026-10-31 as overlapping Scorecard, with a note to reconsider for open-source projects; added on 2026-11-06 for outside-in reviews of an open-source project, where it states requirements and Scorecard measures. Verified 2026-11-06 at commit c62696c17f4086bb1aed51cfa594dee00e9d8a91 (HEAD of main, committed 2026-10-29): LICENSE Apache 2.0."
+- id: nist-fips-203
+  name: "NIST FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "ML-KEM and its parameter sets, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: Published 2024-08-13
+  sha256: fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024 and Effective August 13, 2024."
+- id: nist-fips-204
+  name: "NIST FIPS 204, Module-Lattice-Based Digital Signature Standard"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "ML-DSA and its parameter sets, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: Published 2024-08-13
+  sha256: 57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024."
+- id: nist-fips-205
+  name: "NIST FIPS 205, Stateless Hash-Based Digital Signature Standard"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "SLH-DSA and its parameter sets, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: Published 2024-08-13
+  sha256: 8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024."
+- id: nist-ir-8547
+  name: "NIST IR 8547, Transition to Post-Quantum Cryptography Standards"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "The NIST transition schedule for quantum-vulnerable algorithms, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "Final, October 2026"
+  sha256: 3049cdfdd7c20417cf588a3d55ace6e8813982d1499502b7ef69e9593b2dc280
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2026 and approval by the NIST Editorial Review Board on 2026-10-21."
+- id: nist-sp-800-208
+  name: "NIST SP 800-208, Recommendation for Stateful Hash-Based Signature Schemes"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-208.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "Stateful hash-based signatures (LMS, HSS, XMSS, XMSS multi-tree), cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: October 2020
+  sha256: 9ac6bee3da878e883874847b40f80d2265d6268385d8201f866581437533465f
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2020."
+- id: nist-sp-800-227
+  name: "NIST SP 800-227, Recommendations for Key-Encapsulation Mechanisms"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-227.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "Guidance on key-encapsulation mechanisms and their combination, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: September 2025
+  sha256: 41e427a461c1ae0ceed2a68dc29507400983d1d495c35631306d0f4803ca4614
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states September 2025 and approval by the NIST Editorial Review Board on 2025-09-03."
+- id: nist-sp-800-131a-r2
+  name: "Transitioning the Use of Cryptographic Algorithms and Key Lengths (revision 2 of NIST SP 800-131A)"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "The approval status of cryptographic algorithms and key lengths, cited by the Cryptography and post-quantum readiness module for the 112-bit symmetric rule of C-WK-05."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "Revision 2, March 2019"
+  sha256: 5c81a1095e0eee35ce0e627b8cc672c1c2239367b0de9bb53d7271c9ab9d7d27
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 2 and March 2019. C-WK-05 cites sections 1.1, 1.2.1, 1.2.2 and 1.2.3 (the 2030 transition, security strength, applying protection and the status terms), section 2 Table 1, section 4 Table 3, section 7 Table 6, section 8 Table 7, section 9 Table 8 and section 10 Table 9 (the rows for three-key TDEA and for the uses acceptable at 112 bits). C-WK-03 cites section 6 Table 5 and C-WK-04 section 5 Table 4 (no legacy-use row for RSA key establishment below 2048 bits or for DH and MQV below 112 bits). Those sections were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day. The legacy-use rule's signature-verification rows, section 3 Table 2 and section 9 Table 8, were read on 2026-12-05 in the same extracted text."
+- id: nist-sp-800-57-pt1-r5
+  name: "Recommendation for Key Management, Part 1, General (revision 5 of NIST SP 800-57 Part 1)"
+  publisher: National Institute of Standards and Technology (NIST)
+  source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "Security strength by algorithm and key size, and its projected time frames, cited by the Cryptography and post-quantum readiness module."
+  licence: US Government work, not subject to copyright in the United States
+  licence_source: https://www.nist.gov/oism/copyrights
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "Revision 5, May 2020"
+  sha256: cc32391022c1382ac7c91490f6bcc8838e0f889925270da23ef4e800e2ecb7ad
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 5 and May 2020. C-WK-03 cites section 5.6.1.1 Table 2 for its strength mapping only. C-WK-05 cites Table 2 footnote 68 (three-key TDEA after 2023), section 5.6.3 with Table 4 (security strength time frames), section 5.6.4 (the security life of data) and the glossary's definition of data security life. Those parts were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day."
+- id: rfc-10024
+  name: "IETF RFC 10024, Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3"
+  publisher: Internet Engineering Task Force (IETF)
+  source: https://www.rfc-editor.org/rfc/rfc10024.txt
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "The TLS 1.3 hybrid key agreement groups, cited by the Cryptography and post-quantum readiness module."
+  licence: "IETF Trust Legal Provisions (the RFC carries the standard IETF Trust copyright notice); code components under the Simplified BSD License"
+  licence_source: https://trustee.ietf.org/license-info
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "August 2026, Standards Track"
+  sha256: 5efcfacef53549ec4ff57450dfec28085b34cf3f34d829c541c0ddbe19230dfe
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the RFC Editor at 2026-12-03T15:49:36Z; sha256 of the fetched text file. Its text states Request for Comments 10024, Category Standards Track, August 2026."
+- id: cccs-itsm-40-001
+  name: "Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001)"
+  publisher: Canadian Centre for Cyber Security (Cyber Centre)
+  source: https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "Canadian federal post-quantum migration milestones, cited by the Cryptography and post-quantum readiness module."
+  licence: "Government of Canada terms, no licence named; non-commercial reproduction allowed unless otherwise specified, with due diligence, title and author, and a note that it is a copy of the original URL; commercial redistribution needs prior written permission"
+  licence_source: https://www.canada.ca/en/transparency/terms.html
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "June 2025, effective 2025-06-23 (first release)"
+  sha256: 2db1b1a44e6e121d5facae57501b7f913fd14e587d05737b53b39a64e385cc7e
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page. The page states June 2025, effective June 23, 2025, first release June 23, 2025, and date modified 2025-06-24."
+- id: ncsc-pqc-timelines
+  name: Timelines for migration to post-quantum cryptography
+  publisher: UK National Cyber Security Centre (NCSC)
+  source: https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "UK post-quantum migration milestones, cited by the Cryptography and post-quantum readiness module."
+  licence: "Open Government Licence (named in the NCSC terms and conditions); licence text: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  licence_source: https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "Version 1.0, published and reviewed 2025-03-20"
+  sha256: 37c66e519e3db37296bd15a3ec56dc0e0699a443c62f92833473594128807247
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page. The page states Published 20 March 2025, Reviewed 20 March 2025, Version 1.0."
+- id: tailscale-changelog
+  name: Tailscale changelog
+  publisher: Tailscale Inc.
+  source: https://tailscale.com/changelog
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "Tailscale client versions and their hybrid handshake support, cited by the Cryptography and post-quantum readiness module."
+  licence: "all rights reserved; cited, not reproduced"
+  licence_source: https://tailscale.com/terms
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "The page as fetched; its latest client entry, Tailscale v1.106.3, is dated 2026-12-02"
+  sha256: a65d84650e38dbe7212cc31b9fffef44cedc7eb5819e012cc8816c9c3730f5ba
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page, which changes with each release. The module cites the entry for version 1.106.3, dated Dec 2, 2026 on the page. Licence read at source on 2026-12-03: the page states (c) 2026 Tailscale Inc. and All rights reserved, under the terms at https://tailscale.com/terms; the module cites the page and reproduces none of it."
+- id: wireguard-known-limitations
+  name: WireGuard Known Limitations
+  publisher: WireGuard (Jason A. Donenfeld)
+  source: https://www.wireguard.com/known-limitations/
+  kind: publication
+  tier: 2
+  trigger: Cryptography relied on
+  role: "WireGuard's stated limitations, including post-quantum secrecy, cited by the Cryptography and post-quantum readiness module."
+  licence: "all rights reserved; cited, not reproduced"
+  licence_source: https://www.wireguard.com/known-limitations/
+  verified: 2026-12-03
+  maintained_with_participation_of_owner: false
+  commit_or_version: "The page as fetched; no version or date stated beyond the footer's copyright years"
+  sha256: 03a70146e585e32d2ae31267b6412daf6b349c4172fd5260247e47d0daed65e3
+  fetched: 2026-12-03T15:49:36Z
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page. Licence read at source on 2026-12-03: the page states Copyright 2015-2022 Jason A. Donenfeld. All Rights Reserved.; the licence source is the page itself; the module cites the page and reproduces none of it."
+- id: wstg
+  name: OWASP Web Security Testing Guide
+  source: https://github.com/OWASP/wstg
+  kind: repository
+  tier: 3
+  role: "Test procedures for ASVS requirements."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 8f7da50ddfda9bc6929ca312eff9c9cb9a68ccc7
+  notes: "Verified 2026-11-08 at commit 8f7da50ddfda9bc6929ca312eff9c9cb9a68ccc7 (HEAD of master, committed 2026-11-08): LICENSE CC BY-SA 4.0."
+- id: ai-testing-guide
+  name: OWASP AI Testing Guide
+  source: https://github.com/OWASP/www-project-ai-testing-guide
+  kind: repository
+  tier: 3
+  role: "Test procedures for LLM Top 10 and ATLAS findings."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.md
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 006e4e9ee060f2ca2176037499b824e47af5360e
+  notes: "Younger than WSTG; coverage uneven. Verified 2026-11-08 at commit 006e4e9ee060f2ca2176037499b824e47af5360e (HEAD of main, committed 2026-06-01): LICENSE.md CC BY-SA 4.0."
+- id: cheat-sheet-series
+  name: OWASP Cheat Sheet Series
+  source: https://github.com/OWASP/CheatSheetSeries
+  kind: repository
+  tier: 3
+  role: "Remediation guidance for the report's remediation plan; a plan workstream names it where one calls for it."
+  licence: CC BY-SA 4.0
+  licence_source: LICENSE.md
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 3fd757816e67b6f389d92e4c53a6ffdbb64e3bbd
+  notes: "Never a baseline. Verified 2026-11-08 at commit 3fd757816e67b6f389d92e4c53a6ffdbb64e3bbd (HEAD of master, committed 2026-11-08): LICENSE.md CC BY-SA 4.0."
+- id: oscal-content
+  name: NIST OSCAL content
+  source: https://github.com/usnistgov/oscal-content
+  kind: repository
+  tier: 3
+  role: "SP 800-53 catalogues and baselines as machine-readable data; authoritative identifiers when findings are mapped to 800-53."
+  licence: "US public domain; CC0 1.0 worldwide"
+  licence_source: LICENSE.md
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: f0de6d8d8c059d374f15e0ae07508d82e370fc1d
+  notes: "US-centric; other regimes come via the GRC Library matrices. Verified 2026-11-08 at commit f0de6d8d8c059d374f15e0ae07508d82e370fc1d (HEAD of main, committed 2026-10-22): LICENSE.md, public domain within the United States, with copyright and related rights also waived worldwide under CC0 1.0 Universal."
+- id: cloudflare-security-audit-skill
+  name: Cloudflare security-audit-skill
+  source: https://github.com/cloudflare/security-audit-skill
+  kind: repository
+  tier: 3
+  role: "Code-review guidance for application security findings, where application code is present."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-05
+  maintained_with_participation_of_owner: false
+  entry_points: [skills/security-audit/ATTACK-CLASSES.md]
+  commit_or_version: c1c8a8c1471069fb0e188eeaff69b8e8db6564a8
+  notes: "Guidance mode only: its attack-class and domain guidance files. Its SKILL.md workflow (sub-agents, sandbox, findings.json) is not followed; this method's phases, status labels, stop points and authorization rules govern, and its execution limits apply only as an additional restriction. Verified 2026-11-05 at commit c1c8a8c1471069fb0e188eeaff69b8e8db6564a8 (HEAD, committed 2026-09-14): LICENSE MIT, Copyright (c) 2025-2026 Cloudflare, Inc. The method's severity anchors are adapted from its SKILL.md."
+- id: mastg
+  name: OWASP Mobile Application Security Testing Guide (MASTG)
+  source: https://github.com/OWASP/mastg
+  kind: repository
+  tier: 3
+  role: "Test procedures for MASVS requirements."
+  licence: CC BY-SA 4.0
+  licence_source: License.md
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: e8183038d7a88c1ac962732d6e3f6e7f40a0251c
+  notes: "Includes reverse-engineering procedures; in an outside-in review, use only those the target's terms and the execution option permit. Verified 2026-11-06 at commit e8183038d7a88c1ac962732d6e3f6e7f40a0251c (HEAD of master, committed 2026-11-04): License.md CC BY-SA 4.0."
+- id: mdn-webextensions
+  name: MDN Web Docs, browser extensions (WebExtensions)
+  source: https://github.com/mdn/content
+  kind: repository
+  tier: 3
+  role: "What a browser extension's manifest, permissions, host permissions and content security policy allow, where a browser extension is in scope."
+  licence: CC BY-SA 2.5 (prose)
+  licence_source: LICENSE.md
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  entry_points: [files/en-us/mozilla/add-ons/webextensions/manifest.json/permissions, files/en-us/mozilla/add-ons/webextensions/manifest.json/host_permissions, files/en-us/mozilla/add-ons/webextensions/manifest.json/content_security_policy, files/en-us/mozilla/add-ons/webextensions/chrome_incompatibilities]
+  commit_or_version: 696a0436bb4dd20eb4d30ac3f1d4fc5140d1eee9
+  notes: "Cross-browser documentation maintained by Mozilla; note where Chrome differs (chrome_incompatibilities). Chosen over Chrome's own developer documentation, whose repository was archived in November 2023. Verified 2026-11-06 at commit 696a0436bb4dd20eb4d30ac3f1d4fc5140d1eee9 (HEAD of main, committed 2026-11-06): LICENSE.md, prose CC BY-SA 2.5, code examples under other licences named there."
+- id: desktop-app-top-10
+  name: OWASP Desktop App Security Top 10
+  source: https://github.com/OWASP/www-project-desktop-app-security-top-10
+  kind: repository
+  tier: 3
+  role: "Awareness list of the main security risks of desktop applications, where a desktop application is in scope."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: a65ac2931a507ce805a9e09da1a9c3d69ebc2322
+  notes: "2021 edition, the only one published; an awareness list, never a requirement set. Verified 2026-11-06 at commit a65ac2931a507ce805a9e09da1a9c3d69ebc2322 (HEAD of main, committed 2026-01-11): LICENSE MIT."
+- id: privacy-risks-top-10
+  name: OWASP Top 10 Privacy Risks
+  source: https://github.com/OWASP/www-project-top-10-privacy-risks
+  kind: repository
+  tier: 3
+  role: "Privacy risk list (P1 to P10) with a countermeasures document, cited by identifier in service of privacy findings."
+  licence: CC BY-SA 3.0
+  licence_source: index.md
+  verified: 2026-11-14
+  maintained_with_participation_of_owner: false
+  entry_points: [index.md, OWASP_Top_10_Privacy_Risks_Countermeasures_v2.0.pdf]
+  commit_or_version: 3b6bde410b2393441a532b3f33eb86bc015f4d92
+  notes: "Version 2.0 (2021), risks P1 to P10, as the project page states. Cited by its P1 to P10 identifiers, with the countermeasures document as its entry point (the owner's decision of 2026-11-08). The project page links the v2.0 countermeasures PDF held at the repository root, which is the entry point; its Participate tab lists Countermeasures v2.1, a Google Doc, as ongoing and Countermeasures v1.0 as closed. Verified 2026-11-14 at commit 3b6bde410b2393441a532b3f33eb86bc015f4d92: index.md states CC BY-SA 3.0."
+- id: scorecard
+  name: OpenSSF Scorecard
+  source: https://github.com/ossf/scorecard
+  kind: repository
+  tier: tool
+  trigger: Source in a hosted git repository
+  role: "Repository hygiene checks: branch protection, pinned dependencies, token permissions, signed releases."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-10-30
+  maintained_with_participation_of_owner: false
+- id: gitleaks
+  name: Gitleaks
+  source: https://github.com/gitleaks/gitleaks
+  kind: repository
+  tier: tool
+  trigger: Source in a hosted git repository
+  role: "Secrets in repository history."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c
+  notes: "Verified 2026-11-08 at commit 5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c (HEAD of master, committed 2026-10-23): LICENSE MIT."
+- id: promptfoo
+  name: promptfoo
+  source: https://github.com/promptfoo/promptfoo
+  kind: repository
+  tier: tool
+  trigger: AI components present
+  role: "Prompt, agent, and RAG red teaming."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: b76f5a1b7ee2b2dcbb377dfcd008b6f6b255ebfa
+  notes: "Verified 2026-11-08 at commit b76f5a1b7ee2b2dcbb377dfcd008b6f6b255ebfa (HEAD of main, committed 2026-11-08): LICENSE, the MIT licence text under the line Copyright (c) Promptfoo 2025, with no title line."
+- id: garak
+  name: garak
+  source: https://github.com/NVIDIA/garak
+  kind: repository
+  tier: tool
+  trigger: AI components present
+  role: "LLM vulnerability scanning."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-08
+  maintained_with_participation_of_owner: false
+  commit_or_version: 892779207cbc38f65a738ef9cbdfbc1e83aa0b55
+  notes: "Verified 2026-11-08 at commit 892779207cbc38f65a738ef9cbdfbc1e83aa0b55 (HEAD of main, committed 2026-11-06): LICENSE Apache 2.0."
+- id: kube-bench
+  name: kube-bench
+  source: https://github.com/aquasecurity/kube-bench
+  kind: repository
+  tier: tool
+  trigger: Kubernetes in scope
+  role: "Kubernetes configuration against the CIS Kubernetes Benchmark."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-10-31
+  maintained_with_participation_of_owner: false
+- id: osv-scanner
+  name: OSV-Scanner
+  source: https://github.com/google/osv-scanner
+  kind: repository
+  tier: tool
+  trigger: Third-party dependencies, or a package or open-source project in an outside-in review
+  role: "Known vulnerabilities in a project's dependencies, matched against the OSV database."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: eda4d27210b1d28dd3ca491b6a78744875241b56
+  notes: "It sends package names, versions, ecosystems and file hashes to the OSV service (osv.dev) unless run with --offline against a downloaded database; say so before running it. Verified 2026-11-06 at commit eda4d27210b1d28dd3ca491b6a78744875241b56 (HEAD of main, committed 2026-11-05): LICENSE Apache 2.0."
+- id: zizmor
+  name: zizmor
+  source: https://github.com/zizmorcore/zizmor
+  kind: repository
+  tier: tool
+  trigger: CI/CD workflows in scope (GitHub Actions, Dependabot, pre-commit)
+  role: "Security issues in CI/CD workflow files: template injection, credential persistence and leakage, excessive permissions, impostor commits."
+  licence: MIT
+  licence_source: LICENSE
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: a80b19c9a2a8df847e80c9681a1e43a9dde38deb
+  notes: "Run in offline mode: it runs offline when ZIZMOR_OFFLINE is set or no GitHub token is in its environment, and online, with audits that call the GitHub API, when GH_TOKEN, GITHUB_TOKEN or ZIZMOR_GITHUB_TOKEN is set (docs/usage.md, Operating Modes); never pass it a token. Verified 2026-11-06 at commit a80b19c9a2a8df847e80c9681a1e43a9dde38deb (HEAD of main, committed 2026-11-03): LICENSE MIT."
+- id: skillspector
+  name: NVIDIA SkillSpector
+  source: https://github.com/NVIDIA/SkillSpector
+  kind: repository
+  tier: tool
+  trigger: Agent skills, plugins, or tool definitions in scope, including in an outside-in review
+  role: "Vulnerabilities, malicious patterns, and security risks in AI agent skills before they are installed."
+  licence: Apache 2.0
+  licence_source: LICENSE
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: 8180a36b6cdced2f3471f8cf99aed84fd13d8164
+  notes: "Run with --no-llm unless the person approves sending the skill to a model provider: its optional second stage sends the skill to the provider configured in its environment. Its vulnerability lookups query osv.dev, with an offline fallback (README). Young project; its README's research figures are not repeated here. Verified 2026-11-06 at commit 8180a36b6cdced2f3471f8cf99aed84fd13d8164 (HEAD of main, committed 2026-11-05): LICENSE Apache 2.0."
+- id: nuclei
+  name: Nuclei
+  source: https://github.com/projectdiscovery/nuclei
+  kind: repository
+  tier: tool
+  trigger: The owner of each named host has authorized active testing in writing; never in an outside-in review
+  role: "Active checks against authorized hosts, from YAML templates, for known vulnerabilities, misconfigurations, and exposures."
+  licence: MIT
+  licence_source: LICENSE.md
+  verified: 2026-11-06
+  maintained_with_participation_of_owner: false
+  commit_or_version: bb2da9bbea16062161ed0dddaa62ab4778bec0d1
+  notes: "Sends crafted requests to its targets. Run only against the hosts the written authorization names, with -ni (no callbacks to the public Interactsh servers, and no OAST templates), -etags intrusive,default-login (in addition to its default exclusions of dos, fuzz, bruteforce, local and txt-service templates), a low -rl, and never with -code, -headless or -dast. Record the nuclei-templates version used; that repository (github.com/projectdiscovery/nuclei-templates) is MIT, read 2026-11-06 at commit 509eb4abb3206e9685d1887d601883324b2ead2f. Verified 2026-11-06 at commit bb2da9bbea16062161ed0dddaa62ab4778bec0d1 (HEAD of dev, committed 2026-11-06): LICENSE.md MIT."

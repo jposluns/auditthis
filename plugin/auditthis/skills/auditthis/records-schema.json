@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "what": "The contract for an auditthis.ai records file: 1 JSON document that a run of the method gives the user at its end, holding, as issued, what each run issued, oldest run first: the plan, the report and any distribution version, the re-issued register, the review or the change review report, and the JSON document of the report where one was emitted. The method at https://auditthis.ai/METHOD.md governs: its section 5 makes a records file supplied to a run self-reported, and section 10 gives the run kinds and the artefact kinds. The file is a container: it keeps no register and states no status of its own, a status in it is never carried forward, and a later run only adds a run, leaving every earlier run as it was, apart from a new file that the method's section 10 has a run give in place of a supplied one, whose target and earlier runs are the supplied file's with only text of a form validate_report.py --records refuses redacted, in an artefact or in any other field. It is internal and is never the distribution version. It never holds a secret value, a credential, a token, session state, an environment dump, personal data beyond what the internal report may hold, or the contents of a supplied document beyond its title and section, apart from the earlier runs of this method that the method's section 5 lets the file carry forward. The sha256 of each artefact catches accidental corruption and truncation only: anyone who holds the file can rewrite both an artefact and its digest, so the digests say nothing about who wrote the file or whether it was changed on purpose. This file defines no status label, severity level, run state, mode or revision object of its own: each such reference names report-schema.json and the part of it meant, in the form report-schema.json#enums.run_state or report-schema.json#revision, and validate_report.py --records loads both files. A field this file does not name is refused, and neither a records file nor a validation result makes a project compliant, secure, or complete.",
+  "enums": {
+    "relationship": ["owner or maintainer", "authorized assessor", "outside party"],
+    "run_kind": ["plan", "audit", "re-audit", "review", "change review"],
+    "artefact_kind": ["plan", "report", "re-issued register", "review", "change review report", "distribution version", "report json"],
+    "media_type": ["text/markdown", "application/json"]
+  },
+  "records": {
+    "required": {
+      "records_schema_version": "1 or 2, the version of this file's format. Version 2 adds provisional finding IDs, of the form N-[slug]-[n] that report-schema.json#finding gives: a change review run's report json may hold them, and an audit or re-audit run may carry provisional_ids. A file at version 1 holds neither; a file is written at version 2.",
+      "target": "A target object: what the runs in this file assessed; fixed for the life of the file, apart from the redaction in a new file that the method's section 10 sets out.",
+      "relationship": "1 of enums.relationship: the user's relationship to the target, as the planning prompt or the review prompt records it; fixed for the life of the file.",
+      "runs": "An array of run objects, at least 1, oldest first. A later run adds 1 run at the end and changes no earlier run, apart from the redaction in a new file that the method's section 10 sets out."
+    },
+    "optional": {}
+  },
+  "target": {
+    "required": {
+      "name": "The target's name.",
+      "kind": "The target's type, in free text, as the plan's TARGET field gives it.",
+      "identifier": "What identifies the target: a repository URL or path, a product name and store listing, a host, and so on."
+    },
+    "optional": {}
+  },
+  "run": {
+    "required": {
+      "run_id": "The run's ID, of the form R-001 onwards, numbered in the order written, higher than every earlier run's ID in this file, and never reused.",
+      "kind": "1 of enums.run_kind.",
+      "method_version": "The method version the run used, of the form N.N.N, as the prompt's header states it.",
+      "written_at": "The UTC date and time the run wrote its entry, from the environment clock, of the form YYYY-MM-DDTHH:MMZ or YYYY-MM-DDTHH:MM:SSZ.",
+      "artefacts": "An array of artefact objects, at least 1: what the run issued. A plan run holds exactly 1 plan; an audit run exactly 1 report and at most 1 distribution version; a re-audit run exactly 1 re-issued register; a review run exactly 1 review; a change review run exactly 1 change review report. Every kind but plan may also hold at most 1 report json, which stays optional."
+    },
+    "optional": {
+      "state": "1 of report-schema.json#enums.run_state; required on every kind except plan, and refused on a plan run.",
+      "state_reason": "The scope of a partial run or the reason of an incomplete one, as in report-schema.json#report; required unless the state is complete, and refused on a plan run.",
+      "revisions": "The revisions assessed: an array of report-schema.json#revision objects, checked by the same rules as in a report; required on an audit, re-audit or change review run, optional on a review run, and refused on a plan run.",
+      "executes_plan": "On an audit run, the run_id of an earlier plan run in this file that the audit executed; an audit run carries this or plan_absent_reason, exactly 1 of the 2, and no other kind carries either.",
+      "plan_absent_reason": "On an audit run whose plan this file does not hold, where the plan came from, such as a plan supplied outside this records file with its SHA-256.",
+      "reaudit_of": "On a re-audit run, required: the run_id of the earlier audit or re-audit run in this file whose register this pass took as its input; refused on every other kind.",
+      "named_findings": "On a re-audit run, required: the finding IDs the owner named, each of the form F-001 onwards and never a provisional ID, recorded as the owner's claim with no status; refused on every other kind.",
+      "owner_confirmed_at": "On a re-audit run, required: the date the owner gave for the confirmation that changes were made, as the owner stated it; refused on every other kind.",
+      "provisional_ids": "On an audit or re-audit run that assigned final IDs to findings a change review first reported under provisional IDs: the provisional-to-final mapping, an array of at least 1 object of exactly provisional, an ID of the form N-[slug]-[n], and final, an ID of the form F-001 onwards, each provisional and each final named once. Where the run holds a report json, each final ID is a finding there whose provisional_id is the provisional ID mapped to it, and each provisional_id there is in this array. A provisional ID mapped in an earlier run of this file keeps the final ID it was given. Carried only when records_schema_version is 2, and refused on every other kind. A change review run's own report json keeps its provisional IDs, and the rule that a finding ID new in a later report json is higher than every earlier one reads IDs of the form F-001 onwards only."
+    }
+  },
+  "artefact": {
+    "required": {
+      "kind": "1 of enums.artefact_kind.",
+      "media_type": "1 of enums.media_type: application/json for a report json, and text/markdown for every other kind.",
+      "content": "For text/markdown, the artefact's text as issued, as 1 JSON string. For a report json, the report object itself, which must pass report-schema.json#report unchanged, with its mode matching the run kind (audit for an audit or re-audit run) and its method_version and state equal to the run's.",
+      "sha256": "The SHA-256, as 64 lowercase hexadecimal digits, of the UTF-8 bytes of content for text, or, for a report json, of the object serialized with its keys sorted, the separators ',' and ':', no other whitespace and every character written as UTF-8. validate_report.py --records computes it again. It catches accidental corruption and truncation only."
+    },
+    "optional": {}
+  }
+}
