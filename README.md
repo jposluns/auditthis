@@ -16,12 +16,18 @@ version 2.25.0; the site is https://auditthis.ai/.
 - `report-schema.json` and `records-schema.json` in the skill folder: the shapes of a findings report
   and of an audit's records file; `validate_report.py` checks a report against the first, with the
   Python standard library only.
-- `.claude-plugin/marketplace.json`: a catalog that names the plugin at `./plugin/auditthis`.
 
 ## Install
 
-Add this repository, `jposluns/auditthis`, as a plugin marketplace in Claude Code and install `auditthis` from it, or follow
-https://auditthis.ai/install/ for the other routes, the skill-only archive included.
+In Claude Code, add the jposluns plugin marketplace, then install the `auditthis` plugin from it:
+
+```
+/plugin marketplace add jposluns/plugins
+/plugin install auditthis@jposluns
+```
+
+https://auditthis.ai/install/ is the single source for every install route, the skill-only archive
+included.
 
 ## Verify a download
 
