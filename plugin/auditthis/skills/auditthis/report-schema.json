@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "what": "The contract for an auditthis.ai report emitted as 1 JSON document, beside the written report or in its place where the person asks for it. The method at https://auditthis.ai/METHOD.md governs: its section 4 gives the status labels, section 5 the provenance labels, section 6 the severity scale, section 10 the report and its stable finding IDs, and section 13 the change review. The JSON form is optional in every mode; it adds no status label, no severity level and no second register, and neither a report nor a validation result makes a project compliant, secure, or complete. validate_report.py checks a document against this file and holds the conditional rules in code; a field this file does not name is refused.",
+  "enums": {
+    "status": ["DEMONSTRATED", "REASONED", "GAP", "UNTESTED", "NOT APPLICABLE"],
+    "severity": ["Critical", "High", "Medium", "Low"],
+    "run_state": ["complete", "partial", "incomplete"],
+    "coverage_state": ["covered", "partial", "blocked", "not started", "out of scope"],
+    "provenance": ["third-party attested", "self-reported"],
+    "mode": ["audit", "review", "change review"]
+  },
+  "report": {
+    "required": {
+      "method_version": "The method version the run used, of the form N.N.N, as the prompt's header states it.",
+      "mode": "1 of enums.mode: audit, review (an outside-in review) or change review.",
+      "state": "1 of enums.run_state: complete; partial, scoped narrower than the plan; or incomplete.",
+      "findings": "The findings register: an array of finding objects, 1 per finding; it may be empty."
+    },
+    "optional": {
+      "state_reason": "The scope of a partial run or the reason of an incomplete one; required unless the state is complete.",
+      "scope": "The scope line of a change review, 'partial: change review of [base] to [head]'; required when the mode is change review, which is never presented as an assessment of the whole project.",
+      "revisions": "The revisions assessed: an array of revision objects, 1 per repository, document, or host or service assessed live; required when the mode is audit, because the method's section 10 makes the revision record part of every audit report. A review works from public material and the person's own copy, and a change review states its scope line instead, so neither of those modes requires it.",
+      "coverage": "The coverage table: an array of coverage objects, 1 per workstream; required when the mode is audit, because the method's section 10 presents coverage as a table with 1 row per plan workstream. A review runs without a plan's workstreams, and a change review is scoped by its scope line, so neither of those modes requires it.",
+      "comparison": "The comparison with an earlier run of the method, where its report was supplied: findings new, resolved, still open, changed and not re-checked, each by ID; an ID there is provisional only when the mode is change review."
+    }
+  },
+  "revision": {
+    "required": {
+      "kind": "repository, document or live.",
+      "identifier": "What was assessed: the repository, the document, or the host or service."
+    },
+    "optional": {
+      "commit": "The commit assessed; required on a repository revision and carried by no other kind.",
+      "uncommitted_changes": "true or false: whether the working tree had uncommitted changes; required on a repository revision and carried by no other kind.",
+      "version_or_date": "The document's version or date; required on a document revision and carried by no other kind.",
+      "observed_at": "The date and time of observation; required on a live revision and carried by no other kind."
+    }
+  },
+  "coverage": {
+    "required": {
+      "workstream": "The plan workstream the row covers.",
+      "state": "1 of enums.coverage_state.",
+      "reason": "The reason for the state.",
+      "counts": "1 count of items per status label, keyed by exactly the 5 labels of enums.status, each a whole number of 0 or more."
+    },
+    "optional": {}
+  },
+  "finding": {
+    "required": {
+      "id": "The stable finding ID, of the form F-001 onwards, numbered in the order first reported, kept from the earlier report where one was supplied, and never reused; unique in this document. When the mode is change review, and only then, a new finding takes a provisional ID of the form N-[slug]-[n] in its place, such as N-feature-1: the slug is the branch name lowercased, with every run of characters other than a-z and 0-9 replaced by 1 hyphen and leading and trailing hyphens removed, or local where there is no branch (named files, a bare revision), and n counts from 1 per slug within the review. The next full report assigns each provisional ID its final ID, the next unused number, and records the mapping in provisional_id. Provisional IDs are new in schema_version 2.",
+      "requirement": "The requirement reference as cited in the source, or, for a finding on a module item, the item's ID together with the item's own citation.",
+      "component": "The component the finding is on.",
+      "finding": "The finding, in 1 or more sentences.",
+      "status": "Exactly 1 of enums.status."
+    },
+    "optional": {
+      "reference": "The reference the requirement comes from.",
+      "evidence": "An array of evidence objects, at least 1; a finding carries evidence or is labelled unsourced, never both and never neither.",
+      "unsourced": "true marks a finding without captured evidence as unsourced.",
+      "severity": "1 of enums.severity; required, with its rationale, when the status is GAP, and refused on every other status.",
+      "severity_rationale": "The rationale for the severity; required with it on a GAP.",
+      "potential_impact_if_confirmed": "For a REASONED or UNTESTED finding that would be a GAP if confirmed: a potential impact on the severity scale, never beside a severity.",
+      "blocking_condition": "The observed blocking condition; required on an UNTESTED finding and refused on every other status.",
+      "resolving_check": "The check that would resolve an UNTESTED finding; required with the blocking condition.",
+      "who_can_run": "Who can run the resolving check: the assistant, the owner, or a third party; required with the blocking condition.",
+      "root_cause": "The shared root cause, where instances are linked.",
+      "linked_findings": "The IDs of the findings that share the root cause; each resolves to a finding in this document, and is provisional only when the mode is change review.",
+      "likelihood": "The likelihood, stated with its assumptions and confidence.",
+      "impact": "The impact, stated with its assumptions and confidence.",
+      "assumptions": "The assumptions behind the likelihood and impact.",
+      "confidence": "The confidence in the likelihood and impact.",
+      "owner": "The proposed owner, if known.",
+      "remediation": "The remediation.",
+      "remediation_source": "The source the remediation comes from.",
+      "reverification_check": "The re-verification check that the remediation plan records for this finding, which validation and re-audit runs again.",
+      "checked_at": "The date of the re-check that established this finding's status in validation and re-audit, of the form YYYY-MM-DD, or YYYY-MM-DDTHH:MMZ or YYYY-MM-DDTHH:MM:SSZ in UTC; refused beside not_rechecked.",
+      "not_rechecked": "true marks a finding that validation and re-audit did not re-check: its status is the previous report's result, from the date that report gives, and never a current status; refused beside checked_at.",
+      "provisional_id": "On a finding a change review first reported under a provisional ID: that ID, of the form N-[slug]-[n], beside the final ID of the form F-001 onwards that this report assigns it, the next unused number. It records the provisional-to-final mapping; it is carried only when the mode is audit, is unique in this document, and is the only place a report outside a change review names a provisional ID."
+    }
+  },
+  "evidence": {
+    "required": {
+      "detail": "The evidence: file and line, command and output, URL, or document section."
+    },
+    "optional": {
+      "provenance": "1 of enums.provenance, where the evidence is a supplied document."
+    }
+  },
+  "comparison": {
+    "required": {},
+    "optional": {
+      "new": "The IDs of the findings new since the earlier run; each resolves to a finding in this document.",
+      "resolved": "The findings resolved since the earlier run: objects of exactly id and check, the check that showed it.",
+      "still_open": "The IDs of the findings still open; each resolves to a finding in this document.",
+      "changed": "The findings changed in status or severity: objects of exactly id and reason; each ID resolves to a finding in this document.",
+      "not_rechecked": "The findings not re-checked this time: objects of exactly id and reason."
+    }
+  }
+}

@@ -1,0 +1,2769 @@
+- kind: snapshot
+  source: https://github.com/jposluns/grc_library
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  notice_sha256: "b57df9d8c6cf6130060b68c32fc3c2aecc8adaac9f907b3c27e374c3f41deccb"
+- kind: crosswalk
+  status: unpinned
+- kind: document
+  path: ai/charter-ai-actor-role-and-forum-standing.md
+  title: "AI Actor Role and Forum Standing Charter"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "364f3dcb0841bce01760949dd702a8ffd3011bc02018e7ce398e6ef6e5a29079"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/charter-ai-ethics-review-panel.md
+  title: "AI Ethics Review Panel Charter"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "92ec7abbef7503dedc12992ff6e7aa564d4142a5db7d3b1957fd0bd84524ff38"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/charter-ai-governance-council.md
+  title: "AI Governance Council Charter"
+  version: 1.2.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "56408943574394343d3849e32413e1e344cb884e40ea60b97d8608b209803e78"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/checklist-ai-algorithmic-compliance.md
+  title: "AI Algorithmic Compliance Checklist"
+  version: 1.0.32
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "177edfe4057ba4feab7d0927f95de46b69d8316f2d3fe996456de8eb34971db7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-agentic-response-state-model.md
+  title: "Agentic Response State Model Framework"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "18db35b5b323fd237d91988dceb29725f8387fb2bc6e1e19c3a5e96970dd1b7f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-assurance-evidence.md
+  title: "AI Assurance Evidence and Attestation Framework"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fadf689b91af37e82608562e2d8f10b2c1acd248bab8175eea2e5b0f520a8e97"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-governance-and-risk.md
+  title: "AI Governance and Risk Framework"
+  version: 1.1.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8b0cf29bbcc756b17c846564dd1242996454e35d3ba12c3ab9568463248e50b6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-maturity-model.md
+  title: "AI Maturity Model Framework"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "69149bf95bd062acadd5f1aab14aaba4b24a1706b9262866007ac53a1febb721"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-model-documentation-and-transparency.md
+  title: "AI Model Documentation and Transparency Framework"
+  version: 1.0.18
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6b88ed84c3edfa2dd5086c9348bbbacbe5c47d11002a0c26b4049d89c5c8da9c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-model-risk.md
+  title: "AI Model Risk Framework"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e41e27730d02f7488ffbbf603ae0932a6370cc5198d84e54e1d6c4aefdd73b74"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-system-audit-certification.md
+  title: "AI System Audit and Certification Framework"
+  version: 1.0.26
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e6f45a646175c77a3568fdc4b3baad84bb7d8ccc02158eadeddc91b50fc19e4d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/framework-ai-value-and-decision-governance.md
+  title: "AI Value and Decision-Governance Framework"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ce0cf90dd5dda2cdc9edbed189a4a571dfd6363ffa6a1a07ca214f5903b80088"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guide-ai-adversarial-test-reference.md
+  title: "AI Adversarial Test Reference"
+  version: 1.3.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "12401af59cb0cec578e1bdca60c6f84dfe987b5ffc989f7c1db0c37ea885f459"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guide-ai-board-oversight.md
+  title: "AI Board Oversight Guide"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b29b19f369c2a49e265e780cb9852c8c94e097df0360222ab435d3002528ed64"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guide-ai-security-technical-implementation.md
+  title: "AI Security Technical Implementation Guide"
+  version: 1.3.18
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e1256f95230810292e9a248b2322a923335ee296b9f6bc0adb88847a351689ec"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guideline-adversarial-evaluation-suite-development.md
+  title: "Adversarial Evaluation Suite Development Guideline"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8dcfaaa0e541c11903f5181b8f42b923de295ef58ec12eeaefe43ca3c7632383"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guideline-ai-synthetic-content-provenance.md
+  title: "AI Synthetic-Content Provenance Guideline"
+  version: 0.0.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6a9672d2c23aa5fe46639b1bc6fca9e904286838d2534f0cd2bd0961bd057b46"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/guideline-ethical-ai-use.md
+  title: "Ethical AI Use Guideline"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d2cf8f6b3edbf58e90cce8338429967e4a350927b6fb0e33c5d676c7c182c86e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-australia.md
+  title: "Australia AI Regulatory Requirements"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "bd2a1f67f3cbfb2fbe4b2f6af65f8593d8ee68c36b7d9d3cfcaebcdba0b1564e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-canada.md
+  title: "Canada AI Regulatory Requirements"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f63f9ead2f7c47d4de3ae279b6a92a3e7a1e6c2962da1b494dd0746e132054f0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-european-union.md
+  title: "European Union AI Regulatory Requirements"
+  version: 0.0.27
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0cfc6546180d00f3d41f9c55d408b7cbb8a4885a6a67c585b9e5773f510329b3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-malaysia.md
+  title: "Malaysia National Guidelines on AI Governance and Ethics (AIGE)"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c573a6f9a6c48676953cdce7e1598074bbb12a9570acc81bf26c9ee4e72675fe"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-singapore-agentic-ai.md
+  title: "Singapore IMDA Model AI Governance Framework for Agentic AI"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ea95268106b08221bfa2848a688125b68f926f9d7e0d241424e324ec13812104"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-singapore.md
+  title: "Singapore Model AI Governance Framework for Generative AI"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d59ec2072c9fe8f4c05dcf2688677408b96ab4e58e83cf778e38190382564972"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-south-korea.md
+  title: "South Korea AI Regulatory Requirements"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b13b7686e8039af0f58ec1797e9eb4a9ae72b2e891504bb48039fe5fba5301bf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-united-kingdom.md
+  title: "United Kingdom Pro-Innovation AI Regulation Framework (CP 815 and CP 1019)"
+  version: 0.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7f83eef69d9340fb0da20cd7d638fcec722a575a98be091df566bfbe11838527"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-california.md
+  title: "California CCPA Automated Decision-Making Technology (ADMT) Regulatory Requirements"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fdbd75592744a4364ead1bb4a0e756eca63a19c266243e00a3a9c0c3909fcce3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-colorado.md
+  title: "Colorado AI and Automated Decision-Making Technology Regulatory Requirements"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "69765d3c21d6aa7203d4e1529a2f0ac2f07df4779a23a4d1a661f26d84902a24"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-federal.md
+  title: "United States Federal AI Policy (OMB M-25-21, M-25-22, and M-26-04) Regulatory Requirements"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e50c6e45faf4f91df4b159aa0440c699990cc438e6227e393328b4c666e1fa97"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-illinois.md
+  title: "Illinois AI in Employment (HB 3773) Regulatory Requirements"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a9a83d165c714d92811ed9d7afa1d114a915ce28694e483291ea53c57bdbefbd"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-new-york-city.md
+  title: "New York City Automated Employment Decision Tool Regulatory Requirements"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "602e45a0145a263a82db53d72229fcea31d661ec8f5bc5e684c32f4a4d7876f0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/jurisdictions/annex-ai-us-texas.md
+  title: "Texas Responsible Artificial Intelligence Governance Act (TRAIGA) Regulatory Requirements"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ee6c25fdeb1f638e2e821ad8ce560dc49fde14ead4d54b7c611e703d18ea42f1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/matrix-ai-model-risk-control-to-lifecycle-mapping.md
+  title: "AI Model Risk Control to Lifecycle Mapping Matrix"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "dc2957fcbf1337f94ad71a867c23395e37c336139b8f65de5a99b352d7a3c7e6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/matrix-etsi-sai-baseline-alignment.md
+  title: "ETSI Securing-AI Baseline Alignment Matrix"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4bf66f180e3e436da09a2131ccfce358f1283c5ab1f879a41fd6e51b0a014f9b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/plan-ai-incident-response.md
+  title: "AI Incident Response Plan"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "de1106d17101b1042d48d0855ddf607058c3d887e88af4f2088be3547abfb8bd"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/policy-ai-compliance.md
+  title: "AI Compliance Policy"
+  version: 1.0.51
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0e58c8fe5cccfcf9534ca475ffc58dfd8a95cedda0d01a517165b3d986fc7180"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-assurance-case.md
+  title: "AI Assurance Case Procedure"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "04161be107cbb7fe41f4fb009b7586fab930543cf1cb6e638805fc6aafaa8b1f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-audit.md
+  title: "AI Audit Procedure"
+  version: 1.1.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9b635c5df0fbcc2fd7ca605d165f4f927e1b5edf901375a2a566a94ba789f166"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-evaluation.md
+  title: "AI Evaluation Procedure"
+  version: 1.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "561d61b7668e227055f36fa98d8bcaad0af1c61487913abf9128eccbc2bc912a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-model-lifecycle-management.md
+  title: "AI Model Lifecycle Management Procedure"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "040cd1ce00e62d582978657f04bc5f5df828874b94e7d4604d4637a4e4bc906b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-model-risk-assessment.md
+  title: "AI Model Risk Assessment Procedure"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "be57795e9fee09c1abf601fd1f21caa67e5308fca8aa9c8ac2009a551f12e30d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-ai-system-impact-assessment.md
+  title: "AI System Impact Assessment Procedure"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8ad1a781f654a3081b0da8b4add7157791842d48e547a4dd655773882637bc95"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-foundation-model-lifecycle.md
+  title: "Foundation Model Lifecycle Procedure"
+  version: 0.0.20
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "53912e998ab4e64ba7f160ba5aea53710136238757c2c8833ecb947ed59ba1ad"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-integrated-ai-and-privacy-assessment.md
+  title: "Integrated AI and Privacy Assessment Procedure"
+  version: 0.1.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1208619ebae140297ad545b727d42db465ee6caa39ea76a28becb0e47b3da133"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/procedure-training-data-governance.md
+  title: "Training Data Governance Procedure"
+  version: 0.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "da01020d2e6a016134a1c7a4c8c1f0f09e00fb0d8a9b45664a9aaf8cbb455e5b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/register-ai-risk.md
+  title: "AI Risk Register"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "98070867d4cb77ce44e22542db7ea82c37cc25952d42dec14fb05338cc8fe8f9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/register-mcp-server.md
+  title: "Model Context Protocol Server Register"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5733b5f0f58a367fe55d65126875ad3e181c5111fa7ff92a3f4e37a01320949e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/register-model-registry.md
+  title: "Model Registry"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "41fb47e7f17f6cd18825b49ac7f711d034ba22665499a397dde640ca8d46e4b0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-access-and-agent-permissions.md
+  title: "AI Access and Agent Permissions Standard"
+  version: 0.0.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ddb275993ac2b2e9541ba55284417c7ba00ba4bca0a157005f7e0ccffb24c8e3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-and-agentic-development-security.md
+  title: "AI and Agentic Development Security Standard"
+  version: 1.8.54
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6341e7bbdec855044a0e31ac9fa720e9b49071d7e6a5d86dbf48abe2f11a7f04"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-data-quality-and-readiness-validation.md
+  title: "AI Data Quality and Readiness Validation Standard"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f4ebbcece75241bcc2ad49fb176c26df3092ae49a6216844676c7349eecff956"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-human-oversight.md
+  title: "AI Human-Oversight Standard"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "86e2bdc6c736098164ca2c324f54e973847ec20d8a2e3f052367824c4218592e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-inference-cost-governance.md
+  title: "AI Inference Cost Governance Standard"
+  version: 0.0.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9bc98ca6c58c958ae2fcd48335624d842158fcc69f35714864e73c2d3d84777f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-model-risk.md
+  title: "AI Model Risk Standard"
+  version: 1.1.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "55f513713b912bbb57f83f082b37b973f14128c4278df1456f00b34d24897f9d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-model-succession-and-identity.md
+  title: "AI Model Succession and Identity Continuity Standard"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "137e763400c5f1ff6bfef6fc327333c9058d8c958a5a07d7e62a7ef9f1417286"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-security-and-risk.md
+  title: "AI Security and Risk Standard"
+  version: 1.1.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c314bc63ff7d93907791e3909fb368d4fd818e14f2c8e8c1f8e9859422cec339"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-testing-validation-and-documentation.md
+  title: "AI Testing, Validation and Documentation Standard"
+  version: 1.0.15
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "764c09a3fe0a33d51bb0e3ba60c69ed06f8b06154a4eca55d088f83626de8169"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/standard-ai-total-cost-of-ownership-governance.md
+  title: "AI Total Cost of Ownership Governance Standard"
+  version: 0.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "695ea582156cc56fbd13d34ae91606289bc1e1e1b00995d995e73898e55adff1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-ai-assurance-case.md
+  title: "AI Assurance Case Template"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5128c9b49066c40d925e77fff2829e2a03bca9d61eb509ddb55479c8ded765e9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-ai-red-team-report.md
+  title: "AI Red Team Report Template"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b05193611c6168c636be5eb9c8db627d50824e06c762c0ca08c4c242831fb9f3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-ai-system-register.md
+  title: "AI System Register Template"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "999985a9f6ac48bd2ba92965a5676f1d2b5481ab7c6bef9c041f512b26f1a53e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-ai-vendor-security-questionnaire.md
+  title: "AI Vendor Security Questionnaire Template"
+  version: 1.0.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5d7e8f6ddc0ad52c35f8cf554f5502814e80a60a6b8bd1d953f9716a881e1cf2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-dataset-datasheet.md
+  title: "Dataset Datasheet Template"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "42f967f9d2810e307cd35314dbf84fb9470c315d7151b05454614e6fa2662701"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-model-card.md
+  title: "Model Card Template"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "021ccf6aadb56379a5dd4a6f40d87c7397229b07e47993f1e592e8001b047528"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: ai/template-system-card.md
+  title: "System Card Template"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d59505502a0edf550b4e9a24436594149b3f041a564b7a028a4575bf11d059e2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/framework-enterprise-architecture.md
+  title: "Enterprise Architecture Framework"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c27882d31e4e9068d38ab87209686db6d8b3ce6517ad770b6c3835551152c2dc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/procedure-architecture-review.md
+  title: "Architecture Review Procedure"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "18e811c53dc0d3822db76ccccef74307bacb3ba89c1ffca2f2a421e18c2dd4c2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-api-design.md
+  title: "API Design Standard"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "572b6285baedda3585cfbffeeae64670abae5df47766581e2342918c9a9fa926"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-architecture-decision-records.md
+  title: "Architecture Decision Records Standard"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "53e632172d98ff47a75fc5378c7977d80f73d7da13ad705db5bd256dc21657d9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-data-architecture.md
+  title: "Data Architecture Standard"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b2339ff2bb49da6e7636065ae6efecd6f2300ad5080d92f9bcb039ace00c7f35"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-integration-architecture.md
+  title: "Integration Architecture Standard"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e5c88b21c7f6d296079b5c288df58332f4d9e01dc481265f01a09178e72defdf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-reference-architecture.md
+  title: "Reference Architecture Standard"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9760ed406de495d49b6ec8a70b581054be728a55eb8253cbf2ed5297ef5db2ec"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: architecture/standard-technology-radar.md
+  title: "Technology Radar Standard"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2a18fe06f2b97b1bcc683adb9b9cdd750824a0b888b9357c5da52dd790a282b9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/annex-nis-2-implementation.md
+  title: "NIS 2 Implementation Annex"
+  version: 1.2.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1410601c2ed25c58574df738b4e56e6d1dd41b91d4982a9447d8da0b07c9dbf4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/energy-and-utilities/annex-energy-and-utilities-sector-requirements.md
+  title: "Energy and Utilities Sector Requirements Annex"
+  version: 0.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "11cd97bb71b2ca2d4998cc3a95f776e832bdacdd95e0ac54d9480bc0abba4f1f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/financial-services/annex-dora-implementation.md
+  title: "DORA Implementation Annex"
+  version: 0.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "67fb2e453d066a24509e8b55be23561b325662bacdf8b2271f24a5f62d4757b6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/financial-services/annex-financial-services-sector-requirements.md
+  title: "Financial Services Sector GRC Requirements Annex"
+  version: 1.0.28
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ec1f5b5b72c9c1a1cba9d7c09fc92153dba278ba5dc28a7291212277a02190fb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/financial-services/annex-mica-implementation.md
+  title: "MiCA Implementation Annex"
+  version: 0.3.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "bb41861c61811ca6f9d5b5bf91baca48d214db003cdf190705f30e7879bb1e13"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/financial-services/annex-sox-itgc.md
+  title: "SOX IT General Controls Annex"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "30fdafd6b51b1fe92fa737b8b26a22bd24709201c7647f685c4c10c179754be1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/healthcare/annex-healthcare-sector-requirements.md
+  title: "Healthcare Sector GRC Requirements Annex"
+  version: 1.1.31
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3397e3a90bdef506b33e18f4bbfa8b1e5c19571d6ddfe093b23c8927a01277cb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/healthcare/annex-healthcare-united-states.md
+  title: "United States HIPAA Sector Requirements Annex"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "38a41b467070f3dcec40d16328bf3c337c3bdb3874dc53ee0d98c1baf73d3759"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/healthcare/procedure-hipaa-operational-compliance.md
+  title: "HIPAA Operational Compliance Procedure"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "928b953bab88ca599da7f568abe7fa2933da2fd1283ee956484b097ec85bb719"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/annex-aeo-united-kingdom-cybersecurity.md
+  title: "UK AEO-S IT and Cybersecurity Requirements"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "be0732125d0838f6792b20b3ad3be3a5f31adcbe6116d3ad30c2a1fc96adf401"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/annex-basc-programme-overview.md
+  title: "BASC Programme Overview Annex"
+  version: 1.1.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e6fc90af54c74d198119f22458b1a1b6fa549ed22b97798fcde907abf9e7adc4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/annex-logistics-sector-requirements.md
+  title: "Logistics Sector GRC Requirements Annex"
+  version: 1.0.35
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f8aa089d2ed31af4b324164bb21750e4cf9409f49a9260faf692834f19d3b579"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/policy-basc-information-security.md
+  title: "BASC Information Security Policy"
+  version: 1.2.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3a22e3b7e12e7f3deef150813e314e9aa935181dfc86fe95551a2c03faa0da04"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/procedure-aeo-united-kingdom-self-assessment.md
+  title: "UK AEO IT Self-Assessment Procedure"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d8f59b8301bce0e14dd59db07f36786f8dfde3916faa738ba8d5dce63229a78d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/register-basc-it-compliance-kpis.md
+  title: "BASC IT Compliance Monitoring and KPIs"
+  version: 1.2.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "20ca95cdf19acf801d272ad01ffebb2c99146c8ba2542b3912330ff31589df05"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/register-basc-it-responsibilities.md
+  title: "BASC IT and Information Security Responsibilities"
+  version: 1.1.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5eb9e83605794737218443cd46795568b1b19d7bac3c5278e8497528cbb40fbb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/register-ctpat-united-states-it-controls.md
+  title: "US CTPAT IT and Cybersecurity Compliance Controls Register"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2875d4054a6ae74925d368f81338e87ffd0c2a0bd5204899cae5b2384cd6c4aa"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/register-ctpat-united-states-msc-controls.md
+  title: "US CTPAT Minimum Security Criteria Controls Register"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "96b08f05434ebaf4fc8e7ae5bfd071b9279342a833202982ee668893e5d3be80"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/register-pip-canada-controls.md
+  title: "Canada PIP IT and Cybersecurity Compliance Controls Register"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fec70707a7b93e352e0b8c2317ca3f68976782d542caafe6fadcc8100e108c90"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/logistics/template-trade-compliance-gap-assessment.md
+  title: "Trade Compliance Programme Gap Assessment Template"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6e15abc5d138fb20879faae811cca839af6254800e1a5a8a6f8b5edaaf18e15a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/matrix-grc-compliance-alignment.md
+  title: "GRC Library Compliance Alignment Matrix"
+  version: 1.12.17
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e6978f448cf1f53d9f3e7d0c2f4ce7dcf389adf45b673e98894d2f38f8de9a02"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/policy-compliance-and-audit-management.md
+  title: "Compliance, Audit, and CAPA Management Policy"
+  version: 1.0.40
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a66c532c7cc7478d2c9a538cf13866654d06ed144eafa76c7a2c92e48e8a0416"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/policy-legal-and-regulatory-compliance.md
+  title: "Legal and Regulatory Compliance Policy"
+  version: 1.0.38
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e62b4fa0ff9e3d16bf7dcd188b15db66d6eb4aee7f92e94a822036aa1818ce14"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/procedure-audit-planning.md
+  title: "Audit Planning Procedure"
+  version: 1.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e3f2e287e32f717eb4d463b396d6603958b61d98bed61c61be680a14a5f2260b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/procedure-capa.md
+  title: "Corrective and Preventive Action (CAPA) Procedure"
+  version: 1.1.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2a481f4379c2a8a823911bbba759e6574d44d10c565fd390a5693646ba003285"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/procedure-control-testing.md
+  title: "Control Testing Procedure"
+  version: 1.1.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8ac6cdd20d328288f5c57783b060dee3c0867483bfe659994c36ae107bc01a2f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/procedure-mergers-acquisitions-due-diligence.md
+  title: "Mergers and Acquisitions Due Diligence Procedure"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4cc7e54c755ebc0ebf5fce4b7825d9519964a1c90cddf5bdf7e7c9418a0de5a4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/public-sector/annex-canada-public-sector-requirements.md
+  title: "Canada Public Sector GRC Requirements Annex"
+  version: 0.0.28
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f58da83b5727f80d0383fc03d993e045cfc166e7178c1c6b1d13cfdba8efbce3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/public-sector/annex-eidas-requirements.md
+  title: "eIDAS Sector Requirements Annex"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "55055a6a73963594c632242380a53199877de0e7fd52ff75c4676b04ef4342e0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/public-sector/annex-fedramp-requirements.md
+  title: "FedRAMP Sector Requirements Annex"
+  version: 0.0.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d7c9358b6c052273603048ea7c74cf1e0d3082df514147e7265433f141555812"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/public-sector/annex-public-sector-requirements.md
+  title: "Public Sector GRC Requirements Annex"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f71bd9d5c39950390ad2875bf697db362f79a9bc24238569587976c284b4ebdf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/register-compliance-obligations-template.md
+  title: "Compliance Obligations Register Template"
+  version: 1.0.21
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "076b3f1b6f3a49a1cea2b9157331e0e6077b55c1372b138b9cb297901fbb59eb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/register-global-regulatory-applicability.md
+  title: "Global Regulatory Applicability Register"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "07f85ea52547fbf59bc6853a7b6da05bdb5dd8849d6a6773fc11d3421898aa7a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/standard-internal-audit.md
+  title: "Internal Audit Standard"
+  version: 1.2.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "da592ad657aefc6f9a5c2b268bed52d8fa7674f60fbcf03e7d36936c4f6ed863"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/standard-sanctions-and-export-control-screening.md
+  title: "Sanctions and Export-Control Screening Standard"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2da1a11b6f236071d50f3895c257ff4ee010ff8cdb7396065fddd9de53005278"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/telecommunications/annex-telecommunications-sector-requirements.md
+  title: "Telecommunications Sector Requirements Annex"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "67c34e9ef297c22b75174c5558b81d0ae468ad805229718a175a6d0ca28937bb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/template-audit-evidence-package.md
+  title: "Audit Evidence Package Template"
+  version: 1.1.20
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0877fd04a3f212f94b81c3b1eab65fe32ad228058675729dc4ec74e7d0358280"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: compliance/template-regulator-interaction.md
+  title: "Regulator Interaction Templates"
+  version: 1.0.15
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "94913e361ad75ca6f52a943755419b6cbf0feb32f977b892941767e1df7d0587"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/framework-crypto-asset-governance.md
+  title: "Crypto-Asset Governance Framework"
+  version: 0.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "10a6f8a865a62f848334c837c2e87ff16c1ee17a765405c29abec5e745aa14df"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/register-crypto-asset-inventory.md
+  title: "Crypto-Asset Domain Inventory Register"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "493ddfd05d25a5ba4671ba775d096cb2de718a6dc7c41f9fa0e20dfc186297c2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-crypto-asset-regulatory-submission.md
+  title: "Crypto-Asset MiCA Regulatory Submission and Templated-Filing Standard"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d357ab5bf7e1bb00e383f03534a287bbcdad878796662803d0a8281e4a8d5604"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-crypto-asset-reserve-and-prudential-requirements.md
+  title: "Crypto-Asset Reserve and Prudential Requirements Standard"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "72bddf302d571e62a32614045d04a7c397139bbdef9b46a39899c81db633d595"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-crypto-asset-service-provider-vetting.md
+  title: "Crypto-Asset Service Provider Vetting Standard"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "86de24f41652eafffae814ea70c284985d3690f49cb5a98426da7259b17388e8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-crypto-asset-white-paper-disclosure.md
+  title: "Crypto-Asset White-Paper Content and Disclosure Standard"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4f8c1c8944da0113b36d573b688da582cca79fdeedd110faef88aac95334624c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-digital-asset-custody.md
+  title: "Digital Asset Custody Standard"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ef7d72b57cef0b61df71272cfb09cfbad5e6d9e34b4c4907f8aa2933f6e1dc8a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: crypto/standard-smart-contract-and-oracle-risk.md
+  title: "Smart-Contract and Oracle Risk Standard"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "089155b71da2b1ff5637c60b381b844601a3e6893693fbdf694b67e1d9bbd135"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/guideline-ai-coding-assistant-security.md
+  title: "AI Coding Assistant Security Guideline"
+  version: 1.3.23
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "363f9ca333afc448fdb8b18f4b6e25e619a594e3f5da914ea4aad49fb13cd12f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/policy-secure-development-and-engineering.md
+  title: "Secure Development and Engineering Policy"
+  version: 1.0.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c3bce1e85833591fb2ee092098a47cc2d4773c48196c4695ec3ab82c59fb329a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/procedure-secure-code-review.md
+  title: "Secure Code Review Procedure"
+  version: 0.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c2d7982098cd266d25c4011ee57b2b97c6c8d443adef6c3544de310e57d31e0f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/register-compliance-controls-and-gap-register.md
+  title: "Compliance Controls and Gap Register Template"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a737930a1381b6a15ccb62532c626ecec05e25d4cfe9d150a9a798e6d8f4a50c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-api-security.md
+  title: "API Security Standard"
+  version: 0.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3a176c96d70fdeb9d6deb5b61bf1dc1f3bc4558c59937cae82672a76f2aade4b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-cloud-hardening-baseline-aws.md
+  title: "AWS Cloud Hardening Baseline Standard"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "182a8831cffd2a01a254381261a10ae58adc3c3674eab3bfa089745685574b75"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-cloud-hardening-baseline-azure.md
+  title: "Azure Cloud Hardening Baseline Standard"
+  version: 0.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0bdf9779a9733ea5712998a0c4a74dbc1e02e6d176b06f2d038b63dd89f7005e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-cloud-hardening-baseline-gcp.md
+  title: "Google Cloud Platform Hardening Baseline Standard"
+  version: 0.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "13afb29bfa01d43ee72ffe1a1955edbf921e7756ee868df02ff2ac2b38a9bf49"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-container-and-image-security.md
+  title: "Container and Image Security Standard"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3caf2b2396e77de5ca34baecfee8b5b6039d36fe0a3bdeeb10645d4b6598e730"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-developer-security-requirements.md
+  title: "Developer Security Requirements"
+  version: 1.1.40
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4167c711cd0a9c651c889e01b3a9097726bc7fa88e7386b31a99e910a8cc2dfa"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-devops-security-requirements.md
+  title: "DevOps Security Requirements"
+  version: 1.0.31
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f669c0a557d23f71db4bf40634d0b8c723efe4c0ac1aeff03a00df0c6691c3bf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-jakarta-ee-application-security.md
+  title: "Jakarta EE Application Security Standard"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "658103b1b43746b088646e0e239a8a20c3bd1186904e364d41b55478208d45ce"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-mobile-application-security.md
+  title: "Mobile Application Security Standard"
+  version: 1.1.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7843ceba98e9f710d93825490bc7092e08ec1b99fad31df350bca9ae5d9f5fb7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-quality-assurance-and-testing.md
+  title: "Quality Assurance and Testing Standard"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2cae156e97351d46da67d2eceb1287a5e3be6f894df3c93197d863a195ea38c7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-security-baseline-and-standards-reference.md
+  title: "Security Baseline and Standards Reference"
+  version: 1.1.39
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "51d6812b380cd1a0b460c85ee16d1d0489fa8f777019b7677d2f18d649a0c224"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-security-quick-reference.md
+  title: "Security Quick Reference"
+  version: 1.1.32
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "375639f63a907890b48dc69b3e64e913482fddcedd8c79d5991e0c74bd492f0c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-software-composition-analysis.md
+  title: "Software Composition Analysis Standard"
+  version: 1.1.21
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3f9bdd5c780625759c1f4b36f2ebdb8b4411caaa1b1433e63ffdd32389edc478"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: dev-security/standard-software-evaluation-acceptance-and-lifecycle.md
+  title: "Software Evaluation, Acceptance and Lifecycle Management Standard"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3307a169da7af5e90fdd9b19a32c3342cbee5c8392dcd6b36fddf360b74c9e3e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-ai-data-governance.md
+  title: "What the governing body should require for AI data governance and classification"
+  version: 0.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "65b48dbdbba14e9ce6724f074a1a970c229ee794981214251aa029d07e20a36e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-ai-incident-response-readiness.md
+  title: "What the governing body should require for AI incident-response readiness before production"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "15977df9122d4f3f710553cc990592fa28e8438982a4192a6793476d0168351e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-ai-production-approval.md
+  title: "What the governing body should require before an AI system goes into production"
+  version: 0.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "44ec673f9ce407f87a2eb5154a9688bcb4ff8f53bee59efbdaa4706fcf2ad5aa"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-ai-resilience-continuity.md
+  title: "What the governing body should require for AI resilience and continuity"
+  version: 0.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "17be64a0525edd1b08789fda2b35dd2d4024bedf1156cbdb44af88a175e5014e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-ai-supply-chain-oversight.md
+  title: "What the governing body should require for third-party and AI supply-chain risk oversight"
+  version: 0.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "59cbd53bd5ffff6787d5c0c2bcd4074613409e666f8ab55e184514745b8142a3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-crypto-asset-governance-oversight.md
+  title: "What the governing body should require for crypto-asset and blockchain governance oversight"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "59559fcbfcc0619e1f8a13ad2950b1f13a62839c375d089154598da92afee033"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-enterprise-risk-governance-oversight.md
+  title: "What the governing body should require to know its enterprise risk is governed"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0f8254e651db636eab1253beffb77d4f07e0e8dd0a7ac4621c759a46f070617a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-it-operations-governance-oversight.md
+  title: "What the governing body should require for IT operations governance oversight"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "663c7cfa44faa1db95b8b889000a997f32856725955c2c1556c900321283b7dd"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-secure-development-governance-oversight.md
+  title: "What the governing body should require for secure-development governance oversight"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "39af05238aede1b16e7334e0b137a42bc3466aaeffbec3f8837c9fa2486a5789"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/briefs/brief-workforce-conduct-oversight.md
+  title: "What the governing body should require for workforce, conduct, and operating-model oversight"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "bb456c4ef78017e36273338682026bfdb6da72302f54227083ee0930e4289a6a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/decision-narratives/decision-cloud-concentration-exit.md
+  title: "Choosing how much cloud and supplier concentration to accept and what exit readiness to maintain"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c36512bd783d4f32d3aaaa9457f9dcf22bfbe867b8d005ed85de8e18f11db996"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/decision-narratives/decision-human-review-oversight.md
+  title: "Choosing between human review, human oversight, and autonomous authority for AI-assisted work"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "85e12569ea58258fa254b6d35ca7bd46f0c541c402b8376bb7249dc09202b2a8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/journeys/journey-ai-idea-to-retirement.md
+  title: "From AI idea to retirement: the governed life of an AI system"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "06d2cef12e3b537f777caa06bbc4b6530817a4c8ce3b04adffaab7e06ca4a53e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/journeys/journey-privileged-access-assurance.md
+  title: "From policy intent to independent assurance: the journey of a privileged-access control"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "71bee1d71235dfcdcdd92411dd21338b2cbe32881dec687f55179d7fc99c566a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/journeys/journey-record-retention-destruction.md
+  title: "From retention rule to destruction evidence: the governed journey of a record"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8c3e79822b82f27bddc9c84ce08ab3085115e2826888a3b650bbcacb406b07fb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/outcome-maps/outcome-map-continuity-recovery-readiness.md
+  title: "How leadership can know, with evidence, whether critical services could continue and recover after a disruption"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d39e070b3122e6bc47c96c778f2216eb2b0fae7f22c0adb9db0b571c62ed68ae"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/outcome-maps/outcome-map-control-effectiveness.md
+  title: "How leadership can know, with evidence, whether the controls it relies on are operating"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "98e3caf175cdfbb3071e47c30474b8437547f8ba079415b5606eda9955fa0ef5"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/outcome-maps/outcome-map-regulatory-obligations-coverage.md
+  title: "How leadership can know, with evidence, whether the organization's legal and regulatory obligations are identified and met"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1b7553f5b0639f09a54fa2709ccf0229d44e4284fe1867c6468b17cc1cc2e736"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-ai-inventory-risk.md
+  title: "What the governing body should ask about the organization's AI inventory, risks, incidents, suppliers, and change"
+  version: 0.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6ae65dd79ac13f6eba9df47651b3b6bc0448ec993985f1b9a9d1c6cb21bce389"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-architecture-technology-debt.md
+  title: "What the governing body should ask about enterprise architecture and accumulated technology debt"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "42431c8c51f2ab8a4ba3434cfe2dd8a2e98ebacd7c151e14b000331037c8e60f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-crypto-asset-governance.md
+  title: "What the governing body should ask about the organization's crypto-asset classification, custody, reserves, disclosure, providers, and smart-contract risk"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "35777b03ebf00f248e93ee756a92e728cc37fade1142c143081057ea7fc4d8a2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-enterprise-risk-appetite.md
+  title: "What the governing body should ask about risk appetite, the register, acceptances, early-warning indicators, and board reporting"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a9a544609e9d47472776b9323553a7505e29822b23b497037e4a35eeb31dc5d0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-it-operations-governance.md
+  title: "What the governing body should ask about the organization's change control, patch posture, estate inventory, monitoring, and service performance"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "998d092e62665f538744b8262ca028285388e2afbdfe38c7c82eb68dc85aa8ac"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-privacy-data-protection.md
+  title: "What the governing body should ask about the organization's privacy, data protection, cross-border transfers, and breach response"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "559de4160b9f584dcef098a7edefd74edea3fef223be922295aa8febfe6a2553"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/oversight-question-sets/oversight-questions-secure-development-governance.md
+  title: "What the governing body should ask about the organization's secure-development model, code review, dependencies, pipelines, and release quality"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d54a7dd533829ef244f8289cfb11d940e4e154f846b05a7338a7116899f769e4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-ai-agent-exceeds-authority.md
+  title: "When an AI agent acts beyond its granted authority"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "be95fbba346de7c4c93e197a7c14f61ff246c80637bccec24cb73f3615a64843"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-ai-suggested-malicious-dependency.md
+  title: "When an AI-suggested dependency turns out to be a malicious package"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "02ffc59315f177ecab46356fe3c344458856938cc53811efff088d35bf42f915"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-critical-supplier-outage.md
+  title: "What happens when a critical AI supplier fails"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0cf487cd9d43ece35df9ef9f7d1d50d91165697ed3e3376f14096791c73c210e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-crypto-custody-key-compromise.md
+  title: "When a crypto-asset custody key is compromised and client assets are moved on-chain"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5397c0d8be332814e5fd6a88ff501c4933d75facfb12d0e3ab89e73d3e5b150c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-identity-provider-compromise.md
+  title: "When the enterprise identity provider can no longer be trusted"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a18696c3724411f7c6cf4dc5910b0b65912f07f10ec68075915e63be135e661f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-jurisdictional-data-redesign.md
+  title: "When a customer-data service must move after its legal operating boundary changes"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "60460192702e8c449eb90a4c2d5ba53744e5d7789f9786fa1693668d1cae6fd6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-release-signing-key-compromise.md
+  title: "When a release-signing key is compromised after software reaches production"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "58cbc36576d5051f8dcbf0381fc4bb25ed09c5e26e070d31b4f10c092d777220"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-risk-appetite-breach.md
+  title: "What happens when a monitored risk breaches the appetite the governing body set"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7dab2d2c2686eaea110b6fa260cfa1395e12a7e04eb6bf9a8f39ec20d8762038"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: executive/scenarios/scenario-unauthorized-production-change-outage.md
+  title: "When an unauthorized production change takes a critical service down"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8a08ca378e3276a91abc338784a9fa2ba2d9dda4029a3e19b7737a1601727b75"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/charter-governance-library.md
+  title: "Governance Library Charter"
+  version: 1.2.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "df9537d193ac018efde39a6cbe8cc692132dc4f07e7eeb9b508f152d59d46561"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-continuous-assurance-and-improvement.md
+  title: "Continuous Assurance and Improvement Framework"
+  version: 1.1.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "97eb156f7a0f109efe74d65ec9c2ed2df97938be81ecf12d138bb99e58a7f19f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-document-architecture-and-interrelationship.md
+  title: "Document Architecture and Interrelationship Framework"
+  version: 1.1.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f0be8a25d177fe7cb0427b638ecf75d30bb623c5b3eda657eb427009de827047"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-governance-performance-and-improvement.md
+  title: "Governance Performance and Improvement Framework"
+  version: 1.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "74a69c6b089ab4130b5900af565a368b7f51fec82e90c9b6c8b2336111609481"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-governance-relationship-and-flow-modelling.md
+  title: "Governance Relationship and Flow Modelling Framework"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e9fe1ddda364deaa7d443b1fcf3a4c546fc9b95458dc8d14df404b8650a8f091"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-human-capital-and-ethical-conduct.md
+  title: "Human Capital and Ethical Conduct Framework"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c9b1551f2add4573bc4baefe3766a032ce5095c81f731b60b2ad2cb2a7a946f1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-metrics-monitoring-and-performance-reporting.md
+  title: "Metrics, Monitoring and Performance Reporting Framework"
+  version: 1.1.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8f90b7ea808044e37e93e53f284a0a47a6fb4a026054283ad8209e67fa1e0145"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/framework-sustainability-and-responsible-technology.md
+  title: "Sustainability and Responsible Technology Framework"
+  version: 1.2.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3ce3d23d4886fa747cd2b48cd2a7fe89b0b5ae23b914b206c5f90649729a8071"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/guideline-esg-and-ai-ethics-disclosure.md
+  title: "ESG and AI Ethics Disclosure Guideline"
+  version: 1.1.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "cfee6530d6ca4232f64800ee99a5cebc2fe0f961b0261deab8bd474a2101db8c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/guideline-minimum-viable-governance-structure.md
+  title: "Minimum Viable Governance Structure Guideline"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7818771388a1140abd55e15cc4032b727f1a3f4b43843c0cae8077637f12db1b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/matrix-cross-framework-alignment.md
+  title: "Cross-Framework Alignment Matrix"
+  version: 1.1.28
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "826e70754d797b4dc6de464da2ac4d46b72d2e4cabf7afc580fce717f612de41"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/matrix-reverse-framework-control-crosswalk.md
+  title: "Reverse Framework Control Crosswalk Matrix"
+  version: 1.0.20
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "76acc24408e8450d347fbfdb88f5d2a9fff21ba1f9b609a8ac2e04c11e85e607"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/policy-digital-twin-and-simulation-governance.md
+  title: "Digital Twin and Simulation Governance Policy"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "95a925a300d88b551f08dcb0bff9d9c9ec21933c5cc8dc8dfd7be0614c961673"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/policy-exception-and-risk-acceptance-management.md
+  title: "Exception and Risk Acceptance Management Policy"
+  version: 1.5.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0826acf06d6c971e83d054d60bde34a7a58e24521dffc9f0a00bd89976680515"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/principle-capability-is-not-authority.md
+  title: "Capability Is Not Authority Principle"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0a4b752c0d75a02554dfdd9132682ffdfb9772a5a428a05e5126b4c6213a85a4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/principle-fail-closed-automation.md
+  title: "Fail-Closed Automation Principle"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fc3b687b85569a3c37521e48d96145fd93fa992f42b92378a6400e50e3655deb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/principle-integrity-and-trustworthiness.md
+  title: "Integrity and Trustworthiness Principle"
+  version: 0.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "397f1616dbbc0d667351843e004ce0f9e70a4e43379072e9a9f2500a99aaa1a4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/procedure-continuous-improvement-register.md
+  title: "Continuous Improvement Register Procedure"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7d58a48140fa53d738aea587222ba755da95e6446609bf9d3927cbd9c3140191"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/procedure-grc-programme-management-and-annual-review.md
+  title: "GRC Programme Management and Annual Review Procedure"
+  version: 1.2.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d9b0098d796f72311139b5fe4f561cd9fc1f95ea4fb460ee631cb1db91f4453e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/procedure-library-quality-and-review-cadence.md
+  title: "Library Quality and Review Cadence Procedure"
+  version: 1.0.27
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5c82697b10ec0fe88f03b123fcd3b8ec90afc96fd3fd4d8281b91b27bdac4a8c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/procedure-standard-version-upgrade.md
+  title: "Standard Version Upgrade Procedure"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c5281df320802c80d3ffa1c5c8658e6dddd3e0c936421fe6176adfe09e1d512a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/procedure-whistleblower-and-incident-reporting.md
+  title: "Whistleblower and Incident Reporting Procedure"
+  version: 1.0.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e7923cd80ede8a659a115beb186175906144bed1a3c72bc426addb9c9a783343"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-ai-security-tooling-landscape.md
+  title: "AI Security Tooling Landscape Register"
+  version: 1.1.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "36c71debed0f42790cf8699fa3548192f4b93d4593dc436393639bbc5e880d6a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-canonical-citations.md
+  title: "Canonical Citations Register"
+  version: 1.6.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "00f697eb57040302125a611eadc67c489ab4994ef3be169469d53544d2c8a14d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-coverage-gaps.md
+  title: "Coverage Gap Analysis Register"
+  version: 1.1.53
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7d67c1cdc37cb81478b7a70e0182c2755bbd655759ff4073163817d1a0699f46"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-data-retention-schedule.md
+  title: "Data Retention Schedule"
+  version: 1.1.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fed812caba3e53df01d4e682186f1c2e7822cb4b24806d5d51ccd1586340d5e1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-digital-trust-and-assurance-metrics.md
+  title: "Digital Trust and Assurance Metrics Register"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8ea8cb8fbbbd3cd1a7d73402a2d58c3aad4917b2db77f94a2d39b4fa98f5520b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-document-index-and-classification.md
+  title: "Document Index and Classification Register"
+  version: 1.27.238
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7dbec76491bb2f0d18355aa1637fbca61cf0648d5444c8a275495341ab791cde"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-glossary.md
+  title: "Glossary and Acronym Index"
+  version: 1.4.26
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "55cacd1fd75e1b55d056287bd5295533a5c4dbcaef37fd8bf67527985fe69e3d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-key-terms-and-definitions.md
+  title: "Key Terms and Definitions Register"
+  version: 1.2.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6bb90e1dc4b186930a3f0ee219f382f3f651f05e60d3c4d14a2c339f6cdcf722"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/register-role-authority.md
+  title: "Role Authority Register"
+  version: 1.7.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ca19888363932a80b1952828c45a956f4872be0b125cacaf90728e9576617729"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/specification-audit-programme.md
+  title: "Audit Programme Specification"
+  version: 1.17.343
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ec623e4c16ee05ba3293113e17b5284fc3c0b1c8c81226a4b5d6fb6559ed4923"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/specification-citation-verification.md
+  title: "Citation Verification Specification"
+  version: 1.2.41
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "54f3af5638b4d3a8e15ec38e3e874621626eed53fa888c4bc11bf1b8129a4de1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/specification-project-governance-separation.md
+  title: "Project Governance Separation Specification"
+  version: 1.0.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1ba9496aefbb7b66c72ea44182628385d8961a9a3f092558750984eaa10ab7ff"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/standard-delegation-of-authority.md
+  title: "Delegation-of-Authority Standard"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3d2ea0d185880dff911df104faea194cadc22719c01c7d98b2e8dded839a9e6b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/standard-emergency-authority.md
+  title: "Emergency Authority Standard"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ef09df547f7d6c0de9bb5cae0f69d0ade7d389d52651d6c186f63bb1c5a491e0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/standard-maturity-assessment-methodology.md
+  title: "Maturity Assessment Methodology Standard"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5eb230fccde6525ae28bf46130a511a9e2016d833607a64793c08491d06815c3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/standard-records-retention-and-destruction.md
+  title: "Records Retention and Destruction Standard"
+  version: 1.8.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "cc6d1bda29eef3457329beea97008805d4ebd6a4c93e1ffdc0f49659b8d933a9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/standard-semantic-continuity-in-migration-and-retirement.md
+  title: "Semantic Continuity in Migration and Retirement Standard"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "82cf272b16f5cb8869badcb5d324514df1f2b425392934dd261c5cb731279623"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/template-citation-verification-worklist.md
+  title: "Citation Verification Worklist Template"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "90a6374b5c953953a130689d5932891b66ab3ac725912c05e8ed22b1294693c0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/template-document-review-record.md
+  title: "Document Review Record Template"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1d5361d45936d72840f8ca2e3974e622d13dc5a92321d2ac6c9509033cc521d2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/template-executive-narrative-subtypes.md
+  title: "Executive Narrative Subtype Templates"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "45e3a05b89cf4a8ce65843549440f8931190b1a8f1886b3cffd1786d750c95b9"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: governance/template-library-health-report.md
+  title: "Library Health Report Template"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f6e3cf325feaff95a0a505cccfc8bf2bad357a0a9202d800d73d1a1178cb0d1b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/framework-it-service-management.md
+  title: "IT Service Management Framework"
+  version: 1.2.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "95725757c8a5f55f40080856f92402ee5d3fcc9df9d0b710fd61070cf1c13665"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/annex-bms-overlay.md
+  title: "Building Management Systems (BMS) Overlay Annex"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c24ca8181bccd081941d68811f78874f0e2d4d82271887968233a10c66bf0d01"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/annex-ot-security-overview.md
+  title: "Operational Technology Security Overview Annex"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "13c2e3c30dd36439ddc48c00cb4424564ee6d6cb98f758e50f4543b1b7114c01"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/procedure-ot-change-management.md
+  title: "OT Change Management Procedure"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6db4604539ea9656f302e34319467bef61f8490e2be5c5039b6b17044b14e546"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/procedure-ot-incident-response.md
+  title: "OT Incident Response Procedure"
+  version: 1.3.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "70101aa2da9a7d7928f125cae2cb55f4b62dffd70fbab08094ca0096a1ce949a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/register-ot-asset-inventory-and-lifecycle.md
+  title: "OT Asset Inventory and Lifecycle Register"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "60c085940599a5586ddc73740c8b6d7f832d651d587e087299672902dcb06fb2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/ot/standard-ot-ics-security.md
+  title: "OT/ICS Security Standard"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "39156eb7207708634d4ccdeb69d61f2129e83ff00d5de0c16de83c2923055cbf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-change-management-and-configuration-control.md
+  title: "Change Management and Configuration Control Procedure"
+  version: 1.3.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6106782a1aef411a441353f6a7c0287142d89e646f4dc0bcf99bc80a6d96421a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-endpoint-management-and-device-compliance.md
+  title: "Endpoint Management and Device Compliance Procedure"
+  version: 1.7.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b50e3250a21d01c5e1bf868332b99d53b416ff3b2f243b028ca6e288c40e0669"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-media-handling-and-transport.md
+  title: "Media Handling and Transport Procedure"
+  version: 1.10.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "01879a6d4b1f0446ab715117a73243d60a96d2f2c4a40201dfcfc10ee643c014"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-patch-management.md
+  title: "Patch Management Procedure"
+  version: 1.0.29
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "628370c574675467bb4f5594a25833b9e6b17a8547bb7ba46e6422ce4bfbfde0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-release-management.md
+  title: "Release Management Procedure"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "19f21d5ee0172a83c6bc98487a0854b85d45cad4daae28c36366a94b50df1005"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-security-monitoring-and-alert-management.md
+  title: "Security Monitoring and Alert Management Procedure"
+  version: 1.4.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "609803a16959e7a499d932ad283679f2718f8e284382819b68ac7c8289bd63af"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/procedure-threat-intelligence-and-siem-operations.md
+  title: "Threat Intelligence and SIEM Operations Procedure"
+  version: 1.3.18
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f602a045b0e963778856180eaf3a0954db93ff1a8639fdc2f3c1aca3034766e8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/register-asset-inventory.md
+  title: "Asset Inventory Register"
+  version: 1.1.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5f7949f08952590656f0ed287b6c00a094a775fbe9f2e9d1381c22246bdd8fbf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/register-it-operations-kpis.md
+  title: "IT Operations Key Performance Indicators Register"
+  version: 1.1.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4eca540f10778f6a86a0ebc5802bc1b02cbe1744feadb17b43f7c78e93bd74f2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/register-it-security-operations.md
+  title: "IT Security Operations Register"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "933bccb25059c6f60ed612ffdeb1b42482e6aa0624350e19d07b858c7f8ad596"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-capacity-and-performance-management.md
+  title: "Capacity and Performance Management Standard"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "47d465e2a0e3e5b123577ba854ebdc990aa46b6fb3c99e6f6738b71d8e8001a6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-certificate-authority-management.md
+  title: "Certificate Authority Management Standard"
+  version: 1.3.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0504c47f08c1f7c6c7638343e702bafbfd29fd10ba419e4e55fb7fb4bbcfdd9e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-cloud-security-configuration-baseline.md
+  title: "Cloud Security Configuration Baseline"
+  version: 1.4.23
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ac57321ca81a991bf7525c80199ed68d81a52ac283a6d462c43a383f852802f1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-it-financial-management.md
+  title: "IT Financial Management Standard"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "603aa5be44d66c4b0cf11661399cc5c096f9c7f65ebf5db6efa468a4d0e3d855"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-network-security-and-segmentation.md
+  title: "Network Security and Segmentation Standard"
+  version: 1.4.21
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "74bfad33991e2cd5d60e863c90892fa213fc93d7002d0589984cc79aea9c24d5"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-observability-and-telemetry.md
+  title: "Observability and Telemetry Standard"
+  version: 0.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "52f87143bcd69b75a09fbfa96e2d4249d0590ec6eaef82398d4280054b3d6013"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-physical-security-of-it-infrastructure.md
+  title: "Physical Security of IT Infrastructure Standard"
+  version: 1.3.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "41940b486a64ad2f7f419de240ec76df53a9a092e4b2919d3e2f48636fa90445"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-production-security-requirements.md
+  title: "Production Security Requirements"
+  version: 1.1.32
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b2e7f6a79c5b6e5593437633f163d116f2d744ab3382dd0f4018bfc14eb63505"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-service-level-management.md
+  title: "Service Level Management Standard"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "60fd9b308233e006a097ab9f7c303e738dd275bd919d095c34ece40199c87cd0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: operations/standard-site-reliability-engineering.md
+  title: "Site Reliability Engineering Standard"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5c5a509f03dc98099511779988bd820d4a9a9ef835d60bd1e8b6bb83475311c4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/annex-legitimate-interest-employment-monitoring.md
+  title: "Legitimate Interest Assessment for Employment Monitoring Annex"
+  version: 0.1.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6901eaa5de566858a04eb4717a6cb9e74eb231cd629273e08aeb2df06a7d439e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/annex-privacy-jurisdiction-index.md
+  title: "Privacy Jurisdiction Index"
+  version: 1.0.66
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6ae1e37c68d643863d01fdef60e435a8378d02ffad5d0c4ba24afcd6854b35a8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/charter-privacy-management-programme.md
+  title: "Privacy Management Programme Charter"
+  version: 1.5.24
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d75e072fe1a0ecb744985e0fc342ceedf82820bebe805e76bf579950bacc4560"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/framework-childrens-data.md
+  title: "Children's Data Framework"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "dc7fc962afa3a177b891d2e102930630c4f2cf315643295fd0dc8d71ce1b4e29"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/framework-consent-management.md
+  title: "Consent Management Framework"
+  version: 1.0.17
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "840ee95324c9ca17a595c26aa75f598b5a35f56db4ff5683979fe9eff7622137"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/framework-privacy-by-design.md
+  title: "Privacy by Design Framework"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "123558c83c89ebeeaa3945dd4001673563d759f52f0a243f2c6c3a100a1340aa"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-australia.md
+  title: "Australia Privacy Regulatory Requirements"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a60d8ea63b2a4443743a65a833e093d6f03b9a99f8bf09d29c30212b6e3989bc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-brazil.md
+  title: "Brazil Privacy Regulatory Requirements"
+  version: 1.1.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "df632f601081e86737d1915176b76622f06c00008baf69437a45c5291985fbbb"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-canada.md
+  title: "Canada Privacy Regulatory Requirements"
+  version: 1.1.33
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "90d5ea15cb4c9026902eae35bd1374fde89f396747b3bcc180eb998dbb2610a7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-chile.md
+  title: "Chile Privacy Regulatory Requirements"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4757ad93e4bec942aee558aa633996aa673a9fc3e14b57cdccbb7cb61fce7c34"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-china.md
+  title: "China Privacy Regulatory Requirements"
+  version: 1.1.18
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "44942be4264be3d385449ae4350fd6fc75828fc3941ad726be2e00ac2e48de81"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-colombia.md
+  title: "Colombia Privacy Regulatory Requirements"
+  version: 0.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "32c557790937ccfb7b68a91bf72013c262898d1048165153174c05edcf270d79"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-ecuador.md
+  title: "Ecuador Privacy Regulatory Requirements"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0390b946e14b5d307d91c2cd5b64b4dbf534bd6cd3c65186adc860c302b3ff69"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-european-union.md
+  title: "European Union Privacy Regulatory Requirements"
+  version: 1.1.26
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8c0a27508a56e40f10713eeaf7de7db7143c9f59d127c455fba25282da404b45"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-india.md
+  title: "India Privacy Regulatory Requirements"
+  version: 1.1.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "17704b6e094ae8149a31864c8e72b90fb8530f1cf9b500d0095c8d417b626d59"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-indonesia.md
+  title: "Indonesia Privacy Regulatory Requirements"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8a60c5a331dd91b2d3fefbf4f1752b0dc17b2d83af60e35edc14f17c79674b44"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-japan.md
+  title: "Japan Privacy Regulatory Requirements"
+  version: 1.1.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "245a9b4f372998d261bb5e361717395b0573e3d7197928ff11a0315ca5f24963"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-kenya.md
+  title: "Kenya Privacy Regulatory Requirements"
+  version: 1.1.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4a7e9b96203a653b61264dd45490f6bb494d43a129b4f2f606976220f5f708e2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-latin-america.md
+  title: "Latin America Privacy Regulatory Requirements"
+  version: 1.0.17
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8c823dc43c7d79289cb7cd3c7df50a0bf43065629fa260ba3c0b44fdfec73dd1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-malaysia.md
+  title: "Malaysia Privacy Regulatory Requirements"
+  version: 1.2.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "937253314e3e6f539803b356e2852f3ea14b2d790abb51be3e9930ebdfa281d6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-mexico.md
+  title: "Mexico Privacy Regulatory Requirements"
+  version: 0.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "cbbd738d73046777f81940fcaf0e37c7fb0bbce38457c11b62867346a02f80d1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-new-zealand.md
+  title: "New Zealand Privacy Regulatory Requirements"
+  version: 1.1.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3da6cc47ae5e4cf01cb22f6376c5d021a7c1ed168c74e4b68fbf581dbd33e038"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-nigeria.md
+  title: "Nigeria Privacy Regulatory Requirements"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "cfebcf70dfe2f9b127927676bae7628795c857581d58482fb5be0c2e40688b92"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-peru.md
+  title: "Peru Privacy Regulatory Requirements"
+  version: 0.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "bd85db6caf5049b6da309d35d2595b46aa5619ad8dcd3aee44df138dd3773213"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-philippines.md
+  title: "Philippines Privacy Regulatory Requirements"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b0d2af93eceb7068d6197f2870cd6f8f32f343e465344c2f4e74c24313669753"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-saudi-arabia.md
+  title: "Saudi Arabia Privacy Regulatory Requirements"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "24e249a30024f6ee3ff5b3c7c4ae0fbb0cfd48501b5420e687fc494c66ed0cba"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-singapore.md
+  title: "Singapore Privacy Regulatory Requirements"
+  version: 1.1.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ad188cfe5a97a94756bb74e53de4df2b717f2d1be06783dff7d5e09fe45df011"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-south-africa.md
+  title: "South Africa Privacy Regulatory Requirements"
+  version: 1.1.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "af9a199672882da17e53da7b44de6ddcbdb60603ce5e0c7214c2374d53609569"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-south-korea.md
+  title: "South Korea Privacy Regulatory Requirements"
+  version: 1.1.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "805eb261185b64e05e9716eac0a6b3ff621d755f031a5231dc5335476af7e171"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-switzerland.md
+  title: "Switzerland Privacy Regulatory Requirements"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7c1ec696dd57160f8807796d4f2c6a918df2f5f01e046b7d988289eb0bafc60c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-thailand.md
+  title: "Thailand Privacy Regulatory Requirements"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f198fefd1299bd734b2d39db5558fc6f9791bb6d57f20a0f35dab378dd5a541b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-turkey.md
+  title: "Turkey Privacy Regulatory Requirements"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4f9be41292abd32e36ae6ab8d84e4c87d1aee3cad1ba2c4dfebfad762fc6e05d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-uae.md
+  title: "United Arab Emirates Privacy Regulatory Requirements"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "10dd297a36a9c9b5735e72873fc4f54c0d4d9d2ca0e3a29ac59a49f91c3e77ba"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-united-kingdom.md
+  title: "United Kingdom Privacy Regulatory Requirements"
+  version: 1.1.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "88c89d68fe33ba9406798a13f37c4bda7811020ed3d85157c4adaf76d2962c6a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-united-states.md
+  title: "United States Privacy Regulatory Requirements"
+  version: 1.2.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ac03f36aacfe653969047fee512703f195202d709aa44d733333dfc9a51209a1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/jurisdictions/annex-privacy-vietnam.md
+  title: "Vietnam Privacy Regulatory Requirements"
+  version: 1.2.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "dc649d98e065a367e1e1b41a21c76118501b8a8ecb80c53b91d2f10afd31922e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/policy-privacy-and-data-governance.md
+  title: "Privacy and Data Governance Policy"
+  version: 1.4.30
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "acc4bf56e25c3eee3743a8bb935f3cfbe4833d003d4446aa9896e625ade28b73"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/procedure-data-protection-and-privacy-breach-response.md
+  title: "Data Protection and Privacy Breach Response Procedure"
+  version: 1.10.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6cbc505f600765179d13b73688c633609e7e8141f2bf68ccbbc87b696b20a0b8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/procedure-data-subject-rights-management.md
+  title: "Data Subject Rights Management Procedure"
+  version: 1.6.50
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "40dea47ce0866e38dd5106161fa039f586655f536bf830c7c6138764ff70d3b3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/procedure-privacy-impact-and-cross-border-transfer.md
+  title: "Privacy Impact and Cross-Border Transfer Procedure"
+  version: 1.6.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "dcc77e6bbe8b075d7c46fb3a91d56f1d52f3203e27d9ab506aa88353a8d13fe8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/procedure-works-council-and-employee-representative-consultation.md
+  title: "Works Council and Employee Representative Consultation Procedure"
+  version: 0.1.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6902f8cdeef37274194e4cf5b7f70b18208dd10d4d8b8ad7de2ecb8bf6ca0b3b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/register-automated-decision-making.md
+  title: "Automated Decision-Making and Profiling Register"
+  version: 1.0.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "08848a7ce6a16ccd1938425b62176fbb8a7db00b476ed336ed05aa04cbc3a177"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/register-cookie-and-tracker.md
+  title: "Cookie and Tracker Register"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "906d01e4870d6f5c8b63cf6b1cfc11ff2afcc33f13aca7bcb98e3861bb6197b0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/register-cross-border-data-flow.md
+  title: "Cross-Border Data Flow Register"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "529b28f1ea08372d3917b6534835432d2898a0c616adcbf3db8855b10f0a18ee"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/standard-network-telemetry-and-dpi-controls.md
+  title: "Network Telemetry and DPI Controls Standard"
+  version: 0.1.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d42e935aa97eaab1688b089f369b2c877d1a38b8cf9edd35e0b0348c82953391"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/standard-presence-inference-limitations.md
+  title: "Presence Inference Limitations Standard"
+  version: 0.1.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "009f031c63cd0437a3bbb9029cb56d8a0c160b8d73e969893455b258bd05ac60"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/standard-pseudonymization-and-anonymization.md
+  title: "Pseudonymization and Anonymization Standard"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c328cb1eb9e4b03d4e8e4b06dfbb3e7e2abf7a53a9a1d7d47eba4ac64202c812"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-breach-notification-regulator-register.md
+  title: "Breach Notification Regulator Register Template"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e00d45466ca89df6e55621bb998f8e7a13e811d94d76126624664f97b6feae59"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-dpa-article-28.md
+  title: "Data Processing Agreement Template (GDPR Article 28)"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "bab9ff54637f9e37c79b404a82a10ecfcdce2032fe4e341ab68bdead1450256a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-dpia.md
+  title: "DPIA (Data Protection Impact Assessment) Template"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b26be18ec8e35b3b82315cc745d9d5cc35c0477c2cbc474160a72644569f1635"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-dsar-workflow.md
+  title: "Data Subject Access Request Workflow Template"
+  version: 1.1.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a3f918939b99fa4413d05f3829ea58fbe12fe31ffcaa16261ac270d9b80fb0bf"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-employee-monitoring-notice.md
+  title: "Employee Monitoring Notice Template"
+  version: 0.1.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8a27a1de3cef9381d2a99be40e7a45c73f3579d76e4fa422485abb140571ce3a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-joint-controller-arrangement.md
+  title: "Joint Controller Arrangement Template"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d75be89a782f9883d9cdd8a22f8df7fc64fbecbe7dd5efb2e4c251e73d71bf22"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-legitimate-interest-assessment.md
+  title: "Legitimate Interest Assessment (LIA) Template"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1c2f1a347d633f434d60833d3f9dc5817a1412e246651685730a0ff821f145f0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-privacy-notice.md
+  title: "Privacy Notice Template"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "78bdaffa57ded51524cdadd85bb11ba57b31d768e043f802209d3a686a091834"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-record-of-processing-activities.md
+  title: "Record of Processing Activities Template"
+  version: 1.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f51ef742a81408bc0e584b201bb156ba94a2e0091ebbd81ce0b8569a06c7ced7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: privacy/template-transfer-impact-assessment.md
+  title: "Transfer Impact Assessment (TIA) Template"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "f140dea2426df36ced582fb94b802924a13eb83bc978732ecb37084409c9b478"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/framework-business-continuity-and-resilience.md
+  title: "Business Continuity and Resilience Framework"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "d5508954aae0996abef13d70dcde1d69782629cfbc824975067df01f6ac2fd05"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/guideline-emergency-response-and-protective-actions.md
+  title: "Emergency Response and Protective Actions Guideline"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "fd574d74187dd842088c87b67bd04a8d02b1f5b3bca44dc5c331ebfd0b73de36"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/plan-business-continuity-and-crisis-management.md
+  title: "Business Continuity and Crisis Management Plan"
+  version: 1.1.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c3f0748b95ba251c4bc398ceab8c6687205090fe851626b9c2f09e04106eb041"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/plan-crisis-communication.md
+  title: "Crisis Communication Plan"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "ab4d786e023412834caadbe8ca8b7f506040904c7151a1f52fdd9046f2d8d0ee"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/plan-it-disaster-recovery.md
+  title: "IT Disaster Recovery Plan"
+  version: 1.6.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "90af7ca5b0b1ccdf2945f24c86e623418e0d7ce4703a28c0f7f0565ced5cc362"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/plan-pandemic-continuity.md
+  title: "Pandemic Continuity Plan"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "93194d5fe6c1ab1050daeb8ad989618fb925edf69779670bd3841f119a01afdc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/plan-physical-site-continuity.md
+  title: "Physical Site Continuity Plan"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8c8333ce520987fb0691e6ea24ad765b7d61eb447c926a4ec4d565e93d71bcfc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/policy-business-continuity-and-disaster-recovery.md
+  title: "Business Continuity and Disaster Recovery Policy"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "948f784397fc2f0be40dbf47ecac083bd93130beac0ce1875d7a5506237ef062"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-backup-and-recovery.md
+  title: "Backup and Recovery Procedure"
+  version: 1.1.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8f8da053aa75b7e70cf42c5574dfce3c589b355aa2bafaa205860c97a1fe9ef2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-business-impact-analysis.md
+  title: "Business Impact Analysis Procedure"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3f0b05a887b34d38c6a3b6e98abb3396442dfaf62e923b09fb30a52e052f9a20"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-continuity-and-recovery-testing.md
+  title: "Continuity and Recovery Testing Procedure"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1d7dce0aeff755cbe829dfbd4bddcfb32c471b6dc32afdb7cd0b2fdf889484f8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-crisis-management-eoc-activation.md
+  title: "Crisis Management and Emergency Operations Activation Procedure"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "417f76f3fc19c022f33fc9ffec3769efe6e5f0b2f7ae6d98e3267fc87fc04494"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-cross-domain-incident-coordination.md
+  title: "Cross-Domain Incident Coordination Procedure"
+  version: 1.1.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "19ca99078bbc61d469b81b2bb729261672977402bd45c3d78922921afc69c40e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/procedure-security-incident-reporting-and-escalation.md
+  title: "Security Incident Reporting and Escalation Procedure"
+  version: 1.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "29f603bbd69525c9eca4a5a6156c9983d4d8726b821972c3498288c9d88aa2da"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/register-eoc-contact-directory.md
+  title: "Emergency Operations Contact Directory Register"
+  version: 1.1.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a90203ff0a15c1b65a69b95716afb91dbba664bd99fb5225d9dca68d96f07db8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/register-resilience-metrics-and-testing-log.md
+  title: "Resilience Metrics and Testing Log Register"
+  version: 1.1.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "baec2cd7e85f780e2fa07273ab6e3f9b1652af2ce96198cb959dc6be0baae739"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/register-resilience-terms-and-definitions.md
+  title: "Resilience Terms and Definitions Register"
+  version: 1.0.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "caa4fa7ff567ae37a7340ff4efd7c3cd6edf847a11b2c338dc0ed28041212850"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/standard-business-continuity-and-disaster-recovery.md
+  title: "Business Continuity and Disaster Recovery Standard"
+  version: 1.0.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "290f5cb396ef82d8e327df8eb9e39503a3834f6c3b8396a291ce5931bf9e3181"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/template-departmental-continuity-plan.md
+  title: "Departmental Continuity Plan Template"
+  version: 1.1.3
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a68d22f336ef08b28558c4b1c9a46e0b8f5ca84e8226c63a597b10e30dcb6212"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/template-lessons-learned.md
+  title: "Lessons Learned Template"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "29000d3284d14db5e74e82b7ec8315f2a017107e723e0eeba56ba905fb35a33c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/template-recovery-runbook.md
+  title: "Recovery Runbook Template"
+  version: 1.1.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3a76f1d3c9bd33176d68bad7e5e01c6288dba0e56c681939522acaa632b2cddd"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: resilience/template-tabletop-exercise.md
+  title: "Tabletop Exercise Template"
+  version: 1.1.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2d639eb376735a450f665cc24b7e3cc72291ace4254a90ae8ce96e9fb93266fc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/annex-ai-risk-methodology.md
+  title: "AI-Specific Risk Methodology Annex"
+  version: 1.0.17
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "baeae4b215a916a7fe0412de2b5a0ed5c67435c30dda01fb12b6804e5da32ea1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/guideline-quantitative-risk-analysis.md
+  title: "Quantitative Risk Analysis Guideline"
+  version: 1.0.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a98f2387d954158ecbe7b688912b1bb13e418d0c169c07c42280f22ba4e93f5a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/policy-enterprise-governance-and-risk-management.md
+  title: "Enterprise Governance and Risk Management Policy"
+  version: 1.4.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5f92650976d996a2e2c5febf95c01759a7657578e0d722ac7e93931f0727a06f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/procedure-risk-acceptance.md
+  title: "Risk Acceptance Procedure"
+  version: 1.1.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "64c6d4daf29bf9e1d24d9406aed8e87108062d33b58cc7c69bad3e95085c85e2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/procedure-risk-assessment-methodology.md
+  title: "Risk Assessment Methodology Procedure"
+  version: 1.2.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "526fd71074bd1907f27acc45e8a91adf2e6503dcb26dfcfb604c72766df814ae"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/procedure-risk-register.md
+  title: "Risk Register Procedure"
+  version: 1.3.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5392b63b3d43ce073cc8ee3d063a6d88fcc09873053dac4bae9299bc02c304fe"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/register-assurance-map.md
+  title: "Assurance Map Register"
+  version: 1.1.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4f0788d60f34a4794b6e86700da18098f577259219cf3a52c1b1e2c059825c7a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/register-key-risk-indicators.md
+  title: "Key Risk Indicator Catalogue"
+  version: 1.1.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6d322d2e979f842dc35d2c6ae703da57036e3e79083d5adada47f697e81ad0ca"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/register-scenario-risk-catalogue.md
+  title: "Scenario Risk Catalogue"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "67d81d613651066528e712f681f621fddf29b3ae922666655f8df20e9b41997e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/standard-enterprise-risk-management.md
+  title: "Enterprise Risk Management Standard"
+  version: 1.8.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "abfdbba8d5c22f4296d703c00418c4d85d87d539d752a34d059694d73058b19b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/standard-third-party-and-supply-chain-risk.md
+  title: "Third-Party and Supply Chain Risk Standard"
+  version: 1.1.20
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6bfea4932aa08529275a9d2bc8158613e55438e969d54675904af133acd7e8a2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/template-board-risk-report.md
+  title: "Board Risk Report Template"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "13ef753865056fdaa8ad31e27063fa03a8f291e12fa8ccfecca1e53d3ccc1bd1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/template-enterprise-risk-register.md
+  title: "Enterprise Risk Register Template"
+  version: 1.1.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "083ab1f26659b1df26a1d4589f389243f09ad8b4763bfb6ff170dd99faa57a7b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/template-operational-risk-register.md
+  title: "Operational Risk Register Template"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "991680c8acac9a2aebb97398403300bd1ca2e7e97138a0a52ec8bab54346feab"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: risk/template-risk-appetite-statement.md
+  title: "Risk Appetite Statement Template"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9b6937fb998dddf16cb0769e11c43be50666449d146b9e3431d9ab9cee13a647"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/framework-cryptographic-key-lifecycle.md
+  title: "Cryptographic Key Lifecycle Management Framework"
+  version: 1.10.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "20d4ba42ca8f1e92ec6218596a468a3a85741bc535d30076071c4f31a56b986e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/framework-insider-risk-programme.md
+  title: "Insider Risk Programme Framework"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e44b1ab66b85b175e947aeff2ceab66be2dd2602ce1af922c3ab0b38552cedd7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/framework-zero-trust-architecture.md
+  title: "Zero Trust Architecture Framework"
+  version: 0.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "880c5266e1e43efb237a8dbb839ddbe9c0b39a729cd88c439dea92d1063e92e5"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-acceptable-use.md
+  title: "Acceptable Use Policy"
+  version: 1.3.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "737caf2fbc86a24143e64a02d793af6e636a34d79fc6f26c551ede2ea8fb9cfa"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-acceptance-into-service.md
+  title: "Acceptance Into Service Policy"
+  version: 1.0.21
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0a0447a1dc2db50a2e6e89328f45b7a7bbfd73dabacc8ecc9bae069e894cd443"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-byod.md
+  title: "Bring Your Own Device (BYOD) Policy"
+  version: 1.5.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b500e6285b9b2d759213b3708e070c3196cfe8843dc82f8f2d171523778a40d3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-encryption-and-key-management.md
+  title: "Encryption and Key Management Policy"
+  version: 1.9.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a2518e666ae4c74f52441b8a6a506d8dc2fea85c7bd7d8b376b10c8f9b8f065c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-identity-and-access-management.md
+  title: "Identity and Access Management Policy"
+  version: 1.3.31
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b612632ef9195d2bcbd762e38647daabc8c8a1c112fdabd5bc86b3bfb6043c2b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-information-security.md
+  title: "Information Security Policy"
+  version: 1.3.36
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "c02f67233f6385405d7ce4e5a15a566279a205577d4b288402ba9e3c709f74d4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-network-communications-security.md
+  title: "Network Communications Security Policy"
+  version: 1.1.19
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a32f9b2a3477cc91a3202acb87a98ed0cdf073df52d3c5e314972c0ce81c7570"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/policy-workforce-network-monitoring.md
+  title: "Workforce Network Monitoring Policy"
+  version: 0.1.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9831b8f8c803e439a659f505be5f670a82faa721cc7339b6a837ee0475d68c4e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-access-control.md
+  title: "Access Control Procedure"
+  version: 1.4.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0352065106de8b92cd615df0b26048926936c46871bff749d2b8d119e63eeba5"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-cryptographic-key-operations.md
+  title: "Cryptographic Key Operations Procedure"
+  version: 1.10.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "2544977d1bc1d58ea4890b31bd7d1aedaf31d97c402863b85bf32d61f3dd4ed6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-identity-management.md
+  title: "Identity Management Procedure"
+  version: 2.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4641179b4f4c59672dc2cde5866269fcceecd1675eeac32d92b632f807b4772f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-key-escrow-and-recovery.md
+  title: "Key Escrow and Recovery Procedure"
+  version: 1.4.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9ec14d3ff70e2a6f77341698bc523cdbd3260e75c14462eb83145c088d66d69b"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-onboarding-and-offboarding.md
+  title: "IT Onboarding and Offboarding Procedure"
+  version: 1.3.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5cbb7616685d72b68845db94f91506508ae3d55ca5fdbb8a21a67d94dd8897b4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-security-disciplinary-process.md
+  title: "Security Disciplinary Process Procedure"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b6a06b65003286f3b47312da74fef100d8a1eb913510327f02466c64c301529e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-security-incident-response.md
+  title: "Security Incident Response Procedure"
+  version: 1.11.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1da58fdaf24d97a9aa64d5c77304ed39c2066b8e9e2c66c392563c0270a1b569"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/procedure-vulnerability-management.md
+  title: "Vulnerability Management Procedure"
+  version: 1.3.28
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9d14092343668b3457448065a188d9266e41d9016cceab06231f4c9d2d388fd2"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/register-approved-key-agreement-protocols.md
+  title: "Approved Key-Agreement Protocols Register"
+  version: 0.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "693531d95c0be00752c6b4190ed487abf5806124e5f91b8421eacecd31bc0c9d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/roadmap-post-quantum-cryptography.md
+  title: "Post-Quantum Cryptography Readiness Roadmap"
+  version: 1.1.11
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "dccf0046646138864a8c6d7b60c44ca26502485e22f5e7b2c2c0aa514e827119"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/sop-incident-escalation-matrix.md
+  title: "Incident Escalation Matrix"
+  version: 1.4.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3893925e48dda9ef58ac8d8046bffd4101f669ecdd8b4307f40ea52d544a88d6"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/sop-security-ticket-reporting-scheme.md
+  title: "Security Ticket Reporting Scheme"
+  version: 1.1.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "04142baaacdaf0fed5a6a1640bafa8a7fa6ef7bb4bad97c550a2d82399a36e82"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-authentication-and-password-management.md
+  title: "Authentication and Password Management Standard"
+  version: 1.1.22
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "23ecbba09c9fe7e8eb2587ae530ec966ba5a4c4ab9436635cbcb5abeb2b0c96f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-data-classification-and-handling.md
+  title: "Data Classification and Handling Standard"
+  version: 1.9.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "eade219b4385483cb1a3599ec323d75d7ea41c6bbae9df6c9b9dfa5b91a2fc4e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-data-loss-prevention.md
+  title: "Data Loss Prevention Standard"
+  version: 1.3.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4a7252eabf71b85a065338ef8b3877d37de1b8849be4dfdd7d9d958115d4869d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-email-security.md
+  title: "Email Security Standard"
+  version: 1.1.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "302a9d41c4c0e81c06ccd1cf7afc98ebb3698e884f6b7011a14b46b13b75ab56"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-endpoint-hardening.md
+  title: "Endpoint Hardening Standard"
+  version: 1.2.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "46b004036f65cdaa2660ca0c7a091d6d9b79d06095535ed35bbc356b526a1bc7"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-logging-and-monitoring.md
+  title: "Logging and Monitoring Standard"
+  version: 1.4.34
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "a1afab3847dfb7bdcbf9315ecc5ffcb89048fdda2556bb0d2fee63913d4a01ac"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-monitoring-integrity-and-coverage.md
+  title: "Monitoring Integrity and Coverage Standard"
+  version: 0.0.5
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7eb9259c0623e2841a50756c4d06542028ed2576db8584ed85d9cc25dbb815f4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-penetration-testing-and-red-team.md
+  title: "Penetration Testing and Red Team Standard"
+  version: 1.0.14
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "35a6ce2cd49436ccf7f49b870f1488a1b31b70a447afdb02ccd6c87673f612b4"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-personnel-security-screening.md
+  title: "Personnel Security Screening Standard"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "966b3c57dddfece843b60e7f8bef737dce828974889d4f924e71aaf0d47deabd"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-privileged-access-management.md
+  title: "Privileged Access Management Standard"
+  version: 2.0.13
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b65ba3f3979880526f8da76ad860b2e11dfaa8d03573ddc5cb1f28d887b5eb82"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-remote-working-security.md
+  title: "Remote Working Security Standard"
+  version: 1.2.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3e933c1c9b75335838de63e33dbf372eb9678df27dafbf4b86c79af086d8314f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-saas-security-posture-management.md
+  title: "SaaS Security Posture Management Standard"
+  version: 1.0.9
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e478c9a7a527f28d33baf4a9995440da5a9416ab07ce49254afee59e4cf799b1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-security-awareness-and-training.md
+  title: "Security Awareness and Training Standard"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5e68126c26a65bca5f21cdb626bd32300cb9a8048d54025e12e18c1541e1cf1a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-soc-operating-model.md
+  title: "Security Operations Centre Operating Model Standard"
+  version: 1.2.0
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8e040a01c60bc72e302039409cb3933d49fb4e96384d652158fe36f35d703c6d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: security/standard-threat-modelling.md
+  title: "Threat Modelling Standard"
+  version: 1.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7a878ca32941dbe0f5ca01a2c247f0d3524f14c8ddcad00770c43fbff9597f88"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: specification-ingestion.md
+  title: "GRC Library Ingestion and Transformation Specification"
+  version: 1.9.2
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6de988d82ac006f6852a2be92c13deb16a66e932274bf438b94e78173605a836"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: specification-master-project.md
+  title: "Master Project Specification"
+  version: 1.7.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "7c7a9b25c697096f194cc82471cc8efc6e4b3c446798a07ff8be7282f1ee2336"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/annex-trade-and-supply-chain-continuity-controls.md
+  title: "Trade and Supply-Chain Continuity Controls Annex"
+  version: 1.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "1a075b9cf8ca012e679de3cd85a3dfbe93de300bd161d838c5519d3c2ba908c3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/framework-supplier-and-cloud-governance.md
+  title: "Supplier and Cloud Governance Framework"
+  version: 1.0.1
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "60f1dfeda512670acd374ba2057306831af70a8019c178f45c0ae327eaefa65c"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/matrix-supply-chain-security-programme-alignment.md
+  title: "Supply Chain Security Programme Alignment Matrix"
+  version: 1.0.16
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "5b04acad0d83dd7910878bd8a13586b9c56889054b66727b4363c9687dd0690d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-fourth-party-and-nth-party-risk.md
+  title: "Fourth-Party and Nth-Party Risk Procedure"
+  version: 1.0.18
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "46ddb35119df83b11e0cec66d98fd9ffe372127b25a2acbbf0c810e36ca476d8"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-supplier-audit.md
+  title: "Supplier Audit Procedure"
+  version: 1.0.23
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b6a4e20ae95ac19c78567470d33e7f853bdfed035ac072e5a2d28be6ef027b93"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-supplier-due-diligence.md
+  title: "Supplier Due Diligence Procedure"
+  version: 1.1.17
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "4ed2cda740c8158bf86eb94d0d28a938539a1945206bce0987593c164890b2f1"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-supplier-exit-and-data-return.md
+  title: "Supplier Exit and Data Return Procedure"
+  version: 1.0.7
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "00852558311572f50bb448660a0ef1f6b0bdf9d1313368e83685848b960e667a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-supplier-onboarding-security-review.md
+  title: "Supplier Onboarding Security Review Procedure"
+  version: 1.0.10
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "229221cadd2469c7c519ccdf9a16be8702917407a62c890e4bfc4c40a201b8fc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-supplier-ongoing-monitoring.md
+  title: "Supplier Ongoing Monitoring Procedure"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "3bdfee1ba068e56003e0f32abe39429f7c0f18f3ae5d2e7adf701d62fb4f290f"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/procedure-third-party-ai-due-diligence.md
+  title: "Third-Party AI Due Diligence Procedure"
+  version: 1.0.28
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "902cbd354bd1c47bf3924b88c3c35871e462467377311b305b707afe4f441491"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/register-concentration-risk.md
+  title: "Concentration Risk Register"
+  version: 1.0.23
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "703c06621c72cc7f88f029e7a7e2348239cce499989724f392a9d5c8401c1acc"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/register-sbom.md
+  title: "Software Bill of Materials Register"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "0faca5610e6cc0af526f2c5ae5836e989093b8211d0ac960b6b70aaa9b210b4a"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/register-subprocessor-template.md
+  title: "Subprocessor Register Template"
+  version: 1.0.6
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "8a9ba67ee8ba067164eb7b9e22afd069ab0b652c33a5bffc8d189a21f535a68d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/register-supplier-risk-template.md
+  title: "Supplier Risk Register Template"
+  version: 1.0.4
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "69504d543b67b9d41f2799944a7a4881a51eeaa8ccbf46afc29c57794d70fae3"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/standard-cloud-exit-and-data-portability.md
+  title: "Cloud Exit and Data Portability Standard"
+  version: 1.2.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "e778060ff0038afb27cb80a25be5a4002a830e0ff48b45a26972864bcd4f69e0"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/standard-supplier-resilience-monitoring.md
+  title: "Supplier Resilience Monitoring Standard"
+  version: 1.0.12
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "73a941dc57b8c092305a2ca53c75078dccadf23a32e2215f0231906226aed853"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/standard-supplier-security-and-privacy-assurance.md
+  title: "Supplier Security and Privacy Assurance Standard"
+  version: 1.1.15
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "b7ed1f0ca52be300d6a57e461aedb8fa73b79083e23d8984db1740bf083c2e4d"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/template-supplier-offboarding-evidence.md
+  title: "Supplier Offboarding Evidence Template"
+  version: 1.0.15
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "9e5a388b8c4de096d0ebad70df55ad1304d41fba26e7732dafd80e66ebd3012e"
+  licence: "CC BY-SA 4.0"
+- kind: document
+  path: supply-chain/template-supplier-security-questionnaire.md
+  title: "Supplier Security Questionnaire"
+  version: 1.0.8
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "6b22d5ffba626f10315df5130b8759fc0a9f7917e21ad70f809dd64cc5e4a4d4"
+  licence: "CC BY-SA 4.0"
+- kind: rule
+  path: .claude/rules/security/SECP-data-residency-retention.md
+  commit: "257a372f3ba351a192e75bd14a74d91bdb043f8a"
+  sha256: "46935d7e78f3371f63dd6012491c2f3b98eed630e8c1dadfcd360145a023c54b"
+  licence: "Apache-2.0"

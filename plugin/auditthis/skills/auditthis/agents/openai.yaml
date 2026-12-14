@@ -1,0 +1,7 @@
+interface:
+  display_name: AuditThis
+  short_description: "Plan, run, or scope an evidence-based assessment of anything you want to audit."
+  icon_small: assets/auditthis-icon.svg
+  icon_large: assets/auditthis-icon-512.png
+  brand_color: "#f4c929"
+  default_prompt: "Plan and run an evidence-based audit of this project."
