@@ -1,8 +1,11 @@
-# auditthis
+# AuditThis
 
-auditthis is a method, 3 prompts and a reference register for planning, running and scoping an
-evidence-based assessment of anything a person wants to audit, against openly published security,
-governance, privacy and quality references. This repository holds the plugin and the skill at
+AuditThis is a set of prompts wrapped in a skill and a plugin that direct an AI assistant to
+plan and then run an evidence-based assessment of something a person wants to audit, against
+openly published security, governance, privacy and quality references. That can be a project,
+a system, an application or a service they own, or something they use but do not own and want
+to review from outside. Every finding cites a named source with the evidence for it and points
+to what to remediate and how to verify it. This repository holds the plugin and the skill at
 version 2.25.0; the site is https://auditthis.ai/.
 
 ## What is here
