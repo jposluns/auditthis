@@ -6,7 +6,7 @@ openly published security, governance, privacy and quality references. That can 
 a system, an application or a service they own, or something they use but do not own and want
 to review from outside. Every finding cites a named source with the evidence for it and points
 to what to remediate and how to verify it. This repository holds the plugin and the skill at
-version 2.25.0; the site is https://auditthis.ai/.
+version 2.26.0; the site is https://auditthis.ai/.
 
 ## What is here
 
