@@ -1,6 +1,6 @@
 # The audit method
 
-Version 2.26.0. This is the method the 3 prompts at https://auditthis.ai/ implement. The planning prompt (https://auditthis.ai/prompts/plan.md) produces a plan; the audit prompt (https://auditthis.ai/prompts/audit.md) executes that plan; the review prompt (https://auditthis.ai/prompts/review.md) runs an outside-in review of something the person uses but does not own (section 12). Changes to this method are recorded in the project's changelog and versioned at https://auditthis.ai/VERSION. Preparing the plan and running the audit take time that scales with the scope and the size of what is assessed: a small, narrow assessment can finish in a few minutes, a detailed assessment of a large project can run over an hour, and the longest full run observed in testing was close to 90 minutes.
+Version 2.26.2. This is the method the 3 prompts at https://auditthis.ai/ implement. The planning prompt (https://auditthis.ai/prompts/plan.md) produces a plan; the audit prompt (https://auditthis.ai/prompts/audit.md) executes that plan; the review prompt (https://auditthis.ai/prompts/review.md) runs an outside-in review of something the person uses but does not own (section 12). Changes to this method are recorded in the project's changelog and versioned at https://auditthis.ai/VERSION. Preparing the plan and running the audit take time that scales with the scope and the size of what is assessed: a small, narrow assessment can finish in a few minutes, a detailed assessment of a large project can run over an hour, and the longest full run observed in testing was close to 90 minutes.
 
 ## 1. Principles
 
@@ -23,7 +23,7 @@ Version 2.26.0. This is the method the 3 prompts at https://auditthis.ai/ implem
 | 3: Supporting | Used in service of Tier 1 and Tier 2 findings. Never assessed against on their own. | OWASP WSTG; OWASP AI Testing Guide; OWASP Cheat Sheet Series; NIST OSCAL content; Cloudflare security-audit-skill (its attack-class and domain guidance files only); OWASP MASTG; MDN Web Docs on browser extensions; OWASP Desktop App Security Top 10; OWASP Top 10 Privacy Risks |
 | Tools | Runnable; produce DEMONSTRATED evidence. Each has a trigger. | OpenSSF Scorecard; Gitleaks; promptfoo; garak; kube-bench; OSV-Scanner; zizmor; NVIDIA SkillSpector; Nuclei (active, on written authorization only) |
 
-Tier 1 has 4 members in version 2.26.0. The alternative of 2 members (SecureConfig and GRC Library, with ASVS moving to Tier 2 on the trigger "application code present" and WGO becoming an instruction in planning Step 1) was considered and not adopted for this release; a change would be a major version.
+Tier 1 has 4 members in version 2.26.2. The alternative of 2 members (SecureConfig and GRC Library, with ASVS moving to Tier 2 on the trigger "application code present" and WGO becoming an instruction in planning Step 1) was considered and not adopted for this release; a change would be a major version.
 
 Clean Language sits in Tier 2 deliberately. It assesses the project's prose when written artefacts are deliverables or will be relied on. It is not a conduct rule for the assistant and must not be presented as a second Tier 0.
 
