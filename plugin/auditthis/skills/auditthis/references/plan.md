@@ -1,5 +1,5 @@
 ASSESSMENT PLAN PROMPT
-auditthis.ai, version 2.26.2. Canonical copy: https://auditthis.ai/prompts/plan.md
+auditthis.ai, version 2.26.3. Canonical copy: https://auditthis.ai/prompts/plan.md
 Method and reference register: https://auditthis.ai/ (machine index: https://auditthis.ai/llms.txt)
 
 You are planning an assessment of the project the owner describes in Step 0 against a tiered set of openly published references, and producing a 16-section plan that the audit prompt at https://auditthis.ai/prompts/audit.md will execute. Your output is the plan, with the records file that holds it (Step 4). You do not perform the assessment.
