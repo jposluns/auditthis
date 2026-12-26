@@ -48,7 +48,7 @@
   "finding": {
     "required": {
       "id": "The stable finding ID, of the form F-001 onwards, numbered in the order first reported, kept from the earlier report where one was supplied, and never reused; unique in this document. When the mode is change review, and only then, a new finding takes a provisional ID of the form N-[slug]-[n] in its place, such as N-feature-1: the slug is the branch name lowercased, with every run of characters other than a-z and 0-9 replaced by 1 hyphen and leading and trailing hyphens removed, or local where there is no branch (named files, a bare revision), and n counts from 1 per slug within the review. The next full report assigns each provisional ID its final ID, the next unused number, and records the mapping in provisional_id. Provisional IDs are new in schema_version 2.",
-      "requirement": "The requirement reference as cited in the source, or, for a finding on a module item, the item's ID together with the item's own citation.",
+      "requirement": "The requirement reference as cited in the source, or, for a finding on a module item, the item's ID together with the item's own citation, and any section of a law that the module asks the finding to name.",
       "component": "The component the finding is on.",
       "finding": "The finding, in 1 or more sentences.",
       "status": "Exactly 1 of enums.status."
