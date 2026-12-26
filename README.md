@@ -6,7 +6,7 @@ openly published security, governance, privacy and quality references. That can 
 a system, an application or a service they own, or something they use but do not own and want
 to review from outside. Every finding cites a named source with the evidence for it and points
 to what to remediate and how to verify it. This repository holds the plugin and the skill at
-version 2.26.3; the site is https://auditthis.ai/.
+version 2.27.0; the site is https://auditthis.ai/.
 
 ## What is here
 
@@ -19,6 +19,7 @@ version 2.26.3; the site is https://auditthis.ai/.
 - `report-schema.json` and `records-schema.json` in the skill folder: the shapes of a findings report
   and of an audit's records file; `validate_report.py` checks a report against the first, with the
   Python standard library only.
+- `RELEASE-NOTES.md`: what each release corrects, and what to do with an older report.
 
 ## Install
 
