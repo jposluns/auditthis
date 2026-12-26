@@ -2,6 +2,56 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.28.0, 2026-12-27
+
+These notes are for anyone who uses AuditThis to assess a project. This release adds and removes no question. It corrects no statement about what a law says. It corrects what the checklist on cryptography said about documents of the GRC Library, and what the privacy checklist said about the language in which some laws were read.
+
+### What changes for you
+
+- **The newest GRC Library.** The GRC Library is a public collection of guidance on governance, risk and compliance. The assistant now reads each of its documents as published on the day of your assessment, and records the version that the document states, or "no version stated". Before, only the documents that a checklist cites had this rule, since version 2.24.0.
+- **When a download fails.** The failure may come from the limits of the assistant's own environment. The assistant now compares it with every other download in the session before it gives a cause. It gives the cause that the evidence shows, or says that the cause is unknown. It does not widen its own permissions to find out; it asks you.
+- **The first download too.** Each assessment starts with a download of AIQT Guardrails, the rules of conduct for the assistant. The rule on a failed download now also holds there.
+- **A newer version of the skill.** The skill said only that it was out of date. It now also compares its files with the published ones, tells you what changed, and names each file that it did not compare. Then it asks which version to use. This starts with version 2.28.0; an older skill keeps its old check.
+- **Part of a text.** Where a download gives only a part or a summary of a text, the assistant says so, and treats the rest as not read.
+- **Files that you already have.** Before the assistant replaces a file at the path that you gave for a report, a plan or a records file, it asks. In a job where nobody can answer, it writes to a new path and names it.
+- **A shorter start file.** Some programs give the assistant only the first 8000 bytes of `SKILL.md`, which had 22787 bytes in version 2.27.0. It is now shorter than 7800 bytes. The other rules are in a new file, `references/skill-rules.md`, which the assistant reads before any assessment.
+
+### Laws read in translation
+
+Versions 2.21.6 to 2.27.0 of the privacy checklist said that the translation is named wherever a law was read in translation. For 82 citations in version 2.27.0, no translation was named, although each rests on a reading in English. The start of the checklist now names these laws: laws of Bahrain, Egypt, Japan, Jordan, Oman, Saudi Arabia, South Korea, Switzerland, Thailand and Vietnam, and the consolidated text of Israel's Privacy Protection Law. It also says that:
+
+- the laws of Morocco and Tunisia were read in French, and those of Malaysia in English, and it is not established that these texts are official;
+- Articles 38 to 40 of China's Personal Information Protection Law, on transfers abroad, were checked only in an English translation.
+
+In versions 2.21.8 to 2.27.0, items P-GOV-02 and P-GOV-11 said that the Hebrew text of Amendment No. 13 to Israel's law was not read. It was read, and the items now say so. 52 other notes, 50 on the United Arab Emirates and 2 on Israel, still say that an original was not read, though a record shows a reading.
+
+### The checklist on cryptography
+
+The checklist on cryptography and readiness for quantum computers, the file `plugin/auditthis/skills/auditthis/references/modules/crypto-pqc.md`, said things about documents of the GRC Library that were wrong, or that the document it named did not support. The main ones:
+
+- It said that the Library recommends hybrid key exchange and hybrid signatures, with no limit in time. The Library recommends them during the transition.
+- It called SLH-DSA and the stateful hash-based signatures approved options, with no limit. The Library approves SLH-DSA where only a hash function may be relied on, and the stateful ones for firmware and code signing only.
+- For an organization that the Australian Information Security Manual binds, the Library does not offer SLH-DSA or the stateful signatures. It names pure ML-KEM and pure ML-DSA.
+- It said that no baseline for parameter sets could be cited (C-KEX-06). The Library's roadmap for post-quantum cryptography sets one, with a higher tier.
+
+It also said that a fixed algorithm with a documented way to replace it is no gap (C-AGI-01). It can be a gap where the organization's own policy forbids it.
+
+Each item that cites the Library now also names the sections. What the Library recommends is not a duty of your organization, and no gap rests on it, before or now.
+
+### What to do with an older report
+
+A report made with version 2.27.0 stands, except for the points below. For a report made with an older version, read the notes of version 2.27.0 first; the same points then apply.
+
+- If you used the checklist on cryptography, look again at C-INV-01, C-INV-05, C-INV-06, C-KEX-06, C-SIG-04, C-GOV-01 to C-GOV-03, C-AGI-01 to C-AGI-04 and C-KEY-07, where the report repeats what the checklist said about the Library.
+- Assess C-AGI-01 again where your own policy forbids fixed algorithms.
+- Where the Australian Information Security Manual, CNSSP 15 or CNSA 2.0 (2 sets of US rules on algorithms for national security systems) binds you, look again at what the report recommends on hybrid schemes, SLH-DSA and the stateful signatures.
+- Where a gap rests on the exact words of a law named under "Laws read in translation", check the official text.
+- Where the assistant read a document of the GRC Library in an older, fixed copy, have it read the current one.
+- Where the report gives a cause for a failed download, look at that cause again. What rests on that source stays UNTESTED until it is read. Assess again what rests on a download that gave only a part or a summary.
+- If your program cuts `SKILL.md` short, the assistant may not have seen all the rules. Look again at what the rest of the file asks, such as the steps of a change review.
+
+The names of the items, the status words and the levels of severity do not change.
+
 ## Version 2.27.0, 2026-12-26
 
 These notes are for anyone who used the privacy checklist of AuditThis, the file `plugin/auditthis/skills/auditthis/references/modules/privacy.md`, to assess a project. 32 of its 273 items said something wrong about a law: 23 of them in versions 2.7.0 to 2.26.3, and 9 (numbers 1, 4, 6, 10, 16, 21, 29, 30 and 31) in versions 2.21.8 to 2.26.3. In versions 2.7.0 to 2.21.7, items 4 and 21 had another error: they asked the rule of 1 place of every place that they named.

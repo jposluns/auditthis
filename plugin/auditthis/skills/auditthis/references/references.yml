@@ -60,13 +60,12 @@
   kind: repository
   tier: 1
   role: "Governance, risk, compliance, privacy, AI governance, supply chain, secure development, resilience."
-  entry_points: [README.md, taxonomy.yml, docs/decision-tree.md, docs/adopter-guide.md, docs/template-maturity-self-assessment.md, compliance/matrix-grc-compliance-alignment.md, governance/matrix-cross-framework-alignment.md, ai/README.md, dev-security/guideline-ai-coding-assistant-security.md, privacy]
+  entry_points: [README.md, .claude/skills/corpus-management/data/taxonomy.yml, governance/decision-tree.md, .claude/skills/corpus-management/docs/adopter-guide.md, governance/template-maturity-self-assessment.md, compliance/matrix-grc-compliance-alignment.md, governance/matrix-cross-framework-alignment.md, ai/README.md, dev-security/guideline-ai-coding-assistant-security.md, privacy]
   licence: CC BY-SA 4.0
-  licence_source: LICENSE
-  verified: 2026-11-09
-  commit_or_version: 257a372f3ba351a192e75bd14a74d91bdb043f8a
+  licence_source: https://github.com/jposluns/grc_library/blob/main/LICENSE
+  verified: 2026-12-26
   maintained_with_participation_of_owner: true
-  notes: "Site reported version 2026.10.1754, 360 documents, 12 domains. Entry points observed: README.md, taxonomy.yml, docs/decision-tree.md, docs/adopter-guide.md, docs/template-maturity-self-assessment.md, compliance/matrix-grc-compliance-alignment.md, governance/matrix-cross-framework-alignment.md, ai/README.md, dev-security/guideline-ai-coding-assistant-security.md. Re-verified 2026-11-09 at commit 257a372f3ba351a192e75bd14a74d91bdb043f8a (HEAD of main, committed 2026-11-07; README.md states Library version 2026.11.64): LICENSE is CC BY-SA 4.0, which NOTICE.md applies to the Library's original content, quoted and vendored third-party material keeping its own licence; the 9 entry points above are present; privacy is added, the folder whose 59 documents the generated index records at that commit. Maintained with the participation of Jeff Posluns."
+  notes: "Read the GRC Library on its current main branch, never at a fixed commit: each document is read at the version main holds on the day of use. Last checked 2026-12-26 at commit 77b7f257732943f644cd36564a83dbf00d38f611 (HEAD of main, committed 2026-12-26; README.md states Library version 2026.12.37), a dated record and not a version to use: LICENSE is CC BY-SA 4.0, which NOTICE.md applies to the Library's original content, quoted and vendored third-party material keeping its own licence; the 9 entry points that are files are present, 4 of them at new paths since the check of 2026-11-09 (taxonomy.yml, decision-tree.md, adopter-guide.md and template-maturity-self-assessment.md); privacy is a folder of 59 documents, 57 of them in the generated index. Maintained with the participation of Jeff Posluns."
 - id: wgo
   name: Whats.Going.On. (WGO)
   source: https://github.com/wgo-audit/code
@@ -227,7 +226,7 @@
   commit_or_version: a9ca8d1aaaea232da66d1d40b76034b76998b681
   notes: "A companion repository OWASP/www-project-threat-modeling-playbook also exists (project page). Verified 2026-11-08 at commit a9ca8d1aaaea232da66d1d40b76034b76998b681 (HEAD of master, committed 2022-03-08): LICENSE CC BY-SA 4.0."
 - id: clean-language
-  name: Clean Language
+  name: CleanLanguage
   source: https://github.com/jposluns/cleanlanguage
   kind: repository
   tier: 2
