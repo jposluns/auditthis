@@ -11,7 +11,7 @@
     "required": {
       "records_schema_version": "1 or 2, the version of this file's format. Version 2 adds provisional finding IDs, of the form N-[slug]-[n] that report-schema.json#finding gives: a change review run's report json may hold them, and an audit or re-audit run may carry provisional_ids. A file at version 1 holds neither; a file is written at version 2.",
       "target": "A target object: what the runs in this file assessed; fixed for the life of the file, apart from the redaction in a new file that the method's section 10 sets out.",
-      "relationship": "1 of enums.relationship: the user's relationship to the target, as the planning prompt or the review prompt records it; fixed for the life of the file.",
+      "relationship": "1 of enums.relationship: the relationship, as the method's section 7 defines it, when a plan, audit, review or change review run starts the file; fixed for the life of the file.",
       "runs": "An array of run objects, at least 1, oldest first. A later run adds 1 run at the end and changes no earlier run, apart from the redaction in a new file that the method's section 10 sets out."
     },
     "optional": {}

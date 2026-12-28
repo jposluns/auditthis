@@ -6,7 +6,7 @@ openly published security, governance, privacy and quality references. That can 
 a system, an application or a service they own, or something they use but do not own and want
 to review from outside. Every finding cites a named source with the evidence for it and points
 to what to remediate and how to verify it. This repository holds the plugin and the skill at
-version 2.28.0; the site is https://auditthis.ai/.
+version 2.29.0; the site is https://auditthis.ai/.
 
 ## What is here
 
@@ -44,5 +44,7 @@ The Apache License 2.0 (`LICENSE`); `NOTICE` records what is under other terms.
 
 ## Contact
 
-This repository takes no outside issues or pull requests. Propose a reference by email, as
-https://auditthis.ai/ describes, and report a security issue at https://posluns.ca/security/.
+Anyone can open an issue in this repository, on everything about AuditThis. A security problem
+never goes into a public issue: report it at https://posluns.ca/security/. This repository takes no
+pull requests or code from outside. You can also propose a reference by email, as
+https://auditthis.ai/ describes.

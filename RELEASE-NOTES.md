@@ -2,6 +2,79 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.29.0, 2026-12-28
+
+These notes are for anyone who uses AuditThis to assess a project. The checklists keep their items. The release sets 1 rule for a project that belongs to somebody else, and it corrects what the privacy checklist said about some laws, most of all those of the EU and Canada.
+
+### What changes for you
+
+- **Whose project is it?** There are now 3 cases. You own or maintain the project, also as an employee who maintains it for its owner. Or you have permission from its owner, or from somebody who may decide for the owner. Or you are an outside party.
+- **Somebody else's project on your own server.** If you run a copy of it yourself, you count as its owner, for that installation only, and may have it audited, scanned and tested. The rules are the same as for a project of your own: the plan comes first, you choose there how tests may run, and you authorize a test in writing and name the server. If that authorization has an end, no test or scan runs after it. With the default choice, None, no test or scan of the running installation runs. No test goes to the services of the publisher, or of anybody else, that it talks to. Nothing that could overload the server is allowed. The same holds if you run the copy for the organization that you work for, on its server and with its agreement. Somebody who may decide for the organization then authorizes the test in writing; your own word is not enough. If the code itself has a mistake, the report says how to tell the project's maintainers privately; what you fix yourself are settings and updates. A service that somebody else runs, or an app from a store that you use as it is, still gets a review from outside only. If an older plan calls you an outside party, make a new plan before the audit.
+- **Whose server is it?** If you run a copy of somebody else's project, the assistant asks once whose server it is, and which hosting provider, if any, runs or houses it. Until your answer shows whose server it is, you get a review from outside only. For any other project, your own included, it asks the same once for each host, but only before a plan names a test of a running system or a network scan, or before one runs under a plan that does not say it. Until you or a plan has said whose server a host is, it tests and scans nothing there. If the plan has no such test or scan, you get no such question.
+- **A rented server.** It counts as your own if you rent the whole machine, real or virtual, and run it alone. On shared hosting, the assistant tests only your own installation, never the host or the neighbours. In both cases it first looks up the hosting provider's rules on tests, names them in the plan and runs only what they allow. If it finds none, it tests nothing until the provider has answered and allows it. The test stays on that machine.
+- **Network scans.** In an audit, the assistant may now run a scan of a host over the network, such as a port scan. 3 things must all be true: the plan names the scan with its hosts, the way of running tests that you chose allows it, and the owner of each host authorized it in writing. If 1 of them is missing, the scan does not run, and the report says so. With the default choice, None, no scan runs, even with a written authorization. If an older plan chose None, make a new plan to have a scan. In an isolated environment, a scan, or a test of a running system, cannot reach a host outside it. To scan or test such a host, choose "Owner's environment, per command"; you then approve each command before it runs. A change review, an automatic job and a review from outside run no scan.
+- **With permission.** If you say that you have permission, the assistant asks once who gave it, what it covers, when it was given and whether it has an end date and a time zone, and waits. If your answer does not show the first 2, and no earlier plan records them, it goes on as for an outside party. A permission ends at the end of its end date in the time zone that it names, or at 10:00 UTC on that date if it names none; an end that is not a full date counts as ended. If it ends during a run, the work under it stops, and the report says which results came before. Work outside a permission needs a new one. Each plan, audit, re-audit and change review says in 1 line which permission it relies on.
+- **Without permission.** You still get a review from outside, from public material and your own copy.
+- **In an automatic job.** Nobody can answer a question there, so the change review uses the case in your plan. If no plan names one, it assumes that you own or maintain the project, and the report says that nobody confirmed it. If the plan says outside party, the job runs no change review. The same holds if the plan says that you have permission, but leaves out who gave it or what it covers, or if the permission has ended. If it has an end date, give the job today's date and the time in UTC; where they do not show that the end is still to come, the permission counts as ended. The report then says why; with a valid permission, run the planning prompt again. The skill's instructions now say that a job may start this change review. The job runs no active test, which is a test that acts on a running system, even if your plan allows it.
+- **Your records file.** If your case has changed, the assistant starts a new records file and leaves the old one as it is.
+- **Better questions, earlier.** Each checklist has a companion file with guidance for the assistant. The assistant now also reads it when it plans and in a review; before, only during the audit itself.
+- **Tests of an AI model.** Such a test uses prompts made for it, with no real person's data in them. If the model answers with personal data, the assistant notes only that it did, and of what type, and keeps no copy. The test sends 1 prompt at a time and stops at the first answer that holds, or may hold, data of a real person. Where this cannot be done, the test is not run. After a stop, a claim that the model is anonymous is a gap if the answer holds such data.
+- **The plugin's address.** The plugin's 2 description files now name the project's public repository.
+- **The licence.** The skill's `NOTICE` now names `agents/openai.yaml` under the licence, and says that the logo in the 2 icons is offered as artwork, not as a mark.
+- **Questions, ideas and problems.** Anyone can now open an issue in the public project, https://github.com/jposluns/auditthis/issues, on everything about AuditThis. Never put a security problem into an issue: report it at https://posluns.ca/security/. The project takes no pull requests or code from outside. You can still propose a reference by email.
+
+### Laws: 7 mistakes
+
+The privacy checklist, the file `plugin/auditthis/skills/auditthis/references/modules/privacy.md`, and its companion file, `privacy-assessment.md`, were wrong in 7 places:
+
+1. **The start of the checklist, on several laws at once.** It said that the strictest law decides, with 1 exception. It left out another: some laws let a different law decide. The EU's general data protection regulation (GDPR) does so on some points, such as the age at which a child can consent to an online service. This was in versions 2.27.0 and 2.28.0.
+2. **The companion file, on the same point.** It had the same mistake, in versions 2.12.0 to 2.28.0.
+3. **P-LAW-05, a new use of data that you already hold.** The item accepted a new legal basis for it. In the EU, the new use must pass a test of its own (GDPR Art. 6(4)).
+4. **P-MIN-06, fair collection.** The item said that the duty to collect by fair means comes from guidance only. For organizations under PIPEDA, the Canadian federal private sector Act, the Act itself sets it. For them, the item now also asks for consent, with few exceptions, for email and messaging addresses collected by software made for that, and for data taken by unlawful access to a computer.
+5. **P-XBD-02, sending data abroad.** The item asked organizations under PIPEDA for a contract. The Act also accepts other means that give comparable protection.
+6. **P-ADM-03, automated decisions in Quebec.** The item said that people must be told the logic and the consequences by the time of the decision. By then, they must be told only that the decision was automated. The data used and the reasons are due when they ask. The chance to give their side to someone who can review the decision is due even if they do not ask.
+7. **P-IA-05, early advice on an impact assessment.** The item said that no law it cites requires it. In Quebec, it is a duty. This was in versions 2.21.8 to 2.28.0.
+
+Numbers 3 to 6 were in versions 2.7.0 to 2.28.0.
+
+### Laws: what else the checklist now asks
+
+Because of what a law says, 54 items now ask for more, and 10 for less. Most changes are for the EU, organizations under PIPEDA, and businesses under Quebec's private sector Act. An item can stand in more than 1 line.
+
+- **More, in the EU:** P-GOV-05, P-GOV-17, P-LAW-04 (the UK too), P-LAW-05, P-LAW-08, P-NOT-01, P-NOT-04, P-NOT-05, P-NOT-07, P-CON-05, P-QUA-02, P-RIG-04, P-RIG-10, P-RIG-18, P-BRE-03, P-VEN-15, P-XBD-15 and P-IA-02.
+- **More, in Quebec:** P-GOV-11, P-GOV-17, P-LAW-01, P-LAW-03, P-NOT-04, P-NOT-05, P-CON-02, P-CON-05, P-MIN-07, P-RET-01, P-RIG-02, P-RIG-06, P-RIG-09, P-RIG-11, P-RIG-23, P-RIG-28, P-BRE-04, P-BRE-06, P-ADM-04, P-ANO-03, P-ANO-11, P-REC-05 and P-UX-01.
+- **More, under PIPEDA:** P-GOV-13, P-GOV-17, P-LAW-01, P-LAW-05, P-LAW-08, P-CON-02, P-CON-05, P-QUA-01, P-RET-02, P-RET-06, P-RIG-02, P-RIG-04, P-RIG-11, P-RIG-13, P-RIG-23, P-BRE-04, P-VEN-09, P-VEN-11, P-XBD-02, P-EMP-02 and P-UX-01.
+- **More, wherever a law that covers you asks for it:** P-GOV-04, P-NOT-02, P-NOT-03, P-RIG-06, P-RIG-08, P-VEN-04, P-PBD-01, P-IA-05 and P-IA-07.
+- **Less, in Quebec:** P-GOV-07, P-GOV-10, P-CON-04, P-SEC-12, P-ADM-03 and P-ADM-05.
+- **Less, under PIPEDA:** P-GOV-07, P-CON-01 and P-CON-04.
+- **Less, in the EU:** P-SEC-03 and P-XBD-15.
+- **Less, everywhere:** P-BRE-03. If no breach had to be reported so far, it asks only for your register of regulators, which says what must be reported to each and by when.
+
+7 of the items that ask for more now also ask some organizations for good practice that their law does not require: P-GOV-17, P-LAW-08, P-MIN-07, P-RIG-23, P-RIG-28, P-ANO-11 and P-EMP-02.
+
+4 more items changed for a reason other than law:
+
+- P-SPE-04 now accepts a documented condition for using data that reveals sensitive traits.
+- P-PBD-05 asks whether the functions for people's rights are built into the product and tested, and no longer whether, or how often, they were added after launch.
+- P-ANO-06 now says that the Quebec Act that applies to you decides which purposes are allowed.
+- P-AI-03 now says how a test of an AI model is done, as set out under "What changes for you".
+
+### Languages in which laws were read
+
+50 items said that the Arabic text of a data protection law of the United Arab Emirates was not read, and P-GOV-14 and P-RIG-01 said the same of the Hebrew text of a law of Israel. Both were read, and the items now say so.
+
+### What to do with an older report
+
+The points below are for a report made with version 2.28.0. For an older report, read the notes of the versions in between first.
+
+- If you used the privacy checklist, assess again each item named under "7 mistakes" and "what else the checklist now asks", unless its change concerns only a law that does not cover your project. Start with the 5 items under "7 mistakes".
+- Look again at each finding where the stricter of 2 laws decided the result.
+- Look again at these items if they were marked NOT APPLICABLE, because they now cover more projects: P-GOV-17, P-LAW-03, P-LAW-08, P-NOT-05, P-NOT-07, P-MIN-07, P-QUA-02, P-RET-06, P-RIG-10, P-RIG-13, P-RIG-18, P-RIG-28, P-BRE-06 and P-ANO-03.
+- No other item needs a new assessment. A gap under P-RIG-01 or P-RIG-12 can now name a law.
+- If you assessed somebody else's project with permission, and the plan does not say who gave it and what it covers, have both ready before the next run. For an automatic job, run the planning prompt again first, so that the new plan states both.
+
+The names of the items, the status words and the levels of severity do not change.
+
 ## Version 2.28.0, 2026-12-27
 
 These notes are for anyone who uses AuditThis to assess a project. This release adds and removes no question. It corrects no statement about what a law says. It corrects what the checklist on cryptography said about documents of the GRC Library, and what the privacy checklist said about the language in which some laws were read.
