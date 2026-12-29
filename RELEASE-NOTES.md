@@ -2,6 +2,48 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.30.1, 2026-12-29
+
+These notes are for anyone who uses AuditThis to assess a project. This release gives the downloads clearer names, adds a second form of the skill zip, and keeps the files of the newest version and the one before it at their own addresses. No question changes: the privacy checklist keeps its 274, and a report made with version 2.30.0 needs no new assessment.
+
+### The downloads have new names
+
+| What | Name of the file | Address of the latest one |
+|---|---|---|
+| The skill, in 1 folder | `auditthis-skill-2.30.1.zip` | https://auditthis.ai/downloads/auditthis-skill-latest.zip |
+| The skill, flat | `auditthis-skill-flat-2.30.1.zip` | https://auditthis.ai/downloads/auditthis-skill-flat-latest.zip |
+| The plugin for Claude Code | `auditthis-plugin-2.30.1.zip` | https://auditthis.ai/downloads/auditthis-plugin-latest.zip |
+
+- **The skill zip** was called `auditthis-<version>.zip` from version 2.15.0 to 2.30.0. Now `skill` is in the name. For most assistants, this is the file to take.
+- **The flat zip is new.** It holds the same files, with `SKILL.md` at the top of the zip and no folder around them. Take it if your assistant refuses the skill zip.
+- **The plugin zip** keeps its name.
+
+### What still works
+
+- https://auditthis.ai/downloads/auditthis-latest.zip still gives you the latest skill zip, and the plugin's latest address has not changed.
+- The way to install the plugin in Claude Code has not changed.
+- **The newest version and the one before it stay as they came out.** Now these are 2.30.1 and 2.30.0. Each file is at the address at which it came out, under its own name, and matches its published checksum. Until now, the address of an older skill zip gave you the current zip, whose checksum is another.
+- The address of a skill zip older than 2.30.0 gives you the current skill zip, as before. The address of an older plugin zip still gives you that older zip.
+
+### Before you download
+
+- **No file `auditthis-2.30.1.zip` exists.** If a script of yours puts a version number into the old name, change the name to `auditthis-skill-<version>.zip`.
+- **If you stay on 1 version, move on in time.** Its address keeps serving its own file while it is the newest version or the one before it. Once 2 newer versions are out, do not count on that address any more. Move to a newer version before that.
+- **The flat zip has not been tried in any assistant yet.** For Gemini, Microsoft 365 Copilot and Perplexity, the install page still gives the instructions file.
+- **GitHub has the flat zip too.** From this version on, the public project there holds all 3 files.
+
+### Shorter points on the site
+
+The pages "For AI assistants" and "Check the download" now give more of their conditions as short points, and "What AuditThis audits" gives its full list once, at the top. The rules for an audit did not change.
+
+### What to do with an older report
+
+A report made with version 2.30.0 stands: no question needs a new assessment. For an older report, read the notes of the versions in between first.
+
+In the 3 prompts, the skill's rules and the checklist on cryptography, 1 sentence each starts with "Therefore" in place of "So"; what it asks is the same.
+
+The names of the items, the status words and the levels of severity do not change. AuditThis helps you look and shows what it found; it does not make a project compliant, and it is no legal advice.
+
 ## Version 2.30.0, 2026-12-29
 
 These notes are for anyone who uses AuditThis to assess a project. This release changes the privacy checklist and its companion file, `privacy-assessment.md`, which guides the assistant; nothing else changes but the version number. It corrects 1 item before a law changes on 1 January 2027, adds 1 question, and brings 41 more items in line with the laws that they cite, or puts them in plainer words.
