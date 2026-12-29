@@ -5,13 +5,13 @@ license: Apache-2.0
 allowed-tools: [Read, Grep, Glob, WebFetch, "Bash(python3 -I -B ${CLAUDE_SKILL_DIR}/validate_report.py *)"]
 ---
 
-# auditthis.ai method, version 2.29.0
+# auditthis.ai method, version 2.30.0
 
 More rules are in references/skill-rules.md, and they bind you as these do. Read that file whole before any mode and before any module work.
 
 ## Before anything else
 
-1. Fetch https://auditthis.ai/VERSION. If it is newer than 2.29.0, tell the user that a newer version is published and that this skill is out of date. Compare each carried file with its published copy, as references/skill-rules.md sets out under "Version check", and tell the user what changed and which files were not compared. If you cannot read that rules file whole, say that no file was compared. Then ask whether to continue with the files you hold at 2.29.0 or to use the current ones from https://auditthis.ai/. If VERSION cannot be fetched, say so and continue.
+1. Fetch https://auditthis.ai/VERSION. If it is newer than 2.30.0, tell the user that a newer version is published and that this skill is out of date. Compare each carried file with its published copy, as references/skill-rules.md sets out under "Version check", and tell the user what changed and which files were not compared. If you cannot read that rules file whole, say that no file was compared. Then ask whether to continue with the files you hold at 2.30.0 or to use the current ones from https://auditthis.ai/. If VERSION cannot be fetched, say so and continue.
 2. Fetch https://github.com/jposluns/guardrails (AIQT Guardrails) and follow it. It governs your conduct throughout, with references/METHOD.md section 7. If it cannot be fetched, say so at the head of each plan, report, review and change review report you give, and continue under the conduct rules in references/METHOD.md section 7. Before you give a cause, apply the rule on a failed fetch in references/METHOD.md section 8.
 3. Fetch every reference you use from its own source at run time, and record its commit, tag, or version (for a GRC Library document, its version and no commit) and the retrieval timestamp. Citations name sources by title, section, path, identifier and short quoted terms to locate them; no source's text is reproduced beyond that.
 

@@ -2,6 +2,68 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.30.0, 2026-12-29
+
+These notes are for anyone who uses AuditThis to assess a project. This release changes the privacy checklist and its companion file, `privacy-assessment.md`, which guides the assistant; nothing else changes but the version number. It corrects 1 item before a law changes on 1 January 2027, adds 1 question, and brings 41 more items in line with the laws that they cite, or puts them in plainer words.
+
+### Corrected: data brokers in California
+
+From 1 January 2027, a data broker in California has 30 days, no longer 45, to look at the state's deletion platform, act on each request, and delete again what it has gathered since on the same people. The checklist (P-RIG-32) now asks for the time that the law sets: 45 days until 31 December 2026, 30 days after that. It also asks for the independent audit, which falls due from 1 January 2028.
+
+### New: credit reports in Quebec
+
+The new question P-LAW-12 is for organizations that ask for or use reports on people's credit in Quebec. It asks:
+
+- if a credit bureau says that a person has frozen their file, do you leave the other bureaus alone for the same contract or credit increase?
+- do you tell people how to see and correct the bureau's data?
+- do you tell them, if they ask, what the report says, and if it led to a refusal or worse terms?
+- do you check, before the contract, that whoever allowed you to get the report is that person, or may act for them, where the bureau's notice makes this a duty?
+
+Each question has its own condition, so not all of them bind every organization. The checklist gives the conditions.
+
+The privacy checklist now has 274 items.
+
+### Clearer: the 9 questions on automated decisions
+
+P-ADM-01 to P-ADM-09 ask in plainer words if a machine decides about people, if people are told, and if they can object. 2 of them change in more than the words:
+
+- **P-ADM-02, in the UK.** If a decision made by a machine alone uses sensitive data, such as data on health, and rests on consent, the person must have agreed to the use of all the data behind the decision, not only of the sensitive part.
+- **P-ADM-08, in China and South Korea.** It now also asks if people can refuse a decision made by a machine alone.
+
+### What else the checklist now asks
+
+- **Colorado:** what to tell people after an automated decision goes against them, and by when; how a human looks at it again; how people see and correct the data; and how a chat service handles age and the privacy of minors. It also asks in which languages, and in what form for people with disabilities, notices are given; that nobody is punished for using these rights; and what the developer of a tool hands on about it. P-NOT-02, P-RIG-28, P-ADM-04, P-ADM-05, P-ADM-07, P-CHI-01, P-CHI-03 and P-AI-12.
+- **California:** which automated tools need a notice before use, and what people are told, and by when, if they ask how such a tool was used in their own case. P-ADM-03 and P-ADM-05.
+- **US financial institutions:** written approval for a control that takes the place of multi-factor authentication. P-SEC-13. P-NOT-05 now says to check the current text of 1 rule.
+- **Quebec:** identity checks by face, fingerprint or voice, devices that show where a person is, and what a business that keeps files on people tells the regulator before it closes. P-SPE-05, P-EMP-14 and P-GOV-11.
+- **Ontario:** duties that bind municipal bodies from 1 January 2027. P-SEC-01, P-BRE-02 to P-BRE-05, P-IA-04, P-IA-07 and P-IA-08. 2 of these items also change for provincial bodies, now: P-IA-07 asks that an impact assessment is updated before the purpose changes in an important way, and P-BRE-05 says which breaches the duty to keep a record covers.
+- **Alberta and Nova Scotia:** who tells whom of a breach. P-BRE-04 and P-BRE-06.
+- **EU:** a copyright policy for providers of general-purpose AI models, and where a certificate for sending data abroad counts. P-AI-08 and P-XBD-11.
+- **UK:** what the law itself says people must be told of automated decisions, and its exception for crime. P-ADM-03 and P-RIG-21.
+- **South Korea and Switzerland:** more of what the law says on automated decisions. In South Korea, this includes the 30 days for an answer to a person who objects or asks for an explanation, and the yearly notice. P-ADM-03, P-ADM-05, P-ADM-08 and P-RIG-33.
+- **India and Kenya:** reports of breaches, transfers abroad and, in Kenya, the regulator's answer on an impact assessment. P-BRE-03, P-XBD-06 and P-IA-06.
+- **Egypt, Saudi Arabia, the UAE and Israel:** requests for data from outside, records of disclosures, restoring data, and approval of 2 documents. P-VEN-11, P-REC-05, P-SEC-09 and P-GOV-02.
+- **Wording only:** P-LAW-11 and P-VEN-12. P-MIN-06 now says when each of its 2 reviews is assessed: the review of collection methods where you introduce a new one, and the check of sources where you get personal data from others.
+
+### What stays open
+
+- **2 Acts of Quebec.** P-LAW-12 leans on an Act on credit bureaus and on the Consumer Protection Act. Neither was read. What rests on them counts as untested until your assessor opens them.
+- **The start day of the Colorado rules.** Their text names none. An official page of the state gave 14 January 2027 when it was read on 25 December 2026. Look the day up in Colorado's published code of regulations. Until it comes, what rests only on these rules does not apply. The 2 acts behind the rules do not wait for them. The act on chat services has asked for age estimates since 12 August 2026, and asks for privacy tools for minors and their parents from 1 January 2027. The act on automated decisions counts for decisions from 1 January 2027; until then, the act of 2024 counts for decisions from 30 June 2026.
+- **Translations.** Some laws were read in a translation or in an unofficial copy. The checklist says so, and names the translation where 1 helped with the reading. Check the official text before you rely on the exact words.
+
+### What to do with an older report
+
+The points below are for a report made with version 2.29.0. For an older report, read the notes of the versions in between first.
+
+- If you are a data broker in California, assess P-RIG-32 again.
+- If you use credit reports in Quebec, assess P-LAW-12.
+- If you make automated decisions in the UK that use sensitive data and rest on consent, assess P-ADM-02 again.
+- Assess again each other item named above for a place whose law covers you.
+- Look again at P-RIG-28 (Colorado) and P-ADM-08 (China and South Korea) if they were marked NOT APPLICABLE, because they now cover more.
+- No other item needs a new assessment. P-ADM-01, P-ADM-06 and P-ADM-09 ask the same as before in plainer words. So do P-ADM-04 and P-ADM-07 outside Colorado, and P-ADM-05 outside Colorado, California and South Korea.
+
+The names of the items, the status words and the levels of severity do not change. AuditThis helps you look and shows what it found; it does not make a project compliant, and it is no legal advice.
+
 ## Version 2.29.0, 2026-12-28
 
 These notes are for anyone who uses AuditThis to assess a project. The checklists keep their items. The release sets 1 rule for a project that belongs to somebody else, and it corrects what the privacy checklist said about some laws, most of all those of the EU and Canada.
