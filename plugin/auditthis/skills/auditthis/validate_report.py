@@ -23,16 +23,40 @@ Usage:
       that finds nothing is an input error, so a reworded method fails closed rather than passing
       unchecked; a list that differs from the schema is a finding.
   validate_report.py --records FILE [--records-schema PATH] [--schema PATH] [--previous FILE]
+      With - as FILE, read the text from standard input, so that it can be checked before it is written.
       Check the records file at FILE against the records schema, which defaults to
       records-schema.json beside this file, and check each report json it holds against the report
       schema. With --previous, also check that FILE keeps every run of the earlier records file
-      at --previous unchanged, with the same target and relationship. Where the first run that
+      at --previous unchanged, with the same target and relationship. 2 differences of the target are
+      accepted, as the method's section 10 asks for them ("The address in the target"): an address without
+      its sign-in part, and an address put before the earlier identifier, which then stands in brackets.
+      The option does not know whether the address is the project's. A target whose address holds a
+      password is refused with --previous, and named in a warn line without it, because an older file may
+      hold one. It finds common forms of a password, not every form. It does not see
+      one with a slash or a space in it, a token alone as the user name, one in a query or elsewhere in the text, and, in
+      an address with no scheme, one with no path after the host, one after a user name that holds an @, one before a
+      host that is only v and digits, where the user name holds a dot, and one before sha, digits and a colon.
+      --previous also refuses some clean addresses with an @ in the path: behind a port or a host without a dot, not
+      right after a slash, or before a word other than a version. For an address put before the earlier identifier, 1 word with a colon counts as an address. Where the first run that
       differs is a change review run in both files under the same run ID, the finding says that 2
       change reviews were given the same records file: change reviews that run in parallel do not
       share a records file (the method's section 10). A new file that the method's
       section 10 gives in place of a supplied one, with text of a form --records refuses redacted
       in its target or an earlier run, differs from that file by design: check it without
       --previous.
+  validate_report.py --records-folder DIR [--records-schema PATH] [--schema PATH]
+      List the records files in DIR, the folder .auditthis at a project's root (the method's
+      section 10, "The records folder"), newest name first, say which of them a re-audit can use (each
+      that holds an audit or a re-audit run) and print a name for a new file that nothing in the
+      folder has. For each target that the files hold, print its name and identifier, its files and
+      the highest finding ID of the form F-001 that stands anywhere in them, with the number after it.
+      The option does not know the project at hand: whoever reads the list compares each target with it. It opens only a regular file whose name has the form
+      records-YYYY-MM-DDTHH-MM-SSZ-xxxx.json, with 4 characters of 0 to 9 and a to f, and checks it as
+      --records does. A file with such a name that is a link, cannot be read, is of a newer version or
+      fails the check is a finding. A file whose only findings are the secret-pattern refusals stays
+      in the list and is marked: a run that takes it gives a new file with that text redacted. Any
+      other name is printed and never opened; .gitignore, which the method's rules put there, is not
+      printed either. The option reads, and creates nothing.
   validate_report.py --check-records-schema [--records-schema PATH] [--schema PATH] [--method PATH]
       Check the records schema itself: every reference it makes to the report schema, written
       report-schema.json#enums.NAME or report-schema.json#OBJECT, resolves in the report schema;
@@ -99,20 +123,28 @@ publishable key included; a private key whose armour is changed, cut, or written
 dashes; a key or token encoded (base64, hexadecimal, percent-encoding), split across 2 strings or
 joined at run time; and personal data of any kind.
 
-Exit 0 when the report or the records file is valid or every extracted list matches; 1 when the
-report or the records file violates its schema, or --check-method or --check-records-schema finds a
+Exit 0 when the report or the records file is valid, every extracted list matches, or
+--records-folder can read every file with a records name (a folder that is missing or holds none
+included); 1 when the
+report or the records file violates its schema, --records-folder finds a file with a records name that
+it cannot use, or --check-method or --check-records-schema finds a
 mismatch, each finding printed as 1 "  FAIL  path: message" line; 2 on an input error: a file that
 is missing, not UTF-8, not JSON or over the size cap (5242880 bytes), a JSON document nested deeper
 than 64 levels or holding, in any string or key, a lone UTF-16 surrogate (U+D800 to U+DFFF, which a
 JSON escape can write and UTF-8 cannot encode), a schema this tool cannot
-load, a pattern of --check-method or --check-records-schema that finds nothing, or options that
+load, a pattern of --check-method or --check-records-schema that finds nothing, a DIR of
+--records-folder that is a link, is no folder, is not named .auditthis, cannot be read or stands in no
+folder, or options that
 name no mode or more than 1.
 """
 import argparse
 import datetime
 import hashlib
 import json
+import os
 import re
+import secrets
+import stat
 import sys
 from pathlib import Path
 
@@ -240,13 +272,40 @@ SECRET_PATTERNS = (
 )
 
 
+# The records folder at a project's root and the names of the records files in it (the method's section
+# 10): the UTC time with seconds, then 4 random characters, so 2 runs in 1 second get 2 names. It holds no
+# colon, which a file name on Windows cannot hold.
+RECORDS_FOLDER = ".auditthis"
+RECORDS_NAME = re.compile(r"records-([0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}-[0-9]{2}-[0-9]{2}Z)-[0-9a-f]{4}\.json")
+RECORDS_NAME_TIME = "%Y-%m-%dT%H-%M-%SZ"
+NAME_TRIES = 100
+# A finding ID inside a text, such as a register in Markdown; over 18 digits it is no number that a run gave.
+FINDING_IN_TEXT = re.compile(r"(?<![A-Za-z0-9-])F-([0-9]{3,18})(?![A-Za-z0-9])")
+# A sign-in part of an address, which can hold a password: _shown() never prints it. Without a scheme it is
+# known by its colon, so git@host stays, and so does a password that holds a slash or a space, or that stands in a query.
+ADDRESS_SIGN_IN = re.compile(r"(?<=://)[^/\s]*@|[^/\s:@]+:[^/\s]*@(?=[^/\s@])")
+# The user name of the short form user@host:path, which may stay or go.
+SHORT_USER = re.compile(r"(?<![^\s(])[^\s/:@(]+@(?=[^\s/:@]+:)")
+# What may stand before an earlier identifier: 1 word in the form of an address, with no sign-in part behind ://. A drive
+# such as C: and file: are none. An @ in the path, as in /@team/app, passes only right after a slash and behind a host with
+# a dot and no port, because text before an @ can be a sign-in part whose password or token holds a slash.
+ADDRESS = re.compile(r"(?!file:)(?:[a-z][a-z+]*://(?:[^\s@]+|[^\s/@:]+\.[^\s/@:]+/(?:[^\s@]|(?<=/)@)*)|[^\s/:]{2,}:(?!//)\S+)", re.I)
+# Common forms of a password, not every form: behind ://, a colon and a later @ before the first slash; or, in a word with
+# no scheme, a colon and an @ before a host with a path. An image digest is none, and neither is a version in the path of the
+# short form, such as example.com:app@v2/x. After user@host: in a word with no scheme stands a path, which can hold an @.
+ADDRESS_PASSWORD = re.compile(r"://[^/\s]*:[^/\s]+@|(?<!\S)(?![^/\s:@]+\.[^/\s:@]+:[^/\s:@]+@v\d[\d.]*/)"
+                              r"[^/\s:@]+:[^/\s]+@(?!sha\d+:)[^/\s@]+[/:]")
+# The run kinds whose register a re-audit can take as its input.
+REAUDIT_INPUTS = ("audit", "re-audit")
+
+
 class InputError(Exception):
     """An input this tool cannot read: the caller exits 2, never a traceback."""
 
 
 def read_text(path: Path, what: str) -> str:
     try:
-        data = path.read_bytes()
+        data = sys.stdin.buffer.read(SIZE_CAP + 1) if str(path) == "-" else path.read_bytes()
     except OSError as exc:
         raise InputError(f"{what} {path} cannot be read: {exc}") from None
     if len(data) > SIZE_CAP:
@@ -290,7 +349,7 @@ def unreadable(value):
                 if LONE_SURROGATE.search(key):
                     return (f"holds a lone surrogate (U+D800 to U+DFFF), which UTF-8 cannot encode, in a key "
                             f"of {where}")
-                stack.append((entry, depth + 1, f"{where}.{key}"))
+                stack.append((entry, depth + 1, f"{where}.{_key(key)}"))
     return None
 
 
@@ -353,7 +412,7 @@ def _fields(out: list, value: dict, obj: str, where: str, fields: dict = FIELDS)
     required, optional = fields[obj]
     for key in value:
         if key not in required and key not in optional:
-            out.append(f"{where}.{key}: a field the schema does not name")
+            out.append(f"{where}.{_key(key)}: a field the schema does not name")
     for key in required:
         if key not in value:
             out.append(f"{where}.{key}: a required field is missing")
@@ -1069,7 +1128,8 @@ def compare_previous(records, previous) -> list:
     if not isinstance(records, dict) or not isinstance(records.get("runs"), list):
         return ["records: not a records file with a runs array, so it cannot be compared with the previous one"]
     for key in ("target", "relationship"):
-        if canonical_json(records.get(key)) != canonical_json(previous.get(key)):
+        same = _same_target if key == "target" else lambda new, old: canonical_json(new) == canonical_json(old)
+        if not same(records.get(key), previous.get(key)):
             out.append(f"records.{key}: differs from the previous records file; it is fixed for the life of the file")
     runs, earlier = records["runs"], previous["runs"]
     if len(runs) < len(earlier):
@@ -1088,6 +1148,179 @@ def compare_previous(records, previous) -> list:
                            f"an earlier run is never changed")
             first = False
     return out
+
+
+def _same_target(new, old) -> bool:
+    """Whether new is the target old, or old with 1 of the 2 differences that the method's section 10 asks for ("The
+    address in the target"): the sign-in part of an address left out, or an address put before the earlier identifier,
+    which then stands in brackets. The earlier words are not read for an address."""
+    if canonical_json(new) == canonical_json(old):
+        return True
+    if not isinstance(new, dict) or not isinstance(old, dict):
+        return False
+    bare = {key: ADDRESS_SIGN_IN.sub("", value) if isinstance(value, str) else value for key, value in old.items()}
+    short = {key: SHORT_USER.sub("", value) if isinstance(value, str) else value for key, value in bare.items()}
+    # The user name alone left out: bare can take a host and an @ of the path for a sign-in part. A password stays in it.
+    user = {key: SHORT_USER.sub("", value) if isinstance(value, str) else value for key, value in old.items()}
+    for form in (old, bare, short, user):
+        if canonical_json(new) == canonical_json(form):
+            return True
+        earlier, now = form.get("identifier"), new.get("identifier")
+        if isinstance(earlier, str) and isinstance(now, str) and now.endswith(f" ({earlier})"):
+            if (ADDRESS.fullmatch(now.removesuffix(f" ({earlier})"))
+                    and canonical_json({**new, "identifier": earlier}) == canonical_json(form)):
+                return True
+    return False
+
+
+def password_warnings(records) -> list:
+    """The strings of a records file's target that hold an address with a password, each by its place."""
+    target = records.get("target") if isinstance(records, dict) else None
+    return [f"{place}: an address here holds a password, or an @ that looks like one. A password: write the address without its "
+            f"sign-in part, and change the password. None: keep the address, and check the file with --records alone (method section 10)" for place, text in _strings(target, "records.target") if ADDRESS_PASSWORD.search(text)]
+
+
+def _without_secrets(text: str) -> str:
+    """text without what the patterns of --records find, and without a sign-in part that ADDRESS_SIGN_IN finds. Every
+    line that main() prints on a file goes through it; the 2 sets of patterns do not know every secret."""
+    for _, pattern in SECRET_PATTERNS:
+        text = pattern.sub("[not shown]", text)
+    return ADDRESS_SIGN_IN.sub("[...]@", text)
+
+
+def _key(key: str) -> str:
+    """An object key for a place in a finding: as it is, or as _shown() gives it where it does not print."""
+    return key if key.isprintable() else _shown(key)
+
+
+def _shown(value: str, most: int = 80) -> str:
+    """A text from a file or a file name, quoted, on 1 line, with what does not print escaped, and cut, by
+    _without_secrets()."""
+    value = _without_secrets(value)
+    return repr(value if len(value) <= most else value[:most - 3] + "...")
+
+
+def _highest_finding(records: dict) -> int:
+    """The highest number of a finding ID of the form F-001 anywhere in the runs of a records file, 0 for none."""
+    return max((int(number) for _, text in _strings(records["runs"], "runs") for number in FINDING_IN_TEXT.findall(text)),
+               default=0)
+
+
+def _target_line(letter: str, target: dict, numbers: list, highest: int) -> str:
+    """The line of the list on 1 target: what the files hold of it, which files, and the highest finding ID."""
+    if secret_findings(target, "target"):
+        held = "holds text that --records refuses, so it is not shown and cannot be compared"
+    else:
+        held = f"name {_shown(target['name'], 300)}, identifier {_shown(target['identifier'], 300)}"
+    ids = (f"highest finding ID F-{highest:03d}, so a new finding takes F-{highest + 1:03d} or higher" if highest
+           else "no finding ID, so a new finding takes F-001 or higher")
+    return f"  info  target {letter}, file {', '.join(map(str, numbers))}: {held}; {ids}"
+
+
+def _folder_entry(path: Path, rschema: dict, schema: dict) -> tuple:
+    """(what the list says of the records file at path, whether a re-audit can use it, why it cannot be
+    used, its target, its highest finding number); the 3rd is None for a file that can be read, and the
+    1st and the 4th are None for one that cannot."""
+    try:
+        mode = os.lstat(path).st_mode
+    except OSError as exc:
+        return None, False, f"cannot be read: {exc.strerror}", None, 0
+    if stat.S_ISLNK(mode):
+        return None, False, "is a link, and a link is not followed", None, 0
+    if not stat.S_ISREG(mode):
+        return None, False, "is not a regular file", None, 0
+    try:
+        records = read_json(path, "records file")
+    except InputError as exc:
+        return None, False, str(exc), None, 0
+    version = records.get("records_schema_version") if isinstance(records, dict) else None
+    if type(version) is int and version > max(RECORDS_FILE_VERSIONS):
+        return None, False, (f"is at records_schema_version {version}, newer than this tool reads "
+                             f"({' or '.join(str(v) for v in RECORDS_FILE_VERSIONS)}); update the skill"), None, 0
+    refused = secret_findings(records, "records")
+    found = [line for line in validate_records(records, rschema, schema) if line not in refused]
+    if found:
+        more = f", and {len(found) - 1} more" if len(found) > 1 else ""
+        return None, False, f"fails --records: {_shown(found[0])}{more}", None, 0
+    runs = records["runs"]
+    inputs = [run for run in runs if run["kind"] in REAUDIT_INPUTS]
+    if inputs:
+        last = inputs[-1]
+        said = f"{last['kind']} {last['run_id']}, {last['state']}, written {last['written_at']}"
+        commits = [entry["commit"] for entry in last["revisions"] if "commit" in entry]
+        if commits and not refused:
+            said += f", commit {_shown(commits[0][:12])}"
+    else:
+        said = "holds no audit and no re-audit"
+    said += f"; runs: {', '.join(run['kind'] for run in runs)}; relationship: {records['relationship']}"
+    if refused:
+        said += "; holds text that --records refuses, so a run that takes it gives a new file with that text redacted"
+    else:
+        said += f"; target: {_shown(records['target']['name'])}"
+    return said, bool(inputs), None, records["target"], _highest_finding(records)
+
+
+def free_records_name(folder: Path, now=None, token=None) -> str:
+    """A name for a new records file, from the UTC clock, that nothing in folder has."""
+    stamp = (now or (lambda: datetime.datetime.now(datetime.timezone.utc)))().strftime(RECORDS_NAME_TIME)
+    for _ in range(NAME_TRIES):
+        name = f"records-{stamp}-{(token or (lambda: secrets.token_hex(2)))()}.json"
+        if not os.path.lexists(folder / name):
+            return name
+    raise InputError(f"no free name for a new records file was found in {folder} in {NAME_TRIES} tries")
+
+
+def list_records_folder(folder: Path, rschema: dict, schema: dict) -> int:
+    """Print the list of --records-folder and return its exit code; InputError where folder is no
+    folder to list. Nothing is created, and no file without a records name is opened."""
+    if folder.name != RECORDS_FOLDER:
+        raise InputError(f"{folder} is not a folder named {RECORDS_FOLDER}")
+    missing = False
+    try:
+        mode = os.lstat(folder).st_mode
+        if stat.S_ISLNK(mode):
+            raise InputError(f"the records folder {folder} is a link, and a link is not followed")
+        if not stat.S_ISDIR(mode):
+            raise InputError(f"the records folder {folder} is not a folder")
+        names = os.listdir(folder)
+    except FileNotFoundError:
+        if not folder.parent.is_dir():
+            raise InputError(f"the records folder {folder} stands in no folder") from None
+        names, missing = [], True
+    except OSError as exc:
+        raise InputError(f"the records folder {folder} cannot be read: {exc.strerror}") from None
+    listed, usable, unusable, targets = [], [], [], {}
+    for name in sorted((name for name in names if RECORDS_NAME.fullmatch(name)), reverse=True):
+        said, can, why, target, highest = _folder_entry(folder / name, rschema, schema)
+        if why is not None:
+            unusable.append((name, why))
+            continue
+        listed.append(name)
+        if can:
+            usable.append(name)
+        print(f"  file  {len(listed)}. {name}: {said}")
+        same = targets.setdefault(canonical_json([target["name"], target["identifier"]]), (target, [], []))
+        same[1].append(len(listed))
+        same[2].append(highest)
+    others = sorted(name for name in names if not RECORDS_NAME.fullmatch(name) and name != ".gitignore")
+    if others:
+        more = f", and {len(others) - 20} more" if len(others) > 20 else ""
+        print(f"  info  other names, not opened: {', '.join(_shown(name) for name in others[:20])}{more}")
+    print(f"  info  {len(usable)} of the {len(listed)} listed {'holds' if len(usable) == 1 else 'hold'} an audit or a re-audit"
+          f"{', so compare the target before you use one' if usable else ''}: {', '.join(usable) or 'none'}")
+    for number, (target, numbers, highest) in enumerate(targets.values(), 1):
+        print(_target_line(str(number), target, numbers, max(highest)))
+    if targets:
+        print("  info  compare each target with the project at hand: a re-audit uses a file with another target only once the "
+              "user has said that it is the same project; where 2 targets are the same project, the highest ID of both counts")
+    print(f"  info  a free name for a new records file: {free_records_name(folder)}")
+    for name, why in unusable:
+        print(f"  FAIL  {name}: {_without_secrets(why)}")
+    if unusable:
+        print("  FAIL  choose no file from this list until the user has named the one to use")
+        return 1
+    print(f"  ok    {folder} {'does not exist, and was not created' if missing else 'was read, and nothing in it was changed'}")
+    return 0
 
 
 def _parallel_change_reviews(run, earlier_run) -> bool:
@@ -1145,6 +1378,8 @@ def check_records_schema(rschema: dict, schema: dict, method_text: str) -> list:
 
 
 def main(argv) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="backslashreplace")  # a name in another script must not end the list
     parser = argparse.ArgumentParser(prog="validate_report.py", add_help=True)
     parser.add_argument("report", nargs="?", help="the JSON document to check")
     parser.add_argument("--schema", default=None, help="the schema (default: report-schema.json beside this file)")
@@ -1156,11 +1391,14 @@ def main(argv) -> int:
                         help="the records schema (default: records-schema.json beside this file)")
     parser.add_argument("--previous", default=None, metavar="FILE",
                         help="with --records: the earlier records file whose runs must be kept unchanged")
+    parser.add_argument("--records-folder", default=None, metavar="DIR",
+                        help="the folder .auditthis at a project's root, whose records files to list")
     parser.add_argument("--check-records-schema", action="store_true",
                         help="check the records schema against the report schema and the method")
     args = parser.parse_args(argv[1:])
     modes = [name for name, given in (("REPORT", args.report is not None), ("--check-method", args.check_method),
                                       ("--records", args.records is not None),
+                                      ("--records-folder", args.records_folder is not None),
                                       ("--check-records-schema", args.check_records_schema)) if given]
     if len(modes) > 1:
         print(f"  FAIL  {' and '.join(modes)} name more than 1 mode; give 1")
@@ -1183,17 +1421,21 @@ def main(argv) -> int:
             print(f"  ok    every reference {records_schema_path} makes to {schema_path} resolves, it copies none "
                   f"of its enums, and its run kinds and artefact kinds match the lists extracted from {args.method}")
             return 0
+        if args.records_folder is not None:
+            return list_records_folder(Path(args.records_folder), load_records_schema(records_schema_path), schema)
         if args.records is not None:
             rschema = load_records_schema(records_schema_path)
             records = read_json(Path(args.records), "records file")
             previous = read_json(Path(args.previous), "previous records file") if args.previous else None
             found = validate_records(records, rschema, schema)
             if previous is not None:
-                found += compare_previous(records, previous)
+                found += compare_previous(records, previous) + password_warnings(records)
             for line in found:
-                print(f"  FAIL  {line}")
+                print(f"  FAIL  {_without_secrets(line)}")
             if found:
                 return 1
+            for line in password_warnings(records):  # with --previous each is a finding above
+                print(f"  warn  {line}")
             kept = f", keeping every run of {args.previous}" if previous is not None else ""
             print(f"  ok    {args.records} is a valid records file under {records_schema_path} and "
                   f"{schema_path}{kept}")
@@ -1209,15 +1451,15 @@ def main(argv) -> int:
             return 0
         if not args.report:
             print("  FAIL  no report named; usage: validate_report.py REPORT [--schema PATH], or 1 of "
-                  "--check-method, --records FILE and --check-records-schema")
+                  "--check-method, --records FILE, --records-folder DIR and --check-records-schema")
             return 2
         report = read_json(Path(args.report), "report")
     except InputError as exc:
-        print(f"  FAIL  {exc}")
+        print(f"  FAIL  {_without_secrets(str(exc))}")
         return 2
     found = validate(report, schema)
     for line in found:
-        print(f"  FAIL  {line}")
+        print(f"  FAIL  {_without_secrets(line)}")
     if found:
         return 1
     print(f"  ok    {args.report} is a valid report under {schema_path} (schema_version {SCHEMA_VERSION})")

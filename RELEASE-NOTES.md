@@ -2,6 +2,59 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.31.0, 2026-12-30
+
+These notes are for anyone who uses AuditThis to assess a project. From this release, AuditThis can keep its records in your project, and the word `reaudit` checks a saved report again. No question changes: the privacy checklist keeps its 274, and a report made with version 2.30.1 needs no new assessment.
+
+### Your records can stay in your project
+
+At its end, each run gives you a records file: 1 file that holds the plans and reports so far. Until now you had to store it yourself and bring it back.
+
+If you own or maintain the project, or may assess it, the assistant now offers to keep it in a folder of the project, `.auditthis/`. It asks before the first time, and later runs then save there without asking again. You can say no in any run: nothing is then written into the project, as before. If you assess somebody else's project, your yes is enough; its people can then read the report in that folder.
+
+- Each run saves a new file, named with its date and time in UTC. The earlier files stay as they are.
+- A small `.gitignore` in the folder makes Git leave the folder out. If Git already tracks files in it, the assistant saves nothing there and tells you.
+- A new copy of the project from Git does not have the folder, and the command `git clean -fdx` deletes it, so keep a copy of the files elsewhere.
+- **The files list the weak points found, with file and line.** Anyone who can read the folder can read them. If a web server serves your project's folder, choose a path outside it.
+
+### Check a report again with 1 word
+
+After your team has made its changes, type `reaudit` in the skill. The assistant then:
+
+1. lists the saved reports and asks which one to check again. It marks a report on another project, and uses it only if you say that it is the same project, renamed or moved. If you pick an older report, a finding that a newer one holds as resolved can show as open again, and a finding that only a newer one holds is missing;
+2. names the findings it will check, and asks whether the changes were made, and when;
+3. checks them again and saves the result as a new file. A new finding gets an ID above the highest one in the saved reports on this project that it can read.
+
+Add the ID of a finding, as the report gives it, to check only that finding. Without an ID, it checks every open finding: each one whose latest status is GAP, REASONED or UNTESTED. To use a file from another place, add its path.
+
+In a job where nobody can answer, give the path of a file that the job can read: Git leaves the folder out, so a new copy of the project has no saved report. In such a job, if you name no file, the skill uses the only saved report there is. Such a job stops, and says that it checked nothing, if:
+
+- it cannot use the file that you name;
+- you name none, and there is none, there are 2 or more, or there is 1 that cannot be read or is on another project;
+- the report does not hold your project's Git address, and you have not yet said that it is on this project;
+- a finding ID is not in the report;
+- the request gives no date for the changes.
+
+### Ask for a plan, and its questions follow
+
+When your first request asks for a plan or an audit, the skill still shows first what applies to your project. It now goes on in the same message to its questions, or to those of the plan where there is none yet. Until now you sometimes had to ask twice. It still starts nothing without your answers and your yes.
+
+### Other changes
+
+- **The instruction file in Microsoft 365 Copilot and Perplexity.** Add it as a file to your agent or project. It is too long to paste into the instructions there; https://auditthis.ai/install/ says how.
+- **The project on GitHub, https://github.com/jposluns/auditthis.** Pull requests are welcome. If yours is accepted, you are named as a contributor of the project. The zips are on https://auditthis.ai/ alone from this version on.
+
+### Before you use it
+
+- **This has not been tried yet in a real assistant with a person answering.** Check that the assistant asks you before it saves in your project for the first time.
+- A records file that you kept from an earlier version still works. Give its path; it does not appear in the list by itself.
+
+### What to do with an older report
+
+A report made with version 2.30.1 stands: no question needs a new assessment. For an older report, read the notes of the versions in between first.
+
+The names of the items, the status words and the levels of severity do not change. AuditThis helps you look and shows what it found; it does not make a project compliant, and it is no legal advice.
+
 ## Version 2.30.1, 2026-12-29
 
 These notes are for anyone who uses AuditThis to assess a project. This release gives the downloads clearer names, adds a second form of the skill zip, and keeps the files of the newest version and the one before it at their own addresses. No question changes: the privacy checklist keeps its 274, and a report made with version 2.30.0 needs no new assessment.
