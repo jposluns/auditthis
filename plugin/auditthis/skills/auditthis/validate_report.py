@@ -1247,9 +1247,11 @@ def _folder_entry(path: Path, rschema: dict, schema: dict) -> tuple:
     if inputs:
         last = inputs[-1]
         said = f"{last['kind']} {last['run_id']}, {last['state']}, written {last['written_at']}"
-        commits = [entry["commit"] for entry in last["revisions"] if "commit" in entry]
-        if commits and not refused:
-            said += f", commit {_shown(commits[0][:12])}"
+        first = next((entry for entry in last["revisions"] if "commit" in entry), None)
+        if first and not refused:
+            said += f", commit {_shown(first['commit'][:12])}"
+            if first.get("uncommitted_changes") is True:
+                said += " with uncommitted changes"
     else:
         said = "holds no audit and no re-audit"
     said += f"; runs: {', '.join(run['kind'] for run in runs)}; relationship: {records['relationship']}"
