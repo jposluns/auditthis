@@ -2,6 +2,18 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.32.0, 2026-12-30
+
+These notes are for anyone who uses AuditThis to assess a project. This small release makes `reaudit` and the saved reports of version 2.31.0 more careful, and saves you a step when you ask for a review. A report made with version 2.31.0 needs no new assessment.
+
+- **Ask for a review, and its questions follow.** You no longer ask twice to review something that is not yours. The first question is whether you own it, run it on your own server or have its owner's permission. If none of these is so, the assistant looks only at public material and at your own copy, as before.
+- **`reaudit` tells you what your other saved reports know.** If another report on your project holds a finding, or a result, that the one you picked lacks, the assistant names it before it checks anything. You can then pick the other report.
+- **`reaudit` also reads what your team changed.** It asks in which files, if you know, and reports a new weakness that a change brought.
+- **Your records are closed to other accounts on your computer.** The assistant makes the folder `.auditthis/` and its files for your account alone, or tells you that it cannot. A folder that is there already stays as it is: `chmod 700 .auditthis` closes it on macOS and Linux.
+- **A weakness stays a finding without a network.** If your project's code shows a weakness, and the assistant cannot fetch the source of the rule, the report says so and keeps the finding. Before, it could end as UNTESTED.
+- **A copy for the check.** To check the records file, the assistant may first put a copy in its own temporary folder, which only your account can read. It then removes the copy, or tells you where it is. Version 2.31.0 does this too, but its notes did not say so.
+- **Older downloads go.** At the earliest 24 hours after these notes are public, every zip older than version 2.31.0 is removed from auditthis.ai. The address of a removed zip then leads to a page that says so and links the install page. The newest version and the one before it stay.
+
 ## Version 2.31.0, 2026-12-30
 
 These notes are for anyone who uses AuditThis to assess a project. From this release, AuditThis can keep its records in your project, and the word `reaudit` checks a saved report again. No question changes: the privacy checklist keeps its 274, and a report made with version 2.30.1 needs no new assessment.
