@@ -282,18 +282,23 @@ NAME_TRIES = 100
 # A finding ID inside a text, such as a register in Markdown; over 18 digits it is no number that a run gave.
 FINDING_IN_TEXT = re.compile(r"(?<![A-Za-z0-9-])F-([0-9]{3,18})(?![A-Za-z0-9])")
 # A sign-in part of an address, which can hold a password: _shown() never prints it. Without a scheme it is
-# known by its colon, so git@host stays, and so does a password that holds a slash or a space, or that stands in a query.
-ADDRESS_SIGN_IN = re.compile(r"(?<=://)[^/\s]*@|[^/\s:@]+:[^/\s]*@(?=[^/\s@])")
+# known by its colon, so git@host stays, and so does a password that holds a slash or a space, or that
+# stands in a query with no @ after it.
+# _put_for_sign_in() reads each part between slashes and spaces that holds an @, once from its start, so that the time grows
+# with the length of the text and not with its square. A limit on the length would leave a longer password unseen.
+ADDRESS_PART = re.compile(r"(?<![^/\s])[^/\s]*@[^/\s]*")
+NAME_AND_COLON = re.compile(r"(?<![^:@])[^:@]+:")
 # The user name of the short form user@host:path, which may stay or go.
 SHORT_USER = re.compile(r"(?<![^\s(])[^\s/:@(]+@(?=[^\s/:@]+:)")
 # What may stand before an earlier identifier: 1 word in the form of an address, with no sign-in part behind ://. A drive
 # such as C: and file: are none. An @ in the path, as in /@team/app, passes only right after a slash and behind a host with
 # a dot and no port, because text before an @ can be a sign-in part whose password or token holds a slash.
-ADDRESS = re.compile(r"(?!file:)(?:[a-z][a-z+]*://(?:[^\s@]+|[^\s/@:]+\.[^\s/@:]+/(?:[^\s@]|(?<=/)@)*)|[^\s/:]{2,}:(?!//)\S+)", re.I)
+ADDRESS = re.compile(r"(?!file:)(?:[a-z][a-z+]*://(?:[^\s@]+|[^\s/@:][^\s/@:.]*\.[^\s/@:]+/(?:[^\s@]|(?<=/)@)*)|[^\s/:]{2,}:(?!//)\S+)", re.I)
 # Common forms of a password, not every form: behind ://, a colon and a later @ before the first slash; or, in a word with
 # no scheme, a colon and an @ before a host with a path. An image digest is none, and neither is a version in the path of the
 # short form, such as example.com:app@v2/x. After user@host: in a word with no scheme stands a path, which can hold an @.
-ADDRESS_PASSWORD = re.compile(r"://[^/\s]*:[^/\s]+@|(?<!\S)(?![^/\s:@]+\.[^/\s:@]+:[^/\s:@]+@v\d[\d.]*/)"
+# The first colon behind :// and the first dot after the first character are the only ones tried: a later one finds no more.
+ADDRESS_PASSWORD = re.compile(r"://[^/\s:]*:[^/\s]+@|(?<!\S)(?![^/\s:@][^/\s:@.]*\.[^/\s:@]+:[^/\s:@]+@v\d[\d.]*/)"
                               r"[^/\s:@]+:[^/\s]+@(?!sha\d+:)[^/\s@]+[/:]")
 # The run kinds whose register a re-audit can take as its input.
 REAUDIT_INPUTS = ("audit", "re-audit")
@@ -577,7 +582,7 @@ def _revision(out: list, entry: dict, where: str) -> None:
     if "identifier" in entry:
         _text(out, entry["identifier"], f"{where}.identifier")
     kind = entry.get("kind")
-    if kind is not None and kind not in REVISION_KINDS:
+    if kind is not None and (not isinstance(kind, str) or kind not in REVISION_KINDS):
         out.append(f"{where}.kind: {kind!r} is not repository, document or live")
         return
     if kind is None:
@@ -1150,6 +1155,19 @@ def compare_previous(records, previous) -> list:
     return out
 
 
+def _put_for_sign_in(put: str, text: str) -> str:
+    """text with put in the place of each sign-in part of an address, its @ included: behind ://, all up to the last @
+    before a slash or a space; elsewhere, from the first name with a colon after it up to the last @ that has a
+    character other than @, a slash or a space right behind it."""
+    def part(found) -> str:
+        word = found[0]
+        if text.endswith("://", 0, found.start()):
+            return put + word[word.rindex("@") + 1:]
+        name, end = NAME_AND_COLON.search(word), word.rstrip("@").rfind("@")
+        return word[:name.start()] + put + word[end + 1:] if name and end >= name.end() else word
+    return ADDRESS_PART.sub(part, text)
+
+
 def _same_target(new, old) -> bool:
     """Whether new is the target old, or old with 1 of the 2 differences that the method's section 10 asks for ("The
     address in the target"): the sign-in part of an address left out, or an address put before the earlier identifier,
@@ -1158,7 +1176,7 @@ def _same_target(new, old) -> bool:
         return True
     if not isinstance(new, dict) or not isinstance(old, dict):
         return False
-    bare = {key: ADDRESS_SIGN_IN.sub("", value) if isinstance(value, str) else value for key, value in old.items()}
+    bare = {key: _put_for_sign_in("", value) if isinstance(value, str) else value for key, value in old.items()}
     short = {key: SHORT_USER.sub("", value) if isinstance(value, str) else value for key, value in bare.items()}
     # The user name alone left out: bare can take a host and an @ of the path for a sign-in part. A password stays in it.
     user = {key: SHORT_USER.sub("", value) if isinstance(value, str) else value for key, value in old.items()}
@@ -1181,11 +1199,11 @@ def password_warnings(records) -> list:
 
 
 def _without_secrets(text: str) -> str:
-    """text without what the patterns of --records find, and without a sign-in part that ADDRESS_SIGN_IN finds. Every
+    """text without what the patterns of --records find, and without a sign-in part that _put_for_sign_in() finds. Every
     line that main() prints on a file goes through it; the 2 sets of patterns do not know every secret."""
     for _, pattern in SECRET_PATTERNS:
         text = pattern.sub("[not shown]", text)
-    return ADDRESS_SIGN_IN.sub("[...]@", text)
+    return _put_for_sign_in("[...]@", text)
 
 
 def _key(key: str) -> str:
@@ -1321,7 +1339,7 @@ def list_records_folder(folder: Path, rschema: dict, schema: dict) -> int:
     if unusable:
         print("  FAIL  choose no file from this list until the user has named the one to use")
         return 1
-    print(f"  ok    {folder} {'does not exist, and was not created' if missing else 'was read, and nothing in it was changed'}")
+    print(f"  ok    {_without_secrets(str(folder))} {'does not exist, and was not created' if missing else 'was read, and nothing in it was changed'}")
     return 0
 
 
@@ -1379,10 +1397,17 @@ def check_records_schema(rschema: dict, schema: dict, method_text: str) -> list:
     return out
 
 
+class _Parser(argparse.ArgumentParser):
+    """A parser whose error text, which repeats an argument, goes through _without_secrets()."""
+
+    def error(self, message):
+        super().error(_without_secrets(message))
+
+
 def main(argv) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="backslashreplace")  # a name in another script must not end the list
-    parser = argparse.ArgumentParser(prog="validate_report.py", add_help=True)
+    parser = _Parser(prog="validate_report.py", add_help=True)
     parser.add_argument("report", nargs="?", help="the JSON document to check")
     parser.add_argument("--schema", default=None, help="the schema (default: report-schema.json beside this file)")
     parser.add_argument("--check-method", action="store_true", help="compare the schema's enums with the method")
@@ -1408,6 +1433,9 @@ def main(argv) -> int:
     if args.previous is not None and args.records is None:
         print("  FAIL  --previous needs --records FILE")
         return 2
+    def shown(path) -> str:
+        return _without_secrets(str(path))
+
     here = Path(__file__).resolve().parent
     schema_path = Path(args.schema) if args.schema else here / "report-schema.json"
     records_schema_path = Path(args.records_schema) if args.records_schema else here / "records-schema.json"
@@ -1417,11 +1445,11 @@ def main(argv) -> int:
             rschema = load_records_schema(records_schema_path)
             found = check_records_schema(rschema, schema, read_text(Path(args.method), "method"))
             for line in found:
-                print(f"  FAIL  {line}")
+                print(f"  FAIL  {_without_secrets(line)}")
             if found:
                 return 1
-            print(f"  ok    every reference {records_schema_path} makes to {schema_path} resolves, it copies none "
-                  f"of its enums, and its run kinds and artefact kinds match the lists extracted from {args.method}")
+            print(f"  ok    every reference {shown(records_schema_path)} makes to {shown(schema_path)} resolves, it copies none "
+                  f"of its enums, and its run kinds and artefact kinds match the lists extracted from {shown(args.method)}")
             return 0
         if args.records_folder is not None:
             return list_records_folder(Path(args.records_folder), load_records_schema(records_schema_path), schema)
@@ -1437,19 +1465,19 @@ def main(argv) -> int:
             if found:
                 return 1
             for line in password_warnings(records):  # with --previous each is a finding above
-                print(f"  warn  {line}")
-            kept = f", keeping every run of {args.previous}" if previous is not None else ""
-            print(f"  ok    {args.records} is a valid records file under {records_schema_path} and "
-                  f"{schema_path}{kept}")
+                print(f"  warn  {_without_secrets(line)}")
+            kept = f", keeping every run of {shown(args.previous)}" if previous is not None else ""
+            print(f"  ok    {shown(args.records)} is a valid records file under {shown(records_schema_path)} and "
+                  f"{shown(schema_path)}{kept}")
             return 0
         if args.check_method:
             found = check_method(schema, read_text(Path(args.method), "method"),
                                  read_text(Path(args.audit_prompt), "audit prompt"))
             for line in found:
-                print(f"  FAIL  {line}")
+                print(f"  FAIL  {_without_secrets(line)}")
             if found:
                 return 1
-            print(f"  ok    the schema's enums match the lists extracted from {args.method} and {args.audit_prompt}")
+            print(f"  ok    the schema's enums match the lists extracted from {shown(args.method)} and {shown(args.audit_prompt)}")
             return 0
         if not args.report:
             print("  FAIL  no report named; usage: validate_report.py REPORT [--schema PATH], or 1 of "
@@ -1464,7 +1492,7 @@ def main(argv) -> int:
         print(f"  FAIL  {_without_secrets(line)}")
     if found:
         return 1
-    print(f"  ok    {args.report} is a valid report under {schema_path} (schema_version {SCHEMA_VERSION})")
+    print(f"  ok    {shown(args.report)} is a valid report under {shown(schema_path)} (schema_version {SCHEMA_VERSION})")
     return 0
 
 

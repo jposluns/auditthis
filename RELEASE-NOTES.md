@@ -2,6 +2,18 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.32.1, 2026-12-31
+
+These notes are for anyone who uses AuditThis to assess a project. This small release changes no question and no check. A report made with version 2.32.0 needs no new assessment.
+
+- **Shorter how-to pages.** The pages on continuous integration, on checking a download and on acting on the findings begin with a short table. On the first, 5 steps come before the workflow.
+- **The install page checks the flat zip too.** It also tells a download that is not good from a check that did not run. When you print the page, the closed parts print as well.
+- **A list of checksums for each version.** From this version on, each has its own list that never changes: https://auditthis.ai/downloads/2.32.1/SHA256SUMS.
+- **The licence page is shorter.** It says first what is under which licence, and lists each work it refers to under its licence.
+- **The terms of the 2 CSA matrices.** The Cloud Security Alliance says that the free versions are for internal reference only. The planning prompt now says so where it asks for your copy.
+- **The check of a report hides more passwords.** Where the name of a file has the form of an address with a password in it, the check leaves the password out in more places. It does not know every form.
+- **Older downloads go.** At the earliest 24 hours after these notes are public, every zip older than version 2.32.0 is removed from auditthis.ai. The newest version and the one before it stay.
+
 ## Version 2.32.0, 2026-12-30
 
 These notes are for anyone who uses AuditThis to assess a project. This small release makes `reaudit` and the saved reports of version 2.31.0 more careful, and saves you a step when you ask for a review. A report made with version 2.31.0 needs no new assessment.
@@ -167,7 +179,7 @@ The points below are for a report made with version 2.29.0. For an older report,
 - If you make automated decisions in the UK that use sensitive data and rest on consent, assess P-ADM-02 again.
 - Assess again each other item named above for a place whose law covers you.
 - Look again at P-RIG-28 (Colorado) and P-ADM-08 (China and South Korea) if they were marked NOT APPLICABLE, because they now cover more.
-- No other item needs a new assessment. P-ADM-01, P-ADM-06 and P-ADM-09 ask the same as before in plainer words. So do P-ADM-04 and P-ADM-07 outside Colorado, and P-ADM-05 outside Colorado, California and South Korea.
+- No other item needs a new assessment. P-ADM-01, P-ADM-06 and P-ADM-09 ask the same as before in plainer words. The same holds for P-ADM-04 and P-ADM-07 outside Colorado, and P-ADM-05 outside Colorado, California and South Korea.
 
 The names of the items, the status words and the levels of severity do not change. AuditThis helps you look and shows what it found; it does not make a project compliant, and it is no legal advice.
 
@@ -188,7 +200,7 @@ These notes are for anyone who uses AuditThis to assess a project. The checklist
 - **Your records file.** If your case has changed, the assistant starts a new records file and leaves the old one as it is.
 - **Better questions, earlier.** Each checklist has a companion file with guidance for the assistant. The assistant now also reads it when it plans and in a review; before, only during the audit itself.
 - **Tests of an AI model.** Such a test uses prompts made for it, with no real person's data in them. If the model answers with personal data, the assistant notes only that it did, and of what type, and keeps no copy. The test sends 1 prompt at a time and stops at the first answer that holds, or may hold, data of a real person. Where this cannot be done, the test is not run. After a stop, a claim that the model is anonymous is a gap if the answer holds such data.
-- **The plugin's address.** The plugin's 2 description files now name the project's public repository.
+- **The plugin's address.** The plugin's 2 description files now name the project's repository.
 - **The licence.** The skill's `NOTICE` now names `agents/openai.yaml` under the licence, and says that the logo in the 2 icons is offered as artwork, not as a mark.
 - **Questions, ideas and problems.** Anyone can now open an issue in the public project, https://github.com/jposluns/auditthis/issues, on everything about AuditThis. Never put a security problem into an issue: report it at https://posluns.ca/security/. The project takes no pull requests or code from outside. You can still propose a reference by email.
 

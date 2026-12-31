@@ -195,11 +195,11 @@
   tier: 2
   trigger: Owner opts into framework alignment at planning Step 0 and supplies the copy
   role: "Cloud security control framework used, at the owner's option, to organize the plan and the report by control domain and identifier."
-  licence: "CSA terms; no licence needed for internal use, customization or commercial use needs one (CCM page, read 2026-10-31)"
+  licence: "CSA terms; the licensing FAQ says that the free version is for internal reference only, and the CCM page that no licence is needed for internal purposes; a licence is needed to alter the matrix, to make derivatives of it or to use it commercially (both read 2026-12-31)"
   licence_source: https://cloudsecurityalliance.org/artifacts/ccm-aicm-licensing-faq
-  verified: 2026-10-31
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
-  notes: "Supplied by the owner, never fetched by the assistant; the site neither hosts nor mirrors it. Only control identifiers and titles are reproduced, attributed to the Cloud Security Alliance. The GRC Library cites CCM v4.1; the version used is the one the owner supplies. Verification on 2026-10-31 read the CSA page and the licensing FAQ page; the matrix file was not downloaded."
+  notes: "Supplied by the owner, never fetched by the assistant; the site neither hosts nor mirrors it. Only control identifiers and titles are reproduced, attributed to the Cloud Security Alliance. The GRC Library cites CCM v4.1; the version used is the one the owner supplies. Verification on 2026-10-31 read the CSA page and the licensing FAQ page; the matrix file was not downloaded. The licensing FAQ, a PDF dated 2026-03-13 in its file name, was read whole on 2026-12-31, and so was the CCM page."
 - id: csa-aicm
   name: CSA AI Controls Matrix (AICM)
   source: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix
@@ -207,11 +207,11 @@
   tier: 2
   trigger: Owner opts into framework alignment and AI components are present
   role: "AI-specific extension of the CCM used, at the owner's option, to organize AI findings by control domain and identifier."
-  licence: "CSA terms; see the licensing FAQ (read 2026-10-31)"
+  licence: "CSA terms; the licensing FAQ says that the free version is for internal reference only, and that a licence is needed to alter the matrix, to make derivatives of it or to use it commercially (read 2026-12-31)"
   licence_source: https://cloudsecurityalliance.org/artifacts/ccm-aicm-licensing-faq
-  verified: 2026-10-31
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
-  notes: "Supplied by the owner, never fetched by the assistant. The CSA page read on 2026-10-31 described the AICM as freely available to download with 243 control objectives across 18 domains and mappings to ISO/IEC 42001:2023 and the EU AI Act. Only AI-specific controls sit under the AICM; CCM-base controls stay under the CCM. The GRC Library cites AICM v1.1; the version used is the one the owner supplies. The matrix file was not downloaded."
+  notes: "Supplied by the owner, never fetched by the assistant. The CSA page read on 2026-10-31 described the AICM as freely available to download with 243 control objectives across 18 domains and mappings to ISO/IEC 42001:2023 and the EU AI Act. Only AI-specific controls sit under the AICM; CCM-base controls stay under the CCM. The GRC Library cites AICM v1.1; the version used is the one the owner supplies. The matrix file was not downloaded. The licensing FAQ, a PDF dated 2026-03-13 in its file name, was read whole on 2026-12-31, and so was the AICM page, which names no terms."
 - id: threat-modeling-playbook
   name: OWASP Threat Modeling Playbook
   source: https://github.com/OWASP/threat-modeling-playbook
@@ -286,14 +286,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "ML-KEM and its parameter sets, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "NIST says that works its employees write are not subject to copyright protection within the United States, and that foreign rights are reserved"
+  licence_source: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: Published 2024-08-13
   sha256: fe1f12f32a7e44ec9fdebbf400cda843a40b506dee676725234dc6f7923b6cac
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024 and Effective August 13, 2024."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024 and Effective August 13, 2024. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the PDF holds no copyright statement, and the page named says what NIST says of its Technical Series publications."
 - id: nist-fips-204
   name: "NIST FIPS 204, Module-Lattice-Based Digital Signature Standard"
   publisher: National Institute of Standards and Technology (NIST)
@@ -302,14 +302,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "ML-DSA and its parameter sets, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "NIST says that works its employees write are not subject to copyright protection within the United States, and that foreign rights are reserved"
+  licence_source: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: Published 2024-08-13
   sha256: 57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the PDF holds no copyright statement, and the page named says what NIST says of its Technical Series publications."
 - id: nist-fips-205
   name: "NIST FIPS 205, Stateless Hash-Based Digital Signature Standard"
   publisher: National Institute of Standards and Technology (NIST)
@@ -318,14 +318,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "SLH-DSA and its parameter sets, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "NIST says that works its employees write are not subject to copyright protection within the United States, and that foreign rights are reserved"
+  licence_source: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: Published 2024-08-13
   sha256: 8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Published August 13, 2024. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the PDF holds no copyright statement, and the page named says what NIST says of its Technical Series publications."
 - id: nist-ir-8547
   name: "NIST IR 8547, Transition to Post-Quantum Cryptography Standards"
   publisher: National Institute of Standards and Technology (NIST)
@@ -334,14 +334,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "The NIST transition schedule for quantum-vulnerable algorithms, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "NIST says that works its employees write are not subject to copyright protection within the United States, and that foreign rights are reserved"
+  licence_source: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "Final, October 2026"
   sha256: 3049cdfdd7c20417cf588a3d55ace6e8813982d1499502b7ef69e9593b2dc280
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2026 and approval by the NIST Editorial Review Board on 2026-10-21."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2026 and approval by the NIST Editorial Review Board on 2026-10-21. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the PDF links the copyright statement of the NIST Technical Series, on the page named."
 - id: nist-sp-800-208
   name: "NIST SP 800-208, Recommendation for Stateful Hash-Based Signature Schemes"
   publisher: National Institute of Standards and Technology (NIST)
@@ -350,14 +350,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "Stateful hash-based signatures (LMS, HSS, XMSS, XMSS multi-tree), cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "not subject to copyright in the United States, as the publication itself says"
+  licence_source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-208.pdf
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: October 2020
   sha256: 9ac6bee3da878e883874847b40f80d2265d6268385d8201f866581437533465f
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2020."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states October 2020. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the publication itself says that it is not subject to copyright in the United States and that NIST would appreciate attribution."
 - id: nist-sp-800-227
   name: "NIST SP 800-227, Recommendations for Key-Encapsulation Mechanisms"
   publisher: National Institute of Standards and Technology (NIST)
@@ -366,14 +366,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "Guidance on key-encapsulation mechanisms and their combination, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "not subject to copyright in the United States, as the publication itself says"
+  licence_source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-227.pdf
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: September 2025
   sha256: 41e427a461c1ae0ceed2a68dc29507400983d1d495c35631306d0f4803ca4614
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states September 2025 and approval by the NIST Editorial Review Board on 2025-09-03."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states September 2025 and approval by the NIST Editorial Review Board on 2025-09-03. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the publication itself says that it is not subject to copyright in the United States and that NIST would appreciate attribution."
 - id: nist-sp-800-131a-r2
   name: "Transitioning the Use of Cryptographic Algorithms and Key Lengths (revision 2 of NIST SP 800-131A)"
   publisher: National Institute of Standards and Technology (NIST)
@@ -382,14 +382,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "The approval status of cryptographic algorithms and key lengths, cited by the Cryptography and post-quantum readiness module for the 112-bit symmetric rule of C-WK-05."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "not subject to copyright in the United States, as the publication itself says"
+  licence_source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "Revision 2, March 2019"
   sha256: 5c81a1095e0eee35ce0e627b8cc672c1c2239367b0de9bb53d7271c9ab9d7d27
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 2 and March 2019. C-WK-05 cites sections 1.1, 1.2.1, 1.2.2 and 1.2.3 (the 2030 transition, security strength, applying protection and the status terms), section 2 Table 1, section 4 Table 3, section 7 Table 6, section 8 Table 7, section 9 Table 8 and section 10 Table 9 (the rows for three-key TDEA and for the uses acceptable at 112 bits). C-WK-03 cites section 6 Table 5 and C-WK-04 section 5 Table 4 (no legacy-use row for RSA key establishment below 2048 bits or for DH and MQV below 112 bits). Those sections were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day. The legacy-use rule's signature-verification rows, section 3 Table 2 and section 9 Table 8, were read on 2026-12-05 in the same extracted text."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 2 and March 2019. C-WK-05 cites sections 1.1, 1.2.1, 1.2.2 and 1.2.3 (the 2030 transition, security strength, applying protection and the status terms), section 2 Table 1, section 4 Table 3, section 7 Table 6, section 8 Table 7, section 9 Table 8 and section 10 Table 9 (the rows for three-key TDEA and for the uses acceptable at 112 bits). C-WK-03 cites section 6 Table 5 and C-WK-04 section 5 Table 4 (no legacy-use row for RSA key establishment below 2048 bits or for DH and MQV below 112 bits). Those sections were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day. The legacy-use rule's signature-verification rows, section 3 Table 2 and section 9 Table 8, were read on 2026-12-05 in the same extracted text. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the publication itself says that it is not subject to copyright in the United States and that NIST would appreciate attribution."
 - id: nist-sp-800-57-pt1-r5
   name: "Recommendation for Key Management, Part 1, General (revision 5 of NIST SP 800-57 Part 1)"
   publisher: National Institute of Standards and Technology (NIST)
@@ -398,14 +398,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "Security strength by algorithm and key size, and its projected time frames, cited by the Cryptography and post-quantum readiness module."
-  licence: US Government work, not subject to copyright in the United States
-  licence_source: https://www.nist.gov/oism/copyrights
-  verified: 2026-12-03
+  licence: "not subject to copyright in the United States, as the publication itself says"
+  licence_source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "Revision 5, May 2020"
   sha256: cc32391022c1382ac7c91490f6bcc8838e0f889925270da23ef4e800e2ecb7ad
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 5 and May 2020. C-WK-03 cites section 5.6.1.1 Table 2 for its strength mapping only. C-WK-05 cites Table 2 footnote 68 (three-key TDEA after 2023), section 5.6.3 with Table 4 (security strength time frames), section 5.6.4 (the security life of data) and the glossary's definition of data security life. Those parts were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched PDF. Its text states Revision 5 and May 2020. C-WK-03 cites section 5.6.1.1 Table 2 for its strength mapping only. C-WK-05 cites Table 2 footnote 68 (three-key TDEA after 2023), section 5.6.3 with Table 4 (security strength time frames), section 5.6.4 (the security life of data) and the glossary's definition of data security life. Those parts were read on 2026-12-04 in text extracted from the fetched PDF, whose sha256 matched the pin above that day. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the publication itself says that it is not subject to copyright in the United States and that NIST would appreciate attribution."
 - id: rfc-10024
   name: "IETF RFC 10024, Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3"
   publisher: Internet Engineering Task Force (IETF)
@@ -414,14 +414,14 @@
   tier: 2
   trigger: Cryptography relied on
   role: "The TLS 1.3 hybrid key agreement groups, cited by the Cryptography and post-quantum readiness module."
-  licence: "IETF Trust Legal Provisions (the RFC carries the standard IETF Trust copyright notice); code components under the Simplified BSD License"
+  licence: "IETF Trust Legal Provisions (the RFC carries the standard IETF Trust copyright notice); code components under the Revised BSD License"
   licence_source: https://trustee.ietf.org/license-info
-  verified: 2026-12-03
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "August 2026, Standards Track"
   sha256: 5efcfacef53549ec4ff57450dfec28085b34cf3f34d829c541c0ddbe19230dfe
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the RFC Editor at 2026-12-03T15:49:36Z; sha256 of the fetched text file. Its text states Request for Comments 10024, Category Standards Track, August 2026."
+  notes: "Fetched by the AuditThis maintainers from the RFC Editor at 2026-12-03T15:49:36Z; sha256 of the fetched text file. Its text states Request for Comments 10024, Category Standards Track, August 2026. Fetched again on 2026-12-31 with the same sha256, and the licence read again: the RFC and the Trust Legal Provisions 5.0 say Revised BSD License; the name Simplified BSD License, which stood here, was an error that the IETF Trust corrected in 2021."
 - id: cccs-itsm-40-001
   name: "Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001)"
   publisher: Canadian Centre for Cyber Security (Cyber Centre)
@@ -432,12 +432,12 @@
   role: "Canadian federal post-quantum migration milestones, cited by the Cryptography and post-quantum readiness module."
   licence: "Government of Canada terms, no licence named; non-commercial reproduction allowed unless otherwise specified, with due diligence, title and author, and a note that it is a copy of the original URL; commercial redistribution needs prior written permission"
   licence_source: https://www.canada.ca/en/transparency/terms.html
-  verified: 2026-12-03
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "June 2025, effective 2025-06-23 (first release)"
   sha256: 2db1b1a44e6e121d5facae57501b7f913fd14e587d05737b53b39a64e385cc7e
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page. The page states June 2025, effective June 23, 2025, first release June 23, 2025, and date modified 2025-06-24."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page. The page states June 2025, effective June 23, 2025, first release June 23, 2025, and date modified 2025-06-24. The page and the parts of the terms that the licence field names were read again on 2026-12-31: the page still gives 2025-06-24 as its date modified."
 - id: ncsc-pqc-timelines
   name: Timelines for migration to post-quantum cryptography
   publisher: UK National Cyber Security Centre (NCSC)
@@ -464,12 +464,12 @@
   role: "Tailscale client versions and their hybrid handshake support, cited by the Cryptography and post-quantum readiness module."
   licence: "all rights reserved; cited, not reproduced"
   licence_source: https://tailscale.com/terms
-  verified: 2026-12-03
+  verified: 2026-12-31
   maintained_with_participation_of_owner: false
   commit_or_version: "The page as fetched; its latest client entry, Tailscale v1.106.3, is dated 2026-12-02"
   sha256: a65d84650e38dbe7212cc31b9fffef44cedc7eb5819e012cc8816c9c3730f5ba
   fetched: 2026-12-03T15:49:36Z
-  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page, which changes with each release. The module cites the entry for version 1.106.3, dated Dec 2, 2026 on the page. Licence read at source on 2026-12-03: the page states (c) 2026 Tailscale Inc. and All rights reserved, under the terms at https://tailscale.com/terms; the module cites the page and reproduces none of it."
+  notes: "Fetched by the AuditThis maintainers from the publisher at 2026-12-03T15:49:36Z; sha256 of the fetched HTML page, which changes with each release. The module cites the entry for version 1.106.3, dated Dec 2, 2026 on the page. Licence read at source on 2026-12-03: the page states (c) 2026 Tailscale Inc. and All rights reserved, under the terms at https://tailscale.com/terms; the module cites the page and reproduces none of it. Read again on 2026-12-31: the entry for version 1.106.3 stands, and later ones are above it. The line that a reader sees at the foot of the page and of the terms is (c) 2026 Tailscale Inc.; the words All rights reserved stand only in the data of both pages, in the text of that foot. The terms name no licence for the page."
 - id: wireguard-known-limitations
   name: WireGuard Known Limitations
   publisher: WireGuard (Jason A. Donenfeld)
