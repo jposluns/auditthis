@@ -2,6 +2,26 @@
 
 The newest release comes first. Releases older than 2.27.0 have no notes here.
 
+## Version 2.33.0, 2027-01-01
+
+These notes are for anyone who uses AuditThis to assess a project. This release asks you fewer and easier questions. The list of checks stays the same. A report of an earlier version stands, except on the 3 points below: data brokers in California, laws that began on 1 January 2027, and Chile. For a report older than version 2.32.1, read the notes of the versions in between too.
+
+- **At most 3 questions before an audit of your project.** Whose project it is, what you want to find out, and whether the plan and the report may be saved in the project. Each has choices, so a letter is enough. Something more comes only where it is needed, such as who gave you permission.
+- **A short list of assumptions takes the place of the other questions.** Correct only what is wrong. What you do not confirm stays marked as assumed, and nothing counts as met, or as not applying, on it alone.
+- **At most 2 questions before a review of something that you only use.** What you want to decide, and where you use it and in which version. "I do not know" is a good answer to the second.
+- **The questions come first.** When you ask for a plan, or for an audit with no plan yet, nothing stands before them. The list of what applies to your project is now in the plan.
+- **1 yes to the plan is enough.** The plan opens with a summary of at most 10 lines. Your yes covers its list of requirements. The audit asks again only where it needs a new permission, a further module or a wider scope. If the list changes later, you see it at the top of the report.
+- **A requirement that is met only in part is a gap.** A new audit can therefore list a point that an older report did not.
+- **Data brokers in California.** Since 1 January 2027 they have 30 days, no longer 45, to look at the state's deletion platform again, to act on a request and to delete again. A new one has 30 days to begin. Assess item P-RIG-32 again if a report covers a data broker and was made with version 2.29.0 or older, or before 1 January 2027: it counted 45 days. Do so too with a report on a new data broker that was made since then with version 2.30.0 to 2.32.1: these still gave it 45 days to begin.
+- **Laws that began on 1 January 2027.** The checklist spoke of them as still to come. It now gives these duties in Colorado, Ontario and California as duties that apply. If a report left one out because its day had not come, assess it again. In Colorado, a gap that rests only on the act of 2024 counts only for decisions made until 31 December 2026. In California, assess items P-ADM-03 and P-ADM-08 again for an automated tool whose use began before 2027: since 1 January 2027 the notice is owed for it too, at or before the collection of data for the tool, or before the tool uses data collected for another purpose. For data collected for the tool, or already used by it, before that day, a missing notice is UNTESTED. Colorado's detailed rules follow on 14 January 2027, as an official page of the state gives it.
+- **Chile's new data protection duties start on 15 October 2027.** The checklist said 1 December 2026, but a law of November 2026 moved the day. Until then, a gap that rests only on Chile's Ley 21.719 is none. Chile's older law applies until then, and the checklist does not cover it.
+- **The court case on Colorado's AI act.** The company that sued dropped it in December 2026; so did the United States, according to the docket. Whether the court's pause of enforcement ended with it is not known. The duties stand.
+- **Social media in Virginia.** Item P-CHI-07 now names a preliminary court order, under appeal as far as we found, that bars the Attorney General from enforcing the limits for users under 16 against members of the trade association NetChoice. The duty stands.
+- **The site's own text and pictures are now under CC BY-SA 4.0.** AuditThis itself stays under the Apache License 2.0, and so do the code, commands, examples, prompts and downloads on the site. https://auditthis.ai/license/ says what is under which licence.
+- **The install page says how to turn updates of the plugin on or off.**
+- **What your browser stores.** The Disclosure page said that nothing is stored until you press the light and dark switch. That holds for the site itself, but Cloudflare, which serves it, may set cookies and a session storage entry of its own. The page now says so.
+- **Older downloads go.** The zips of version 2.31.0 are no longer on auditthis.ai. At the earliest 24 hours after these notes are public, every zip older than version 2.32.1 is removed too. The newest version and the one before it stay.
+
 ## Version 2.32.1, 2026-12-31
 
 These notes are for anyone who uses AuditThis to assess a project. This small release changes no question and no check. A report made with version 2.32.0 needs no new assessment.
