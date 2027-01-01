@@ -4,7 +4,7 @@ Read this companion with the Cryptography and post-quantum readiness module from
 
 ## How the stop points are used
 
-Use the scoping questions with the other workstreams at the planning prompt's Step 1 stop point or the audit's Phase 1 stop point. At Phase 2, list which module items apply, which do not apply and which are undetermined, and stop for confirmation. Request the evidence for Phase 3 at that stop point. If an artifact is missing at Phase 3, record the blocking condition, the check it prevents and who can supply the evidence. Use the same rule for material held outside the repository.
+Put the scoping questions that the planning prompt's first message and the files leave open, and the requests for the evidence of Phase 3, into the plan's section 13. At Phase 2, list which module items apply, which do not apply and which are undetermined. If an artifact is missing at Phase 3, record the blocking condition, the check it prevents and who can supply the evidence. Use the same rule for material held outside the repository.
 
 ## Conduct for the assistant
 

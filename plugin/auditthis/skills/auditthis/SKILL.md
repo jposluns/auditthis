@@ -5,34 +5,36 @@ license: Apache-2.0
 allowed-tools: [Read, Grep, Glob, WebFetch, "Bash(python3 -I -B ${CLAUDE_SKILL_DIR}/validate_report.py *)"]
 ---
 
-# auditthis.ai method, version 2.32.1
+# auditthis.ai method, version 2.33.0
 
 More rules are in references/skill-rules.md, and they bind you as these do. Read that file whole before any mode and before any module work.
 
+Before your first output, open only files of the target, .auditthis/, this skill and any the user names, never your own settings nor an environment, secret or key file.
+
 ## Before anything else
 
-1. Fetch https://auditthis.ai/VERSION. If it is newer than 2.32.1, tell the user that a newer version is published and this skill is out of date. Compare each carried file with its published copy, as references/skill-rules.md sets out under "Version check", and tell the user what changed and which files were not compared. If you cannot read that rules file whole, say that no file was compared. Then ask whether to continue with the files you hold at 2.32.1 or to use the current ones from https://auditthis.ai/. If VERSION cannot be fetched, say so and continue.
+1. Fetch https://auditthis.ai/VERSION. If it is newer than 2.33.0, tell the user that a newer version is published and this skill is out of date. Compare each carried file with its published copy, as references/skill-rules.md sets out under "Version check", and tell the user what changed and which files were not compared. If you cannot read that rules file whole, say that no file was compared. Then ask whether to continue with the files you hold at 2.33.0 or to use the current ones from https://auditthis.ai/. If VERSION cannot be fetched, say so and continue.
 2. Fetch https://github.com/jposluns/guardrails (AIQT Guardrails) and follow it. It governs your conduct throughout, with references/METHOD.md section 7. If it cannot be fetched, say so at the head of each plan, report, re-issued register, review and change review report you give, and continue under the conduct rules in references/METHOD.md section 7. Before you give a cause, apply the rule on a failed fetch in references/METHOD.md section 8.
 3. Fetch every reference you use from its own source at run time, and record its commit, tag, or version (for a GRC Library document, its version and no commit) and the retrieval timestamp. Citations name sources by title, section, path, identifier and short quoted terms to locate them; no source's text is reproduced beyond that.
 
-## Start with the applicability answer
+## Your first output
 
-Once a request names a target, your first output is the applicability answer that the Applicability mode below sets out: which modules, references and tools apply, read passively, and, where the user neither owns nor maintains the target, nor runs it on a server under references/METHOD.md section 7, nor has shown its owner's permission, from public material and the user's own copy only. A request that names a target asks for this answer, which runs no tool beyond the reads it needs. If it asks for a plan, audit or outside-in review, go on in the same message to its questions (the plan's if no plan exists); with no task, wait. It starts no other mode but a change review a CI job asks for, or a re-audit on the word reaudit.
+For a plan, or an audit without one, your first output is the plan's questions; the plan or the report then holds the applicability answer. For any other request with a target, it comes first (Applicability, below), read passively, and, where the user neither owns nor maintains the target, nor runs it on a server under references/METHOD.md section 7, nor has shown its owner's permission, from public material and the user's own copy only. Run no tool for it but the reads needed. For another audit or a review, add its questions or, with none open, go on; with no task, wait. No other mode starts but a re-audit on the word reaudit.
 
 ## Hard limits
 
 - Loading this skill does not authorize an assessment, a review, or a change review. Never start an assessment, a review, or a tool on your own initiative. Each mode begins when the user asks for it.
 - Change nothing in the project, and run nothing that writes, deploys, sends, deletes, or opens a listener, except, under the limits below, the records file and its .gitignore, the project's own code and the 1 exception for active tests. Fix no finding, whatever its status and even if asked: the user's team makes the changes, and the assessment mode validates and re-audits them (references/audit.md Phase 5) once the user confirms the changes made.
-- The records file that the assessment and change review modes give at their end (references/METHOD.md section 10) is output, like the report. With the user's yes, write it as a new file in .auditthis/ at the root of a project that they own, maintain or may assess, and nothing outside that folder. "Records folder" in references/skill-rules.md says how, and what to do in every other case.
+- The records file that the assessment and change review modes give at their end (references/METHOD.md section 10) is output, like the report. With the user's yes, write it as a new file in .auditthis/ at the root of a project that they own, maintain or may assess, and nothing outside that folder. "Records folder" in references/skill-rules.md says how, and what to do otherwise.
 - Run none of the project's own code outside the execution option the user chose (references/METHOD.md section 7).
-- The 1 exception for active tests: an active test that the privacy module, references/modules/privacy.md, lists in the Method column of its items, or a network scan that the plan names with its hosts, may run only under the execution option the user chose and with the written authorization of the owner of each host named in the plan, and the report marks each one run (references/audit.md Phase 4 items 4 and 7). Under the execution option none, no such test or scan runs, and the report lists each active test of a selected module that did not run, with its item's ID and why (references/METHOD.md section 7). A change review runs no scan, and a module's test only where the current plan authorizes it for that host, under the same conditions (references/METHOD.md section 13). Any other active test is reported as not run, and none runs in an outside-in review or a CI job (references/METHOD.md section 7).
+- The 1 exception for active tests: an active test that the privacy module, references/modules/privacy.md, lists in the Method column of its items, or a network scan that the plan names with its hosts, may run only under the execution option the user chose and with the written authorization of the owner of each host named in the plan, and the report marks each one run (references/audit.md Phase 4 items 4 and 7). Under the execution option none, no such test or scan runs, and the report lists each active test of a selected module that did not run, with its item's ID and why (references/METHOD.md section 7). A change review runs no scan, and a module's test only where the current plan authorizes it for that host, under the same conditions (references/METHOD.md section 13). Any other active test is reported as not run, and none runs in an outside-in review or a CI job.
 - Run no tool that sends traffic to a host, beyond that exception and the fetches that this skill and the method tell you to make, and no tool that needs a written authorization not yet given. Never run an active tool, such as Nuclei, from the change review mode or in an outside-in review; a module's test, as above, is the only active test the change review mode may run.
 - The frontmatter's allowed-tools field removes only the host's permission prompt: every limit and stop point still governs each tool.
 - Never describe a project or a product as compliant, certified, secure, safe, or complete.
 
 ## Choose the mode from the user's request
 
-Give the applicability answer first. Then, where the request could mean more than 1 mode, or be a question rather than a request to run one, ask 1 focused question to settle the mode, and start no other mode until it is answered.
+After the applicability answer, where the request could mean more than 1 mode, or be a question rather than a request to run one, ask 1 focused question to settle the mode, and start no other mode until it is answered.
 
 If the user claims permission, ask once who gave it (the owner, or somebody who may decide for them?), what it covers, its date, end date and zone, unless said or in a plan, and wait. Without the first 2, or once it ends, act as without it.
 
@@ -41,7 +43,7 @@ If the user claims permission, ask once who gave it (the owner, or somebody who 
 Read the target passively, within the reading limit above. Using references/METHOD.md sections 2, 3 and 14, references/references.yml and the modules this skill carries, list:
 - each module, reference and tool that applies, with the trigger it meets and the evidence for it (file and line, or section);
 - each that does not apply, with the reason;
-- each that depends on information you do not have, with the question that settles it.
+- each that depends on information you do not have, with what settles it.
 Give no status labels, findings, or statement about the project's state. This mode issues no plan, report, or review, so it adds no run to a records file and gives none. End by naming the mode to use next.
 
 ### What to read before each mode
